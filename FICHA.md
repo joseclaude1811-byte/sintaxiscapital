@@ -25,6 +25,6 @@
 ## Pendiente
 1. Comprobar que sintaxiscapital.com carga y activar HTTPS.
 2. Llegar a unos 15–25 artículos y entonces solicitar Google AdSense.
-3. Cuando AdSense dé el ID de editor (pub-…): sustituirlo en `build/build.py` (ADS_HEAD y `ad()`) y en el archivo ads.txt que genera, regenerar y publicar.
+3. HECHO (7-12-2026): ID de editor pub-6836663577380326 puesto en `build/build.py` y en ads.txt. Cuando AdSense apruebe la web, crear bloques de anuncio y poner su data-ad-slot en `ad()`, o usar anuncios automáticos.
 4. Activar en AdSense el aviso de consentimiento de cookies de Google ("Privacidad y mensajes") para la UE.
 5. Más adelante: dar de alta la web en Google Search Console y enviar `sitemap.xml`.

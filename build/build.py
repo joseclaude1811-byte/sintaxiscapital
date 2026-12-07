@@ -54,14 +54,12 @@ def cover(seed, label=True):
     return f'<svg viewBox="0 0 {W} {H}" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">{"".join(g)}</svg>'
 
 # ---------- shared bits ----------
-ADS_HEAD = """<!-- Google AdSense: cuando Google te dé tu ID de editor, sustituye ca-pub-XXXXXXXXXXXXXXXX y quita los comentarios de la línea siguiente.
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
--->"""
+ADS_HEAD = """<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6836663577380326" crossorigin="anonymous"></script>"""
 
 def ad(kind="horizontal"):
     return f"""<aside class="ad ad-{kind}" aria-label="Publicidad"><span>Publicidad</span>
 <!-- Bloque AdSense ({kind}): pega aquí el código del bloque de anuncio, por ejemplo:
-<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="0000000000" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6836663577380326" data-ad-slot="0000000000" data-ad-format="auto" data-full-width-responsive="true"></ins>
 <script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script>
 --></aside>"""
 
@@ -259,7 +257,7 @@ arch += foot("")
 write("todos-los-articulos.html", arch)
 
 # ---------- SEO / AdSense files ----------
-write("ads.txt", "# Sustituye pub-XXXXXXXXXXXXXXXX por tu ID de editor de AdSense\ngoogle.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0\n")
+write("ads.txt", "google.com, pub-6836663577380326, DIRECT, f08c47fec0942fa0\n")
 write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {DOMAIN}/sitemap.xml\n")
 urls = ["", "todos-los-articulos.html", "sobre-nosotros.html", "contacto.html", "privacidad.html", "aviso-legal.html"] + [f"articulos/{a['slug']}.html" for a in ARTICLES]
 write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
