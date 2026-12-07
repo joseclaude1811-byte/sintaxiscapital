@@ -116,3 +116,60 @@ a:focus-visible,.btn:focus-visible{outline:2px solid var(--rose);outline-offset:
 .legal{font-size:13px;border-top:1px solid var(--line);padding-top:20px;max-width:95ch}
 @media(max-width:700px){.fcols{grid-template-columns:minmax(0,1fr)}}
 .all{text-align:center;margin:36px 0 0}
+
+/* calculadoras */
+.calc{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,3vw,30px);margin:28px 0}
+.calc-wrap .calc{margin-top:32px}
+.calc-f .fs{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px 18px;margin-bottom:14px;align-items:end}
+.fl{margin:6px 0 10px;font-weight:600;font-size:15px!important;color:var(--ink)}
+.fl small{font-weight:400;color:var(--mut)}
+.f{display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--mut)}
+.f small{font-size:12px;color:#9d8da8}
+.in{display:flex;align-items:center;background:#120a16;border:1px solid var(--line);border-radius:10px;padding-right:12px}
+.in:focus-within{border-color:var(--rose)}
+.in input{flex:1;width:100%;background:none;border:0;color:var(--ink);font:500 17px Inter,sans-serif;padding:11px 12px;outline:none}
+.in em{font-style:normal;color:#9d8da8;font-size:14px;white-space:nowrap}
+.chk{display:flex;gap:10px;align-items:center;font-size:15px;color:var(--ink);min-height:46px;cursor:pointer}
+.chk input{width:20px;height:20px;accent-color:var(--rose)}
+.prods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:6px}
+@media(max-width:860px){.prods{grid-template-columns:minmax(0,1fr)}}
+.prod{border:1px solid var(--line);border-radius:14px;padding:14px;margin:0;display:grid;gap:12px}
+.prod legend{padding:0 6px}
+.prod legend input{background:none;border:0;border-bottom:1px dashed var(--dusk);color:var(--ink);font:600 16px "Inter Tight",sans-serif;width:12em;padding:2px}
+.calc-out{margin-top:10px}
+.res-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.res{background:#120a16;border-radius:14px;padding:16px 18px;border-top:3px solid var(--c,var(--rose))}
+.res span{display:block;font-size:14px;color:var(--mut)}
+.res b{display:block;font:600 clamp(24px,3vw,30px)/1.15 "Inter Tight",sans-serif;margin:6px 0;color:#fff}
+.res small{font-size:13px;color:#9d8da8;line-height:1.4;display:block}
+.res-sum{font-size:16px!important;color:var(--mut);margin:16px 0 4px}
+.calc-chart svg{width:100%;height:auto;display:block;margin-top:14px}
+.calc-chart text{fill:#9d8da8;font:12px Inter,sans-serif}
+.calc-chart .gl{stroke:var(--line);stroke-dasharray:2 6}
+.calc-chart .tg{stroke:var(--rose);stroke-width:2;stroke-dasharray:3 5}
+.calc-chart .tgl{fill:var(--rose);font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px!important;color:var(--mut);margin:8px 0 0}
+.legend i{display:inline-block;width:14px;height:4px;border-radius:2px;margin-right:7px;vertical-align:middle}
+.calc-note{font-size:13px!important;color:#9d8da8;margin:14px 0 0}
+.bars{display:grid;gap:8px;margin-top:16px}
+.bar{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) auto;gap:12px;align-items:center;font-size:14px;color:var(--mut)}
+.bar div{background:#120a16;border-radius:6px;height:14px;overflow:hidden}.bar i{display:block;height:100%;border-radius:6px}
+.bar b{color:var(--ink);font-weight:600}
+.tbl{margin-top:16px;font-size:15px}
+.tbl summary{cursor:pointer;color:var(--rose);font-weight:600}
+.tw{overflow-x:auto}
+.tbl table{border-collapse:collapse;width:100%;margin-top:10px;font-variant-numeric:tabular-nums}
+.tbl th,.tbl td{text-align:right;padding:7px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+.tbl th:first-child,.tbl td:first-child{text-align:left}
+.calc-embed{margin:40px 0}
+.calc-embed h3{font-size:24px;margin-top:4px}
+.calc-embed .calc{margin:16px 0 10px}
+.calc-more{font-size:15px!important}
+.calc-cta{display:block;margin:32px 0;padding:22px 24px;border-radius:14px;background:linear-gradient(120deg,#2b1636,#14233a);border:1px solid var(--line);text-decoration:none;color:var(--ink)!important;font:600 21px/1.3 "Inter Tight",sans-serif;transition:border-color .2s}
+.calc-cta:hover{border-color:var(--rose)}
+.calc-cta span{display:block;font:600 13px Inter,sans-serif;color:var(--rose);margin-bottom:6px;text-transform:uppercase;letter-spacing:.06em}
+.calc-cta em{display:block;font:600 15px Inter,sans-serif;font-style:normal;color:var(--rose);margin-top:10px}
+.calc-cta em::after{content:" →"}
+.teaser.tool .cat{margin-bottom:-6px}
+.post-h .cat a{text-decoration:none}
+.faq h3{font-size:20px;margin:22px 0 6px}

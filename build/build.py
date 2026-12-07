@@ -1,6 +1,7 @@
 import os, re, html, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from content import ARTICLES
+from tools import TOOLS
 
 OUT = os.path.join(os.path.dirname(__file__), "..", "docs")
 DOMAIN = "https://sintaxiscapital.com"
@@ -89,25 +90,84 @@ def head(title, desc, root, canon):
 <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M8 4 3 15l5 11M22 4l5 11-5 11" fill="none" stroke="#8f7aa8" stroke-width="2.4" stroke-linecap="round"/><path d="M9 20l4-5 3 3 5-7" fill="none" stroke="#ff8fa3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
 <span>Sintaxis <b>Capital</b></span></a>
 <nav class="links" aria-label="Secciones">
-<a href="{root}todos-los-articulos.html">Artículos</a><a href="{root}articulos/trampas-bots-de-trading.html">Alertas</a><a href="{root}articulos/robo-advisors-que-son.html">Guías</a><a href="{root}sobre-nosotros.html">Quiénes somos</a><a href="{root}contacto.html">Contacto</a>
+<a href="{root}todos-los-articulos.html">Artículos</a><a href="{root}herramientas/index.html">Calculadoras</a><a href="{root}articulos/trampas-bots-de-trading.html">Alertas</a><a href="{root}articulos/robo-advisors-que-son.html">Guías</a><a href="{root}sobre-nosotros.html">Quiénes somos</a><a href="{root}contacto.html">Contacto</a>
 </nav></div></header>
 <main id="contenido">
 """
 
-def foot(root):
+def foot(root, js=False):
+    script = f'<script src="{root}calculadoras.js" defer></script>\n' if js else ""
     return f"""</main>
 <footer class="foot"><div class="wrap">
 <div class="fcols">
 <div><a class="logo" href="{root}index.html"><span>Sintaxis <b>Capital</b></span></a>
 <p>Divulgación independiente sobre inteligencia artificial e inversión, explicada sin humo.</p></div>
 <div><h4>Lo último</h4><ul>{"".join(f'<li><a href="{root}articulos/{a["slug"]}.html">{html.escape(a["title"])}</a></li>' for a in ARTICLES[:4])}<li><a href="{root}todos-los-articulos.html">Todos los artículos</a></li></ul></div>
-<div><h4>Sintaxis Capital</h4><ul><li><a href="{root}sobre-nosotros.html">Quiénes somos</a></li><li><a href="{root}contacto.html">Contacto</a></li><li><a href="{root}privacidad.html">Privacidad y cookies</a></li><li><a href="{root}aviso-legal.html">Aviso legal</a></li></ul></div>
+<div><h4>Sintaxis Capital</h4><ul><li><a href="{root}herramientas/index.html">Calculadoras</a></li><li><a href="{root}sobre-nosotros.html">Quiénes somos</a></li><li><a href="{root}contacto.html">Contacto</a></li><li><a href="{root}privacidad.html">Privacidad y cookies</a></li><li><a href="{root}aviso-legal.html">Aviso legal</a></li></ul></div>
 </div>
 <p class="legal">El contenido de Sintaxis Capital es informativo y divulgativo. No constituye asesoramiento financiero ni una recomendación personalizada de inversión. Invertir conlleva riesgos, incluida la pérdida del capital. Las rentabilidades pasadas no garantizan rentabilidades futuras. © 2026 Sintaxis Capital.</p>
 </div></footer>
-</body>
+{script}</body>
 </html>
 """
+
+
+# ---------- calculators ----------
+TOOL = {t["slug"]: t for t in TOOLS}
+
+def field(k, label, val, unit, step="1", mn="0", mx=None, hint=None):
+    m = f' max="{mx}"' if mx else ""
+    h = f'<small>{hint}</small>' if hint else ""
+    return (f'<label class="f"><span>{label}</span><span class="in"><input type="number" inputmode="decimal" data-k="{k}" '
+            f'value="{val}" step="{step}" min="{mn}"{m}><em>{unit}</em></span>{h}</label>')
+
+def calc_widget(kind, root):
+    t = TOOL[kind]
+    if kind == "interes-compuesto":
+        form = ('<div class="fs">' + field("ini", "Capital inicial", 5000, "€", "100") + field("mes", "Aportación mensual", 200, "€", "10")
+                + field("anos", "Años", 25, "años", "1", "1", "60") + '</div><p class="fl">Rentabilidad anual de cada escenario</p><div class="fs">'
+                + field("r1", "Prudente", 2, "%", "0.1", "-20", "30") + field("r2", "Intermedio", 5, "%", "0.1", "-20", "30")
+                + field("r3", "Optimista", 8, "%", "0.1", "-20", "30") + '</div><div class="fs">'
+                + field("inf", "Inflación anual", 2, "%", "0.1", "-5", "20")
+                + '<label class="chk"><input type="checkbox" data-k="real"> Mostrar resultados en euros de hoy</label></div>')
+    elif kind == "fire":
+        form = ('<div class="fs">' + field("gasto", "Gasto anual deseado", 24000, "€", "500") + field("tasa", "Tasa de retirada", 4, "%", "0.1", "1", "10")
+                + field("pat", "Patrimonio invertido hoy", 20000, "€", "500") + '</div><div class="fs">'
+                + field("mes", "Aportación mensual", 600, "€", "10") + field("rr", "Rentabilidad real anual", 4, "%", "0.1", "-5", "15", "Descontada la inflación")
+                + field("anos", "Años para conseguirlo", 20, "años", "1", "1", "60") + '</div>')
+    else:
+        prods = [("Producto A", 0.2, 0, 0, 0), ("Producto B", 1.5, 0, 0, 0), ("Producto C", 0.15, 0, 0, 2)]
+        form = ('<div class="fs">' + field("ini", "Capital inicial", 10000, "€", "100") + field("mes", "Aportación mensual", 200, "€", "10")
+                + field("anos", "Años", 25, "años", "1", "1", "60") + field("rb", "Rentabilidad anual antes de costes", 6, "%", "0.1", "-20", "30") + '</div>'
+                + '<p class="fl">Comisiones de cada producto <small>(valores de ejemplo: pon los de los productos que compares)</small></p><div class="prods">'
+                + "".join(f'<fieldset class="prod"><legend><input type="text" data-k="n{i}" value="{n}" aria-label="Nombre del producto {i+1}"></legend>'
+                          + field(f"ter{i}", "Gastos corrientes (TER)", ter, "%/año", "0.01", "0", "10")
+                          + field(f"pc{i}", "Otras comisiones s/ patrimonio", pc, "%/año", "0.01", "0", "10")
+                          + field(f"fx{i}", "Cuota fija anual", fx, "€/año", "1")
+                          + field(f"op{i}", "Comisión por cada compra", op, "€", "0.5") + '</fieldset>'
+                          for i, (n, ter, pc, fx, op) in enumerate(prods)) + '</div>')
+    return (f'<section class="calc" data-calc="{kind}" aria-label="{html.escape(t["title"])}">'
+            f'<form class="calc-f" onsubmit="return false">{form}</form>'
+            f'<div class="calc-out" aria-live="polite"><noscript>Activa JavaScript para usar la calculadora.</noscript></div>'
+            f'<div class="calc-chart"></div><p class="calc-note">Simulación orientativa con rentabilidad constante, sin impuestos. '
+            f'No es asesoramiento financiero ni garantiza resultados.</p></section>')
+
+def calc_link(kind, root):
+    t = TOOL[kind]
+    return (f'<a class="calc-cta" href="{root}herramientas/{t["page"]}.html"><span>Calculadora gratuita</span>'
+            f'{html.escape(t["cta"])}<em>Haz tus números</em></a>')
+
+def embed(body, root):
+    def full(m):
+        k = m.group(1); t = TOOL[k]
+        return (f'<div class="calc-embed"><p class="cat">Pruébalo tú</p><h3>{html.escape(t["title"])}</h3>'
+                + calc_widget(k, root) + f'<p class="calc-more"><a href="{root}herramientas/{t["page"]}.html">Abrir la calculadora en su página, con la explicación completa</a></p></div>')
+    body = re.sub(r"<!--calc:([a-z-]+)-->", full, body)
+    return re.sub(r"<!--calc-link:([a-z-]+)-->", lambda m: calc_link(m.group(1), root), body)
+
+def tool_card(t, root):
+    return (f'<a class="teaser tool" href="{root}herramientas/{t["page"]}.html"><span class="cat">{html.escape(t["short"])}</span>'
+            f'<span class="q">{html.escape(t["cta"])}</span><span class="go">Abrir la calculadora</span></a>')
 
 def card(a, root, big=False):
     return f"""<article class="card{' big' if big else ''}">
@@ -147,6 +207,11 @@ home += f"""
  (link("burbuja-de-la-ia-senales",3), "¿Estamos repitiendo el error de las puntocom?")])}
 </section>
 
+<section class="wrap calcs-home" aria-label="Calculadoras">
+<h2 class="sec">Calculadoras gratuitas</h2>
+<div class="teasers">{"".join(tool_card(t, "") for t in TOOLS)}</div>
+</section>
+
 <section class="wrap" id="ultimos">
 <h2 class="sec">Últimos artículos</h2>
 <div class="grid">
@@ -171,6 +236,8 @@ write("index.html", home)
 # ---------- articles ----------
 for i, a in enumerate(ARTICLES):
     body = a["body"].strip()
+    has_calc = "<!--calc:" in body
+    body = embed(body, "../")
     parts = body.split("</p>", 2)
     if len(parts) == 3:
         body = parts[0] + "</p>" + parts[1] + "</p>" + ad("in-article") + parts[2]
@@ -196,8 +263,60 @@ for i, a in enumerate(ARTICLES):
 </article>
 <section class="wrap more"><h2 class="sec">Sigue leyendo</h2><div class="grid">{"".join(card(x, "../") for x in related)}</div></section>
 """
-    p += foot("../")
+    p += foot("../", has_calc)
     write(f"articulos/{a['slug']}.html", p)
+
+# ---------- tools ----------
+os.makedirs(os.path.join(OUT, "herramientas"), exist_ok=True)
+for t in TOOLS:
+    others = [x for x in TOOLS if x is not t]
+    faq = "".join(f"<h3>{html.escape(q)}</h3><p>{html.escape(r)}</p>" for q, r in t["faq"])
+    rel = [x for x in ARTICLES if f'herramientas/{t["page"]}' in x["body"] or f'calc:{t["slug"]}' in x["body"] or f'calc-link:{t["slug"]}' in x["body"]][:3]
+    p = head(f"{t['title']} | Sintaxis Capital", t["dek"], "../", f"herramientas/{t['page']}.html")
+    p += f"""
+<article class="post tool-page">
+<header class="post-h wrap-narrow">
+<p class="cat"><a href="index.html">Calculadoras</a></p>
+<h1>{html.escape(t['title'])}</h1>
+<p class="dek big">{html.escape(t['dek'])}</p>
+</header>
+<div class="wrap calc-wrap">{calc_widget(t['slug'], "../")}</div>
+<div class="post-g wrap">
+<div class="prose">
+{ad("in-article")}
+{t['body'].strip()}
+<h2>Preguntas frecuentes</h2>
+<div class="faq">{faq}</div>
+<p class="disc">Esta calculadora es una herramienta divulgativa y no constituye asesoramiento financiero. Los resultados son estimaciones basadas en los datos que introduces y en una rentabilidad constante que en la realidad no existe.</p>
+</div>
+<aside class="side">{ad('vertical')}</aside>
+</div>
+</article>
+<section class="wrap more"><h2 class="sec">Más calculadoras</h2><div class="teasers">{"".join(tool_card(x, "../") for x in others)}</div></section>
+{('<section class="wrap more"><h2 class="sec">Artículos relacionados</h2><div class="grid">' + "".join(card(x, "../") for x in rel) + '</div></section>') if rel else ""}
+"""
+    p += foot("../", True)
+    write(f"herramientas/{t['page']}.html", p)
+
+hub = head("Calculadoras financieras gratuitas | Sintaxis Capital",
+           "Calculadoras gratuitas de interés compuesto, independencia financiera (FIRE) y comisiones de fondos y brókers, explicadas con claridad.",
+           "../", "herramientas/index.html")
+hub += f"""<article class="post"><header class="post-h wrap-narrow"><p class="cat">Herramientas</p><h1>Calculadoras financieras gratuitas</h1>
+<p class="dek big">Haz tus propios números antes de tomar una decisión. Nuestras calculadoras funcionan en tu navegador, no piden datos personales y te explican qué calculan y qué no.</p></header>
+<section class="wrap" style="margin-top:36px"><div class="teasers">{"".join(tool_card(t, "../") for t in TOOLS)}</div></section>
+<div class="wrap-narrow prose">
+<h2>Para qué sirven</h2>
+<p>Una buena calculadora no te dice qué tienes que hacer, pero te ayuda a entender las consecuencias de cada decisión: empezar antes o después, aportar un poco más cada mes, elegir un producto más caro o más barato. Ver esas diferencias en euros suele ser más convincente que cualquier explicación.</p>
+<ul>
+<li><a href="{TOOL['interes-compuesto']['page']}.html"><strong>Interés compuesto con escenarios</strong></a>: cuánto podría crecer tu dinero con aportaciones periódicas en un escenario prudente, uno intermedio y uno optimista, también en euros de hoy.</li>
+<li><a href="{TOOL['fire']['page']}.html"><strong>Aportaciones y FIRE</strong></a>: qué patrimonio necesitarías para vivir de tus inversiones, cuánto tardarías y cuánto deberías ahorrar al mes.</li>
+<li><a href="{TOOL['comisiones']['page']}.html"><strong>Comparador de comisiones</strong></a>: cuánto se llevan los costes de un fondo, un ETF o un bróker a lo largo de los años.</li>
+</ul>
+<h2>Lo que debes saber antes de usarlas</h2>
+<p>Todas las simulaciones suponen una rentabilidad constante, algo que no ocurre en la vida real: los mercados suben y bajan, y hay años con pérdidas. No incluyen impuestos y no son una recomendación para invertir en ningún producto. Úsalas para entender órdenes de magnitud y comparar alternativas, y comprueba siempre los datos de los productos en sus documentos oficiales.</p>
+</div></article>"""
+hub += foot("../")
+write("herramientas/index.html", hub)
 
 # ---------- static pages ----------
 def page(fname, title, desc, inner):
@@ -259,7 +378,7 @@ write("todos-los-articulos.html", arch)
 # ---------- SEO / AdSense files ----------
 write("ads.txt", "google.com, pub-6836663577380326, DIRECT, f08c47fec0942fa0\n")
 write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {DOMAIN}/sitemap.xml\n")
-urls = ["", "todos-los-articulos.html", "sobre-nosotros.html", "contacto.html", "privacidad.html", "aviso-legal.html"] + [f"articulos/{a['slug']}.html" for a in ARTICLES]
+urls = ["", "todos-los-articulos.html", "herramientas/index.html"] + [f"herramientas/{t['page']}.html" for t in TOOLS] + [ "sobre-nosotros.html", "contacto.html", "privacidad.html", "aviso-legal.html"] + [f"articulos/{a['slug']}.html" for a in ARTICLES]
 write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
       "".join(f"  <url><loc>{DOMAIN}/{u}</loc><lastmod>{LAST}</lastmod></url>\n" for u in urls) + "</urlset>\n")
 print("ok")

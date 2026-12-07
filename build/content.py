@@ -72,6 +72,7 @@ ARTICLES = [
 </ul>
 <h2>Y si no se trata de ganar, ¿de qué se trata?</h2>
 <p>Para la mayoría de los ahorradores, el objetivo real no es superar a un índice, sino llegar a una meta concreta: complementar la jubilación, comprar una vivienda o tener un colchón para imprevistos. Desde ese punto de vista, lo que más influye en el resultado no es acertar con el mejor algoritmo, sino cosas mucho más mundanas: cuánto ahorras cada mes, cuánto tiempo mantienes la inversión, cuánto pagas en comisiones y si eres capaz de no vender cuando el mercado se desploma. Ninguna de esas variables necesita una inteligencia artificial para mejorar, aunque algunas herramientas pueden ayudarte a ser más constante.</p>
+<!--calc-link:fire-->
 <div class="takeaway"><strong>En resumen:</strong> batir al mercado de forma constante es rarísimo, con o sin IA. Para la mayoría de personas, la tecnología resulta más útil para invertir con orden y bajo coste que para perseguir rentabilidades espectaculares.</div>
 """},
 {
@@ -149,6 +150,7 @@ ARTICLES = [
 <h2>Cuánto cuestan</h2>
 <p>Suelen cobrar una comisión anual sobre el patrimonio gestionado, a la que se suman los costes de los fondos que utilizan. El total acostumbra a ser bastante más bajo que el de muchos fondos tradicionales de gestión activa. Antes de contratar, revisa siempre el coste total, no solo la comisión de gestión.</p>
 <p>Fíjate en todos estos conceptos: comisión de gestión, comisión de custodia, gastos corrientes de los fondos y posibles comisiones por aportar o retirar dinero. Muchas plataformas aplican comisiones más bajas cuanto mayor es el patrimonio. Como explicamos al hablar del interés compuesto, una diferencia de pocas décimas al año se nota mucho a largo plazo.</p>
+<!--calc-link:comisiones-->
 <h2>Seguridad y fiscalidad</h2>
 <p>Un robo-advisor que opera en España debe estar autorizado y supervisado. Puedes comprobar la entidad en los registros de la CNMV. Tu dinero no se mezcla con el de la empresa: las participaciones de los fondos están a tu nombre y depositadas en una entidad custodia.</p>
 <p>En cuanto a impuestos, muchos robo-advisors españoles trabajan con fondos indexados en lugar de con ETF. Una de las razones es fiscal: en España los traspasos entre fondos no tributan en el momento, lo que permite reequilibrar la cartera sin pasar por Hacienda cada vez. Cuando reembolses el dinero, la ganancia tributará en la base del ahorro del IRPF.</p>
@@ -274,6 +276,7 @@ ARTICLES = [
 <p><strong>Lucía</strong> aporta 100 euros al mes desde los 25 hasta los 35 años y luego deja de aportar, pero no toca el dinero. <strong>Andrés</strong> empieza a los 35 y aporta 100 euros al mes durante 30 años, hasta los 65.</p>
 <p>Lucía ha puesto de su bolsillo 12.000 euros; Andrés, 36.000. Sin embargo, con capitalización mensual, a los 65 años Lucía tendría alrededor de 69.700 euros y Andrés unos 83.600. Lucía ha aportado la tercera parte y termina con más del 80% de lo que tiene Andrés, porque su dinero ha pasado treinta años extra creciendo sin que ella hiciera nada. La lección: cada año que se adelanta el comienzo vale mucho.</p>
 <p>Esto no significa que si empiezas a los 45 no merezca la pena. Significa que el mejor momento para empezar suele ser el más cercano posible, con la cantidad que puedas permitirte sin agobios.</p>
+<!--calc:interes-compuesto-->
 <h2>La cara B: comisiones, deudas e inflación</h2>
 <p>El interés compuesto no distingue entre lo que te conviene y lo que no. Funciona igual en tu contra:</p>
 <ul>
@@ -282,6 +285,7 @@ ARTICLES = [
 <li><strong>Inflación:</strong> si los precios suben cada año, el dinero parado pierde poder de compra también de forma compuesta.</li>
 </ul>
 <p>Por eso, antes de pensar en invertir, suele tener sentido liquidar las deudas con intereses altos. Ninguna inversión razonable te va a dar de forma fiable lo que te cuesta una deuda al 20%.</p>
+<!--calc-link:comisiones-->
 <h2>Qué puede hacer la tecnología por ti</h2>
 <p>Las herramientas digitales, incluidas las basadas en inteligencia artificial, ayudan sobre todo en dos cosas: <strong>automatizar</strong> y <strong>visualizar</strong>. Automatizar aportaciones periódicas evita que tengas que decidir cada mes, y eso reduce la tentación de saltarte meses o de intentar adivinar el mejor momento. Visualizar, con simuladores y calculadoras, te ayuda a entender el efecto de cambiar una variable: empezar antes, aportar algo más o pagar menos comisiones.</p>
 <p>Puedes pedirle a un asistente de IA que te explique un cálculo paso a paso, por ejemplo:</p>
@@ -321,6 +325,7 @@ ARTICLES = [
 <li><strong>¿El producto que quieres existe en ambos formatos?</strong> Hay índices o estrategias muy concretas que solo están disponibles como ETF.</li>
 <li><strong>¿Quieres simplicidad?</strong> Muchos robo-advisors y plataformas permiten automatizar aportaciones a fondos indexados sin tener que dar órdenes en bolsa.</li>
 </ul>
+<!--calc:comisiones-->
 <p>Un asistente de IA puede ayudarte a preparar esa comparación si le das los datos que encuentres en los documentos oficiales de cada producto, como el documento de datos fundamentales. Pero los datos fiscales y de comisiones compruébalos siempre en fuentes oficiales: la Agencia Tributaria, la CNMV o la propia gestora.</p>
 <div class="takeaway"><strong>En resumen:</strong> fondos indexados y ETF pueden replicar el mismo índice con costes bajos. En España, la diferencia clave es que los fondos permiten traspasos sin tributar y los ETF no, algo que pesa mucho si piensas mover tu dinero con los años.</div>
 """},
@@ -524,6 +529,7 @@ ARTICLES = [
 <li><strong>Rentabilidad real:</strong> lo que ganas en poder de compra, que es aproximadamente la nominal menos la inflación. Si el depósito paga un 2% y la inflación es del 3%, tu rentabilidad real es negativa, de alrededor de un -1%.</li>
 </ul>
 <p>Y no olvides los impuestos: los intereses tributan, así que la rentabilidad real después de impuestos es todavía algo menor.</p>
+<!--calc-link:interes-compuesto-->
 <h2>Qué puedes hacer (sin obsesionarte)</h2>
 <p>La inflación no significa que debas invertir todo tu dinero mañana. Tener un <strong>colchón de emergencia</strong> en liquidez, suficiente para cubrir varios meses de gastos, sigue siendo sensato aunque pierda algo de valor: su función es la tranquilidad, no la rentabilidad.</p>
 <p>Para el dinero que no vas a necesitar en muchos años, la historia muestra que los activos que representan una parte de la economía real, como las acciones de empresas, han tendido a superar a la inflación en plazos largos, aunque con caídas importantes por el camino y sin ninguna garantía de que vaya a repetirse. Los productos de renta fija, como depósitos, letras del Tesoro o fondos monetarios, ofrecen más estabilidad, y su rentabilidad depende mucho de los tipos de interés de cada momento.</p>
@@ -564,6 +570,7 @@ ARTICLES = [
 <h2>Y después, automatiza</h2>
 <p>El mejor presupuesto es el que no depende de tu fuerza de voluntad. Una vez sepas cuánto puedes apartar, programa una transferencia automática a una cuenta separada el mismo día que cobras. Ese dinero formará primero tu colchón de emergencia y, cuando esté completo, podrá destinarse a objetivos a más largo plazo.</p>
 <p>Repite el análisis cada pocos meses. Los gastos cambian, y revisar te ayuda a detectar desviaciones antes de que se conviertan en costumbre.</p>
+<!--calc:fire-->
 <h2>Los límites de la herramienta</h2>
 <p>Recuerda que un chatbot puede equivocarse al sumar o al clasificar, así que verifica los totales importantes con una hoja de cálculo. Y no es un asesor financiero: puede ayudarte a ordenar tus números, pero no conoce toda tu situación ni asume responsabilidad por sus sugerencias.</p>
 <div class="takeaway"><strong>En resumen:</strong> descarga tus movimientos, anonimízalos, deja que la IA los clasifique y te señale las fugas, y conviértelo en un presupuesto con ahorro automático. Es una de las formas más útiles y sencillas de aprovechar estas herramientas en tus finanzas.</div>

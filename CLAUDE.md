@@ -6,6 +6,8 @@ Web estática de divulgación sobre inteligencia artificial e inversión, en esp
 - `build/content.py`: lista `ARTICLES`, un diccionario por artículo. **Es la única fuente del contenido.**
 - `build/build.py`: genera todo `docs/` (portada, artículos, archivo, páginas legales, sitemap, ads.txt). Ejecuta `python3 build/build.py` después de cualquier cambio.
 - `docs/estilos.css`: estilos (se edita a mano, el generador no lo toca).
+- `build/tools.py`: textos de las calculadoras (sección Herramientas, `docs/herramientas/`). Los formularios los genera `build.py`; los cálculos están en `docs/calculadoras.js` (a mano).
+- Para incrustar una calculadora en un artículo, pon en su `body` `<!--calc:interes-compuesto-->`, `<!--calc:fire-->` o `<!--calc:comisiones-->` (calculadora completa) o `<!--calc-link:...-->` (recuadro con enlace). Úsalo cuando el artículo trate ese tema.
 - Nunca edites a mano los `.html` de `docs/`: se sobrescriben al generar.
 
 ## Cómo añadir un artículo nuevo
