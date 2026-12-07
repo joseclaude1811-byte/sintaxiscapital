@@ -165,4 +165,326 @@ ARTICLES = [
 </ul>
 <div class="takeaway"><strong>En resumen:</strong> nadie sabe con certeza si hay una burbuja hasta que estalla o no. Lo que sí está en tu mano es no apostarlo todo a una sola carta.</div>
 """},
+{
+"slug": "interes-compuesto-explicado",
+"cat": "Guía",
+"title": "Interés compuesto: la regla aburrida que explica casi todo en la inversión",
+"dek": "Por qué empezar diez años antes puede importar más que elegir el producto perfecto, explicado con números sencillos.",
+"iso": "2026-12-07",
+"seed": 101,
+"body": """
+<p>Si tuvieras que quedarte con una sola idea de todo lo que se ha escrito sobre inversión, probablemente debería ser esta: el dinero que ganas también puede generar ganancias. Eso es el interés compuesto. No tiene nada de mágico ni de secreto, pero sus efectos a largo plazo son tan poco intuitivos que mucha gente los subestima hasta que es tarde.</p>
+<p>En este artículo vamos a verlo con ejemplos sencillos, sin fórmulas complicadas, y también vamos a hablar de su cara B: el mismo mecanismo que hace crecer tus ahorros hace crecer tus deudas y tus comisiones.</p>
+<h2>Interés simple frente a interés compuesto</h2>
+<p>Imagina que guardas 1.000 euros en un producto que da un 5% al año. Con <strong>interés simple</strong>, cada año cobras 50 euros calculados siempre sobre los 1.000 iniciales. Al cabo de 20 años habrías ganado 1.000 euros: tendrías 2.000.</p>
+<p>Con <strong>interés compuesto</strong>, los intereses de cada año se suman al capital y el año siguiente generan su propio rendimiento. El primer año ganas 50 euros, pero el segundo calculas el 5% sobre 1.050, y así sucesivamente. Al cabo de 20 años tendrías unos 2.653 euros. La diferencia, más de 650 euros, sale solo de dejar que los intereses trabajen.</p>
+<p>Y lo llamativo es cómo se reparte ese crecimiento en el tiempo. En los primeros años las dos opciones casi no se distinguen. Es a partir de la segunda década cuando la curva del interés compuesto empieza a separarse con claridad. Por eso a menudo se dice que el ingrediente principal no es la rentabilidad, sino el tiempo.</p>
+<h2>La regla del 72, tu calculadora mental</h2>
+<p>Hay un truco muy útil para hacerte una idea rápida: divide 72 entre la rentabilidad anual y obtendrás, aproximadamente, los años que tarda tu dinero en duplicarse.</p>
+<ul>
+<li>Al 2% anual, el dinero se duplica en unos 36 años.</li>
+<li>Al 4%, en unos 18 años.</li>
+<li>Al 6%, en unos 12 años.</li>
+<li>Al 8%, en unos 9 años.</li>
+</ul>
+<p>Es una aproximación, no un cálculo exacto, pero funciona bastante bien para rentabilidades moderadas. Y sirve también al revés: si alguien te promete duplicar tu dinero en un año, la regla te dice que te está hablando de rentabilidades del orden del 72% anual. Ahí deberían saltar todas las alarmas.</p>
+<h2>Empezar pronto frente a aportar más</h2>
+<p>Veamos un ejemplo con dos personas imaginarias que consiguen la misma rentabilidad, un 5% anual, durante toda su vida.</p>
+<p><strong>Lucía</strong> aporta 100 euros al mes desde los 25 hasta los 35 años y luego deja de aportar, pero no toca el dinero. <strong>Andrés</strong> empieza a los 35 y aporta 100 euros al mes durante 30 años, hasta los 65.</p>
+<p>Lucía ha puesto de su bolsillo 12.000 euros; Andrés, 36.000. Sin embargo, con capitalización mensual, a los 65 años Lucía tendría alrededor de 69.700 euros y Andrés unos 83.600. Lucía ha aportado la tercera parte y termina con más del 80% de lo que tiene Andrés, porque su dinero ha pasado treinta años extra creciendo sin que ella hiciera nada. La lección: cada año que se adelanta el comienzo vale mucho.</p>
+<p>Esto no significa que si empiezas a los 45 no merezca la pena. Significa que el mejor momento para empezar suele ser el más cercano posible, con la cantidad que puedas permitirte sin agobios.</p>
+<h2>La cara B: comisiones, deudas e inflación</h2>
+<p>El interés compuesto no distingue entre lo que te conviene y lo que no. Funciona igual en tu contra:</p>
+<ul>
+<li><strong>Comisiones:</strong> una diferencia de un 1% anual en costes parece pequeña, pero se acumula año tras año sobre un capital cada vez mayor. En horizontes de 20 o 30 años puede comerse una parte considerable del resultado final.</li>
+<li><strong>Deudas caras:</strong> las tarjetas revolving o los créditos rápidos aplican intereses sobre intereses. Si solo pagas el mínimo, la deuda puede crecer más deprisa de lo que la amortizas.</li>
+<li><strong>Inflación:</strong> si los precios suben cada año, el dinero parado pierde poder de compra también de forma compuesta.</li>
+</ul>
+<p>Por eso, antes de pensar en invertir, suele tener sentido liquidar las deudas con intereses altos. Ninguna inversión razonable te va a dar de forma fiable lo que te cuesta una deuda al 20%.</p>
+<h2>Qué puede hacer la tecnología por ti</h2>
+<p>Las herramientas digitales, incluidas las basadas en inteligencia artificial, ayudan sobre todo en dos cosas: <strong>automatizar</strong> y <strong>visualizar</strong>. Automatizar aportaciones periódicas evita que tengas que decidir cada mes, y eso reduce la tentación de saltarte meses o de intentar adivinar el mejor momento. Visualizar, con simuladores y calculadoras, te ayuda a entender el efecto de cambiar una variable: empezar antes, aportar algo más o pagar menos comisiones.</p>
+<p>Puedes pedirle a un asistente de IA que te explique un cálculo paso a paso, por ejemplo:</p>
+<p class="prompt">"Explícame cuánto tendría si invierto 150 euros al mes durante 25 años con una rentabilidad anual del 4%, y muéstrame cómo cambia el resultado si las comisiones son del 0,2% o del 1,5% al año."</p>
+<p>Eso sí, comprueba siempre las cuentas con una calculadora o una hoja de cálculo, porque los chatbots pueden equivocarse con los números. Y recuerda que cualquier simulación supone una rentabilidad constante que en la vida real no existe: los mercados suben y bajan, y algunos años pierden dinero.</p>
+<div class="takeaway"><strong>En resumen:</strong> el interés compuesto premia la paciencia y castiga los costes. Empezar pronto, mantener comisiones bajas y evitar deudas caras suele pesar más en el resultado final que buscar la inversión perfecta.</div>
+"""},
+{
+"slug": "fondos-indexados-y-etf-diferencias",
+"cat": "Guía",
+"title": "Fondos indexados y ETF: en qué se parecen y en qué no (sobre todo en Hacienda)",
+"dek": "Pueden seguir exactamente al mismo índice, pero en España no se compran igual ni tributan igual.",
+"iso": "2026-12-07",
+"seed": 113,
+"body": """
+<p>Si has empezado a leer sobre inversión pasiva, habrás visto que casi todo el mundo recomienda lo mismo: productos baratos que copian un índice en lugar de intentar batirlo. Hasta ahí todo claro. El lío empieza cuando descubres que hay dos formas principales de hacerlo, los fondos indexados y los ETF, y que en España la diferencia entre ellos no es solo técnica: tiene consecuencias fiscales.</p>
+<p>Este artículo es divulgativo y general. No es asesoramiento fiscal ni una recomendación de producto. Si tu situación tiene particularidades, consulta con un profesional.</p>
+<h2>Lo que tienen en común</h2>
+<p>Un <strong>fondo indexado</strong> y un <strong>ETF</strong> (siglas en inglés de fondo cotizado) pueden perseguir exactamente el mismo objetivo: replicar un índice, como el MSCI World, el S&amp;P 500 o el Eurostoxx 50. En ambos casos no hay un gestor eligiendo qué empresas comprar, sino una regla: si una empresa entra en el índice, el producto la compra; si sale, la vende.</p>
+<p>Gracias a eso, los dos suelen tener costes mucho más bajos que los fondos de gestión activa, y los dos ofrecen diversificación instantánea: con una sola compra tienes un trocito de cientos o miles de empresas.</p>
+<h2>Diferencia 1: cómo se compran y venden</h2>
+<p>Un <strong>ETF cotiza en bolsa</strong> como si fuera una acción. Lo compras a través de un bróker, su precio cambia durante toda la sesión y puedes poner órdenes con un precio límite. Necesitas una cuenta de valores y, normalmente, pagas una comisión por cada operación.</p>
+<p>Un <strong>fondo indexado no cotiza</strong>. Lo suscribes a través de una gestora, un banco o una plataforma de fondos, y el precio al que entras se calcula una vez al día, con el valor liquidativo al cierre. No sabes el precio exacto en el momento en que das la orden.</p>
+<p>En la práctica, para alguien que aporta una cantidad fija cada mes y no tiene prisa, esa diferencia importa poco. Para quien quiere operar con más control sobre el precio, el ETF ofrece más flexibilidad.</p>
+<h2>Diferencia 2: la fiscalidad de los traspasos en España</h2>
+<p>Aquí está la gran diferencia para un inversor residente en España. La Ley del IRPF permite <strong>traspasar el dinero de un fondo de inversión a otro sin tributar</strong> en ese momento, siempre que se cumplan ciertos requisitos. La ganancia no desaparece: se arrastra al nuevo fondo y se paga cuando finalmente reembolses el dinero y lo saques del sistema de fondos. Pero mientras tanto, todo ese importe sigue trabajando.</p>
+<p>Esa ventaja <strong>no se aplica a los ETF</strong>. La ley excluye expresamente a los fondos cotizados españoles y, desde el 1 de enero de 2022, también a los extranjeros que cotizan en bolsa. Hay una excepción transitoria para ciertas participaciones compradas antes de esa fecha, con condiciones concretas. En la práctica, si vendes un ETF con ganancias para comprar otro, esa ganancia tributa ese mismo año en la base del ahorro del IRPF, cuyos tipos van del 19% al 30% según el importe.</p>
+<p>¿Por qué importa? Porque a lo largo de una vida inversora es normal querer cambiar de producto: porque aparece uno más barato, porque cambias de estrategia o porque quieres ajustar el peso de cada parte de tu cartera. Con fondos puedes hacerlo sin pasar por Hacienda en cada cambio; con ETF, no.</p>
+<h2>Diferencia 3: dividendos y retenciones</h2>
+<p>Tanto fondos como ETF pueden ser de <strong>acumulación</strong> (reinvierten automáticamente los dividendos de las empresas) o de <strong>distribución</strong> (te los pagan). Si eliges distribución, esos pagos tributan cada año en tu declaración. Con acumulación, la tributación se aplaza hasta que vendes, lo que deja actuar más al interés compuesto.</p>
+<p>Otro detalle: al reembolsar un fondo, la entidad practica una retención a cuenta del IRPF, mientras que en la venta de un ETF cotizado en un mercado regulado normalmente no hay retención. En ambos casos el resultado final se ajusta en la declaración de la renta.</p>
+<h2>Entonces, ¿cuál elegir?</h2>
+<p>No hay una respuesta universal, pero sí algunas preguntas que te ayudan a decidir:</p>
+<ul>
+<li><strong>¿Piensas hacer cambios en tu cartera a lo largo de los años?</strong> Si es así, la posibilidad de traspasar sin tributar de los fondos es una ventaja relevante.</li>
+<li><strong>¿Qué costes totales tiene cada opción?</strong> Compara la comisión anual del producto (el TER o gastos corrientes) y también las comisiones de compra, venta y custodia de la plataforma.</li>
+<li><strong>¿El producto que quieres existe en ambos formatos?</strong> Hay índices o estrategias muy concretas que solo están disponibles como ETF.</li>
+<li><strong>¿Quieres simplicidad?</strong> Muchos robo-advisors y plataformas permiten automatizar aportaciones a fondos indexados sin tener que dar órdenes en bolsa.</li>
+</ul>
+<p>Un asistente de IA puede ayudarte a preparar esa comparación si le das los datos que encuentres en los documentos oficiales de cada producto, como el documento de datos fundamentales. Pero los datos fiscales y de comisiones compruébalos siempre en fuentes oficiales: la Agencia Tributaria, la CNMV o la propia gestora.</p>
+<div class="takeaway"><strong>En resumen:</strong> fondos indexados y ETF pueden replicar el mismo índice con costes bajos. En España, la diferencia clave es que los fondos permiten traspasos sin tributar y los ETF no, algo que pesa mucho si piensas mover tu dinero con los años.</div>
+"""},
+{
+"slug": "estafas-deepfake-famosos-inversion",
+"cat": "Alerta",
+"title": "Famosos que nunca dijeron eso: cómo funcionan las estafas de inversión con deepfakes",
+"dek": "Vídeos y voces generados con IA, webs que imitan periódicos y una llamada que llega después. Así se monta el engaño y así lo desmontas.",
+"iso": "2026-12-07",
+"seed": 127,
+"body": """
+<p>Un presentador conocido aparece en un vídeo explicando que ha descubierto una plataforma que le hace ganar dinero cada día. Un empresario famoso "revela" en una supuesta entrevista el método que los bancos no quieren que conozcas. El vídeo parece real, la voz suena igual que la suya y el anuncio enlaza a una página con aspecto de periódico serio. Nada de eso es verdad.</p>
+<p>La Comisión Nacional del Mercado de Valores (CNMV) lleva tiempo alertando de este tipo de fraudes. En sus avisos describe anuncios en redes sociales que usan la imagen de actores, cantantes e incluso responsables públicos para atribuirles declaraciones que nunca hicieron, a veces con voces simuladas mediante inteligencia artificial y con páginas que imitan a medios de comunicación. Todo conduce a una entidad que no está autorizada para ofrecer servicios de inversión.</p>
+<h2>Qué es un deepfake y por qué ahora es tan fácil</h2>
+<p>Un <em>deepfake</em> es un vídeo, una imagen o un audio generado o manipulado con IA para que parezca que una persona real dice o hace algo que nunca dijo ni hizo. Hace unos años crear uno convincente requería conocimientos técnicos y muchas horas. Hoy existen herramientas que clonan una voz a partir de pocos segundos de grabación o que sincronizan los labios de alguien con un texto nuevo.</p>
+<p>Los famosos son el objetivo perfecto: hay horas de vídeo suyas disponibles en internet, el público confía en ellos y su cara capta la atención mientras haces scroll. El estafador no necesita que el vídeo sea perfecto; le basta con que lo parezca durante los cinco segundos en que decides si haces clic.</p>
+<h2>Cómo es el recorrido de la estafa</h2>
+<p>Aunque cambian los nombres y las caras, el guion suele repetirse:</p>
+<ul>
+<li><strong>El anuncio:</strong> un vídeo o una noticia falsa con un famoso que promete ganancias rápidas, a menudo con criptomonedas o con un "robot de trading con IA".</li>
+<li><strong>El formulario:</strong> te piden nombre, teléfono y correo para "darte acceso". A partir de aquí, tus datos ya están en manos de los estafadores, y la CNMV ha advertido de que estos formularios pueden alimentar redes que venden los datos a terceros.</li>
+<li><strong>La llamada:</strong> un supuesto asesor, muy amable, te explica que basta con una inversión inicial pequeña, normalmente de unos pocos cientos de euros.</li>
+<li><strong>Las ganancias falsas:</strong> en tu panel de usuario ves que tu dinero crece. Incluso pueden dejarte retirar una cantidad pequeña para ganarse tu confianza.</li>
+<li><strong>La presión:</strong> te animan a invertir más, a veces pidiéndote que instales programas de acceso remoto "para ayudarte" o que pidas un préstamo.</li>
+<li><strong>El final:</strong> cuando intentas sacar el dinero aparecen comisiones, impuestos inventados o bloqueos. Después, silencio.</li>
+</ul>
+<h2>Señales para detectarlo en segundos</h2>
+<p>No hace falta ser experto en IA para protegerte. Fíjate en el contexto más que en la calidad del vídeo:</p>
+<ul>
+<li><strong>Ganancias garantizadas o muy altas en poco tiempo.</strong> Ninguna inversión legítima garantiza rentabilidades elevadas sin riesgo.</li>
+<li><strong>Prisas.</strong> "Plazas limitadas", "solo hoy", "el banco quiere cerrar esto". La urgencia sirve para que no te pares a pensar.</li>
+<li><strong>Un famoso que no tiene nada que ver con las finanzas</strong> recomendando una plataforma concreta. Si fuera cierto, lo verías en su web o sus redes oficiales y en medios reales.</li>
+<li><strong>La web del "periódico"</strong> tiene una dirección extraña, los enlaces del menú no funcionan o todos llevan al mismo sitio.</li>
+<li><strong>Detalles técnicos raros:</strong> labios que no encajan del todo con el audio, parpadeos poco naturales, una voz algo plana o cortes bruscos. Pero no confíes solo en esto, porque la tecnología mejora cada mes.</li>
+</ul>
+<h2>Cómo comprobarlo antes de dar un euro</h2>
+<p>La regla de oro es sencilla: <strong>antes de invertir, comprueba que la entidad está autorizada</strong>. En España puedes buscarla en los registros oficiales de la CNMV y consultar su lista de advertencias sobre entidades no autorizadas, los llamados "chiringuitos financieros". Si te ofrecen un depósito o un préstamo, la referencia es el Banco de España. Ojo: que una empresa no aparezca en las advertencias no significa que esté autorizada, y los estafadores a veces clonan el nombre de entidades reales, así que compara también la web y el teléfono con los del registro.</p>
+<p>Si ya has caído, no te avergüences: estas estafas están diseñadas por profesionales. Deja de enviar dinero, avisa a tu banco cuanto antes, guarda todas las pruebas (capturas, correos, números de teléfono) y denuncia ante la Policía Nacional, la Guardia Civil o el juzgado. Y desconfía de cualquiera que te contacte después ofreciéndote recuperar el dinero a cambio de un pago por adelantado: es muy habitual que sea una segunda estafa.</p>
+<div class="takeaway"><strong>En resumen:</strong> si un famoso te promete dinero fácil en un anuncio, da por hecho que es falso. No juzgues por lo real que parece el vídeo, sino por lo que te pide, y comprueba siempre en la CNMV quién está detrás antes de invertir.</div>
+"""},
+{
+"slug": "comprobar-entidad-autorizada-cnmv",
+"cat": "Práctico",
+"title": "Cómo comprobar en cinco minutos si una plataforma de inversión es legal",
+"dek": "Una guía paso a paso para usar los registros de la CNMV y el Banco de España antes de confiar tu dinero a nadie.",
+"iso": "2026-12-07",
+"seed": 131,
+"body": """
+<p>Cada vez es más fácil abrir una cuenta de inversión desde el móvil. Eso es una buena noticia, pero también significa que es más fácil caer en una plataforma que no tiene permiso para operar. La buena noticia es que comprobarlo es gratis, rápido y está al alcance de cualquiera. Solo hay que saber dónde mirar.</p>
+<p>Esta guía te explica, paso a paso, qué consultar antes de enviar dinero a una empresa que te ofrece invertir, ya sea en bolsa, en fondos, en divisas o en criptoactivos.</p>
+<h2>Paso 1: apunta los datos exactos de la empresa</h2>
+<p>Antes de buscar nada, recopila tres cosas: el <strong>nombre legal completo</strong> de la sociedad (no solo la marca comercial), la <strong>dirección web</strong> exacta y, si lo tienes, el <strong>número de registro</strong> que dice tener. Las plataformas legales suelen mostrar estos datos al pie de su web o en su aviso legal.</p>
+<p>Si no encuentras el nombre de la sociedad que hay detrás, ni un domicilio, ni un número de registro, ya tienes la primera señal de alarma. Una entidad autorizada no tiene ningún motivo para esconder quién es.</p>
+<h2>Paso 2: búscala en los registros de la CNMV</h2>
+<p>La Comisión Nacional del Mercado de Valores es el organismo que supervisa en España a quienes prestan servicios de inversión. En su web tiene un buscador de entidades donde puedes comprobar si una empresa está registrada y para qué está autorizada.</p>
+<p>Al consultar, fíjate en estos detalles:</p>
+<ul>
+<li><strong>Tipo de entidad:</strong> agencia o sociedad de valores, gestora de fondos, empresa de asesoramiento financiero, entidad de crédito, etc.</li>
+<li><strong>Servicios autorizados:</strong> no es lo mismo estar autorizado para asesorar que para custodiar tu dinero o ejecutar órdenes.</li>
+<li><strong>Entidades extranjeras:</strong> muchas plataformas de otros países de la Unión Europea operan en España mediante el llamado pasaporte comunitario. En ese caso aparecen en los registros de la CNMV como entidades que prestan servicios en España, y su supervisor principal es el de su país de origen.</li>
+<li><strong>Criptoactivos:</strong> la CNMV también publica información sobre los proveedores de servicios de criptoactivos autorizados bajo la normativa europea.</li>
+</ul>
+<h2>Paso 3: revisa las advertencias</h2>
+<p>La CNMV publica advertencias sobre entidades no autorizadas, popularmente llamadas "chiringuitos financieros". En la misma sección se recogen también avisos de supervisores de otros países, a través de la red internacional de reguladores de valores (IOSCO).</p>
+<p>Aquí conviene tener muy presente una idea: <strong>no aparecer en la lista de advertencias no significa estar autorizado</strong>. Los estafadores cambian de nombre y de web constantemente, y los supervisores no pueden detectar todos los casos a tiempo. La comprobación que de verdad vale es la del paso anterior: que la entidad esté en el registro oficial.</p>
+<h2>Paso 4: cuidado con los clones</h2>
+<p>Una táctica cada vez más común es suplantar a una entidad real. El estafador usa el nombre de una empresa legal, incluso su número de registro, pero con una web, un correo o un teléfono distintos. Por eso no basta con encontrar el nombre en el registro: <strong>compara la web y los datos de contacto</strong> con los que figuran en la información oficial. Si no coinciden, desconfía y contacta con la entidad real a través de los canales que aparecen en el registro, nunca con los que te han facilitado.</p>
+<h2>Paso 5: si te ofrecen un depósito o un préstamo, mira en el Banco de España</h2>
+<p>Los bancos y otras entidades de crédito, así como las entidades de pago y de dinero electrónico, se consultan en el registro del Banco de España. Si alguien te ofrece un depósito con una rentabilidad muy por encima del mercado, o un préstamo a cambio de pagar antes unos gastos, compruébalo ahí.</p>
+<h2>Cómo puede ayudarte la IA (y cómo no)</h2>
+<p>Un chatbot puede ser útil para preparar la búsqueda: por ejemplo, para leer el aviso legal de una web y localizar el nombre de la sociedad y su número de registro, o para explicarte qué significa cada tipo de entidad.</p>
+<p class="prompt">"Te pego el aviso legal de una plataforma de inversión. Dime qué sociedad hay detrás, en qué país está registrada, qué número de registro indica y qué supervisor menciona. No inventes nada que no aparezca en el texto."</p>
+<p>Lo que <strong>no</strong> debes hacer es preguntarle al chatbot si una empresa es fiable y quedarte con su respuesta. Los modelos de lenguaje pueden tener información desactualizada o directamente inventarla. La única fuente válida es el registro oficial, consultado por ti mismo.</p>
+<h2>Si ya has invertido y tienes dudas</h2>
+<p>No envíes más dinero, aunque te digan que es para desbloquear tus ganancias. Avisa a tu banco, guarda todas las comunicaciones y denuncia ante la policía. Para resolver dudas, la CNMV dispone de un servicio de atención al inversor al que puedes acudir por teléfono o a través de su web.</p>
+<div class="takeaway"><strong>En resumen:</strong> antes de invertir, busca la entidad en el registro oficial, revisa las advertencias, compara la web y los teléfonos con los oficiales y no te fíes de lo que diga un chatbot. Son cinco minutos que pueden ahorrarte mucho dinero.</div>
+"""},
+{
+"slug": "por-que-los-chatbots-se-inventan-datos",
+"cat": "Cómo funciona",
+"title": "Por qué los chatbots se inventan datos financieros (y cómo pillarlos)",
+"dek": "Las llamadas alucinaciones no son un fallo puntual, sino una consecuencia de cómo funcionan estos modelos. Entenderlo te protege.",
+"iso": "2026-12-07",
+"seed": 149,
+"body": """
+<p>Le preguntas a un asistente de IA por el beneficio de una empresa el año pasado y te da una cifra precisa, con decimales y en un tono totalmente seguro. Lo compruebas en el informe anual y no se parece en nada. No es que el chatbot quiera engañarte. Es que, en cierto sentido, no sabe que no lo sabe.</p>
+<p>A este fenómeno se le llama <strong>alucinación</strong>: el modelo genera información falsa que suena perfectamente plausible. En temas de dinero, puede salir caro. Vamos a ver por qué ocurre y qué hacer para que no te pille desprevenido.</p>
+<h2>Un modelo de lenguaje predice texto, no consulta una base de datos</h2>
+<p>Los chatbots más conocidos se basan en <strong>grandes modelos de lenguaje</strong>. Durante su entrenamiento leen enormes cantidades de texto y aprenden a predecir qué palabra viene a continuación en una frase. Con suficiente escala, esa habilidad aparentemente simple les permite redactar, resumir, traducir y razonar de forma sorprendente.</p>
+<p>Pero hay un matiz importante: el modelo no guarda una tabla con los resultados de cada empresa. Guarda patrones estadísticos. Cuando le pides una cifra concreta, genera la respuesta que le parece más probable según esos patrones. Si el dato aparecía muchas veces en su entrenamiento, es probable que acierte. Si era raro, reciente o ambiguo, puede producir un número con la forma correcta pero el valor equivocado.</p>
+<h2>Por qué responde con tanta seguridad</h2>
+<p>Un artículo publicado en 2025 por investigadores de OpenAI planteaba una explicación interesante: buena parte de las alucinaciones se mantienen porque los modelos se entrenan y se evalúan de forma que premia acertar más que reconocer la duda. Es como un examen tipo test sin penalización por fallar: contestar algo al azar da más puntos que dejarlo en blanco. Si el sistema aprende que "no lo sé" nunca puntúa, tiende a arriesgar.</p>
+<p>A eso se suma que el tono del texto no depende de la certeza del dato. Un modelo puede escribir con la misma fluidez una cifra correcta que una inventada. Nuestra intuición, acostumbrada a que la gente segura suele saber de lo que habla, nos juega aquí una mala pasada.</p>
+<h2>Los datos financieros son terreno abonado</h2>
+<p>Hay varios motivos por los que las finanzas son especialmente propensas a los errores:</p>
+<ul>
+<li><strong>Cambian constantemente:</strong> precios, tipos de interés, resultados trimestrales, normativa. Un modelo tiene una fecha de corte en su entrenamiento y lo que pasó después no lo conoce, salvo que busque en internet.</li>
+<li><strong>Se parecen mucho entre sí:</strong> ingresos, beneficio bruto, beneficio neto, beneficio por acción... Es fácil mezclar conceptos o años.</li>
+<li><strong>Las cifras tienen una forma predecible:</strong> "unos 3.400 millones de euros" suena razonable para muchas empresas, aunque sea falso para la que preguntas.</li>
+<li><strong>Las fuentes pueden ser confusas:</strong> distintas monedas, ejercicios fiscales que no coinciden con el año natural o cifras ajustadas frente a cifras contables.</li>
+</ul>
+<h2>Cómo pillar una alucinación</h2>
+<p>No hace falta renunciar a estas herramientas. Basta con usarlas con algunas reglas:</p>
+<ul>
+<li><strong>Pide la fuente.</strong> Si el asistente tiene acceso a internet, pídele el enlace exacto del que saca cada dato y ábrelo tú. Si no puede darte una fuente verificable, trata la cifra como sospechosa.</li>
+<li><strong>Dale tú los documentos.</strong> Es mucho más fiable pegar o adjuntar el informe de resultados y pedirle que trabaje solo con ese texto que preguntarle de memoria.</li>
+<li><strong>Autorízale a decir que no sabe.</strong> Indícalo de forma explícita en tu petición.</li>
+<li><strong>Haz la misma pregunta de otra forma.</strong> Si las respuestas no coinciden, al menos una es falsa.</li>
+<li><strong>Revisa la coherencia.</strong> Si el margen que te da no encaja con los ingresos y el beneficio que te ha dado antes, algo falla.</li>
+</ul>
+<p>Un ejemplo de petición más segura:</p>
+<p class="prompt">"Usa solo el informe que te adjunto. Dime los ingresos y el beneficio neto del último ejercicio, con la página donde aparece cada dato. Si algún dato no está en el documento, escribe 'no aparece' en lugar de estimarlo."</p>
+<h2>Lo que esto significa para tus decisiones</h2>
+<p>Un asistente de IA es un buen compañero para entender conceptos, ordenar información o preparar preguntas. Pero no es una fuente primaria. Las cifras que vayas a usar para decidir dónde pones tu dinero deben salir de documentos oficiales: las cuentas publicadas por la empresa, los registros del supervisor o los datos de la propia gestora del producto.</p>
+<div class="takeaway"><strong>En resumen:</strong> los chatbots generan texto probable, no datos verificados, y lo hacen con la misma seguridad cuando aciertan que cuando se equivocan. Úsalos para pensar mejor, pero comprueba siempre cada cifra en la fuente original.</div>
+"""},
+{
+"slug": "sesgos-del-inversor",
+"cat": "Cómo funciona",
+"title": "Tu peor enemigo como inversor eres tú: siete sesgos que nos cuestan dinero",
+"dek": "La psicología explica por qué vendemos en pánico, compramos en euforia y nos creemos más listos que el mercado.",
+"iso": "2026-12-07",
+"seed": 157,
+"body": """
+<p>Podrías tener acceso a la mejor información del mundo y aun así tomar malas decisiones con tu dinero. No por falta de inteligencia, sino porque el cerebro humano utiliza atajos mentales que funcionan bien en muchas situaciones de la vida diaria, pero que en los mercados financieros suelen jugarnos en contra.</p>
+<p>La economía conductual, una rama que mezcla psicología y economía, lleva décadas estudiando estos atajos. Psicólogos como Daniel Kahneman y Amos Tversky describieron muchos de ellos, y Kahneman recibió el Premio Nobel de Economía en 2002 en buena parte por ese trabajo. Estos son siete de los que más afectan al inversor particular.</p>
+<h2>1. Aversión a las pérdidas</h2>
+<p>Perder 100 euros nos duele más de lo que nos alegra ganar 100 euros. Esta asimetría hace que muchas personas vendan en cuanto su inversión cae, para cortar el sufrimiento, o que no inviertan nunca por miedo a ver números rojos, aunque a largo plazo su dinero parado pierda valor con la inflación.</p>
+<h2>2. Efecto disposición</h2>
+<p>Muy relacionado con el anterior: tendemos a vender rápido lo que ha subido, para "asegurar" la ganancia, y a mantener lo que ha bajado, esperando a "recuperar". El resultado es una cartera que se queda con lo peor y se deshace de lo mejor. La pregunta útil no es cuánto pagaste, sino si hoy volverías a comprar esa inversión.</p>
+<h2>3. Exceso de confianza</h2>
+<p>La mayoría de la gente se considera mejor conductor que la media, lo cual es estadísticamente imposible. Con la inversión pasa algo parecido: tras un par de aciertos, atribuimos el éxito a nuestro talento y no a la suerte. Eso lleva a operar demasiado, a concentrar la cartera y a asumir más riesgo del razonable. Y cada operación tiene costes.</p>
+<h2>4. Sesgo de confirmación</h2>
+<p>Cuando ya hemos decidido que algo es buena idea, buscamos información que nos dé la razón e ignoramos la que nos la quita. Los algoritmos de las redes sociales, que nos muestran más de lo que ya nos gusta, amplifican este sesgo. Si solo sigues a gente entusiasta de un activo, siempre te parecerá una oportunidad.</p>
+<h2>5. Efecto rebaño</h2>
+<p>Si todo el mundo está comprando algo, sentimos que debemos entrar también, aunque no sepamos bien por qué. A veces se le llama FOMO, del inglés <em>fear of missing out</em>, el miedo a quedarse fuera. Muchas burbujas de la historia financiera se alimentaron de este impulso, y cuando el rebaño da la vuelta, la salida es estrecha para todos.</p>
+<h2>6. Anclaje</h2>
+<p>Nos quedamos fijados en un número de referencia aunque ya no sea relevante: el precio al que compramos, el máximo histórico de una acción o una previsión que leímos hace meses. "Volverá a 50 euros, que es donde estaba" es un razonamiento de anclaje: el mercado no sabe ni le importa a qué precio entraste.</p>
+<h2>7. Sesgo de lo reciente</h2>
+<p>Damos más peso a lo que ha pasado en los últimos meses que a lo que ha ocurrido en décadas. Tras una buena racha, creemos que seguirá; tras una caída, que el mundo se acaba. Por eso tantas personas entran en el mercado cerca de los máximos y salen cerca de los mínimos.</p>
+<h2>¿Puede la IA corregir nuestros sesgos?</h2>
+<p>En parte, sí. Una de las ventajas reales de los sistemas automáticos, como los robo-advisors, es que aplican reglas sin emociones: aportan cada mes, reequilibran la cartera cuando se desvía y no venden por miedo. Un asistente de IA también puede hacer de abogado del diablo si se lo pides:</p>
+<p class="prompt">"Quiero vender todos mis fondos porque el mercado ha caído un 15% este mes. Hazme las preguntas que haría un planificador financiero prudente antes de tomar esta decisión, y señálame qué sesgos podrían estar influyéndome."</p>
+<p>Pero la IA no es inmune: los modelos se entrenan con textos humanos y pueden reproducir nuestras mismas exageraciones, y además tienden a darte la razón si se la pides con insistencia. Además, ninguna herramienta te impide pulsar el botón de vender en un mal día. La mejor defensa sigue siendo tener un plan por escrito antes de que lleguen las emociones: cuánto inviertes, en qué, durante cuánto tiempo y qué harás si el mercado cae.</p>
+<div class="takeaway"><strong>En resumen:</strong> los sesgos cognitivos no se eliminan, pero se pueden gestionar. Automatizar las decisiones, escribir un plan y desconfiar de tus impulsos en los momentos de euforia o de pánico suele proteger tu dinero más que cualquier predicción.</div>
+"""},
+{
+"slug": "flash-crash-2010-algoritmos",
+"cat": "Mercados",
+"title": "36 minutos de pánico: lo que el 'flash crash' de 2010 enseñó sobre los algoritmos",
+"dek": "Un jueves de mayo, Wall Street perdió casi un billón de dólares de valor y lo recuperó en minutos. La historia sigue siendo una lección.",
+"iso": "2026-12-07",
+"seed": 163,
+"body": """
+<p>El 6 de mayo de 2010, a media tarde en Nueva York, los mercados estadounidenses vivieron uno de los episodios más extraños de su historia. En cuestión de minutos, el índice Dow Jones se desplomó cerca de 1.000 puntos, alrededor de un 9%. Algunas acciones de grandes empresas llegaron a cotizar a un céntimo de dólar y otras a precios absurdamente altos. Poco después, la mayor parte de la caída se había recuperado.</p>
+<p>Aquello se bautizó como el <em>flash crash</em>, el desplome relámpago. Más de quince años después sigue siendo el ejemplo de referencia de lo que puede pasar cuando el mercado está dominado por máquinas que operan a una velocidad que ningún humano puede seguir.</p>
+<h2>Qué pasó aquel día</h2>
+<p>El contexto ya era nervioso: Europa estaba en plena crisis de deuda griega y los mercados llevaban toda la jornada a la baja. Hacia las 14:32, hora de Nueva York, empezó la parte más intensa del episodio, que duró unos 36 minutos.</p>
+<p>Según el informe conjunto que publicaron meses después los dos grandes supervisores estadounidenses, la SEC y la CFTC, el detonante fue una orden de venta muy grande: un gestor de fondos lanzó, mediante un algoritmo, la venta de 75.000 contratos de futuros sobre el S&amp;P 500, valorados en unos 4.100 millones de dólares, para cubrir el riesgo de su cartera. El algoritmo estaba programado para vender según el volumen negociado, sin tener en cuenta ni el precio ni el tiempo.</p>
+<h2>La espiral</h2>
+<p>Aquí entra en juego la parte más interesante. Muchas de las órdenes de compra que absorbieron esas ventas venían de operadores de alta frecuencia, programas que compran y venden en milisegundos. Cuando empezaron a acumular contratos y vieron que el precio seguía cayendo, comenzaron a revenderlos rápidamente entre ellos. Eso disparó el volumen negociado. Y como el algoritmo vendedor estaba atado al volumen, interpretó que el mercado tenía mucha actividad y aceleró sus ventas.</p>
+<p>Al mismo tiempo, muchos creadores de mercado, que normalmente ofrecen precios de compra y venta de forma continua, se retiraron ante la confusión. Con menos compradores dispuestos, algunas órdenes de venta se ejecutaron contra lo único que quedaba en el libro: ofertas simbólicas de un céntimo. Por eso aparecieron esos precios absurdos.</p>
+<p>El mercado de futuros se detuvo unos segundos de forma automática, y esa pausa ayudó a que los compradores volvieran. A partir de ahí, los precios se recuperaron con casi la misma rapidez con la que habían caído.</p>
+<h2>Un protagonista inesperado</h2>
+<p>Años después apareció otro nombre en la historia: Navinder Sarao, un operador que trabajaba desde su casa en las afueras de Londres. Las autoridades estadounidenses le acusaron en 2015 de manipular el mercado de futuros mediante una técnica llamada <em>spoofing</em>: lanzar grandes órdenes que no tenía intención de ejecutar para mover los precios y cancelarlas después. Se declaró culpable y en 2020 fue condenado a un año de arresto domiciliario. Su papel en el desplome de 2010 sigue siendo objeto de debate, porque el episodio tuvo muchas causas encadenadas.</p>
+<h2>Qué cambió después</h2>
+<p>Los supervisores reaccionaron con varias medidas. Entre las primeras estuvieron las pausas automáticas para acciones concretas: si un valor importante se movía más de un 10% en cinco minutos, la negociación se detenía brevemente. También se aprobaron normas más claras para anular operaciones claramente erróneas, como las ejecutadas a un céntimo. Con los años, esos mecanismos se fueron ampliando y refinando.</p>
+<p>La idea de fondo es sencilla: cuando las máquinas reaccionan en milisegundos, a veces hace falta un freno que les obligue a parar el tiempo suficiente para que el mercado recupere el sentido.</p>
+<h2>Las lecciones para la era de la IA</h2>
+<p>Hoy los algoritmos son más sofisticados y muchos incorporan técnicas de inteligencia artificial. Eso hace que las lecciones de 2010 sigan vigentes:</p>
+<ul>
+<li><strong>Los sistemas interactúan entre sí.</strong> Un algoritmo puede funcionar bien de forma aislada y provocar un desastre al reaccionar ante otros algoritmos.</li>
+<li><strong>La liquidez puede desaparecer de golpe.</strong> Que haya muchas operaciones en condiciones normales no garantiza que haya compradores en un momento de pánico.</li>
+<li><strong>Las órdenes automáticas tienen letra pequeña.</strong> Si usas órdenes de venta automáticas, como los stop loss, en un momento de caos pueden ejecutarse a precios muy alejados de lo que esperabas.</li>
+<li><strong>El largo plazo amortigua.</strong> Quien no hizo nada aquel día vio su cartera recuperada en poco tiempo. Quien vendió en el peor minuto, no.</li>
+</ul>
+<div class="takeaway"><strong>En resumen:</strong> el flash crash de 2010 demostró que la velocidad de las máquinas puede convertir un problema pequeño en un desplome en minutos. Para el inversor particular, la lección es no reaccionar en caliente y entender bien cómo funcionan las órdenes automáticas que usa.</div>
+"""},
+{
+"slug": "inflacion-dinero-parado",
+"cat": "Guía",
+"title": "Inflación: por qué el dinero que no haces nada también se mueve (hacia atrás)",
+"dek": "Qué es la inflación, cómo se mide, por qué el BCE apunta al 2% y qué significa para tus ahorros.",
+"iso": "2026-12-07",
+"seed": 173,
+"body": """
+<p>Tener el dinero en la cuenta corriente da sensación de seguridad: el saldo no baja, no hay sustos y siempre está disponible. Pero hay un movimiento que no aparece en el extracto. Si los precios suben, cada euro de esa cuenta compra un poco menos que el año anterior. Eso es la inflación, y entenderla es el primer paso para tomar decisiones sensatas con tus ahorros.</p>
+<h2>Qué es exactamente la inflación</h2>
+<p>La inflación es la subida generalizada y sostenida de los precios de bienes y servicios a lo largo del tiempo. No se trata de que un producto concreto se encarezca, sino de que, en conjunto, la vida cuesta más.</p>
+<p>En España, la medida más conocida es el <strong>Índice de Precios de Consumo (IPC)</strong>, que elabora el Instituto Nacional de Estadística. Para compararse con el resto de la zona euro se usa el <strong>IPC armonizado</strong>, calculado con una metodología común. Ambos se basan en una "cesta" de productos y servicios que representa el gasto medio de los hogares: alimentación, vivienda, transporte, ocio, etc.</p>
+<p>Esa "media" es importante: tu inflación personal puede ser mayor o menor que la oficial según en qué gastes tu dinero. Si gran parte de tu presupuesto se va en alquiler y alimentación, y esas partidas suben más que el resto, notarás más la subida de precios que lo que dice la estadística.</p>
+<h2>Por qué el BCE quiere un 2% y no un 0%</h2>
+<p>Podría parecer que lo ideal es que los precios no suban nunca. Sin embargo, el Banco Central Europeo, que fija la política monetaria de la zona euro, tiene como objetivo una inflación del <strong>2% a medio plazo</strong>, y considera igual de indeseables las desviaciones por encima y por debajo de esa cifra. En su revisión de estrategia de 2025 confirmó ese objetivo.</p>
+<p>La razón principal es que una inflación demasiado baja, o una caída de precios (deflación), también es peligrosa. Si la gente espera que las cosas sean más baratas mañana, retrasa compras e inversiones, la economía se frena y el desempleo puede aumentar. Un pequeño margen positivo da espacio a los bancos centrales para actuar y facilita los ajustes en la economía.</p>
+<p>Su herramienta principal son los <strong>tipos de interés</strong>. Cuando la inflación sube demasiado, el BCE tiende a subirlos para encarecer el crédito y enfriar la demanda. Cuando está por debajo del objetivo, tiende a bajarlos.</p>
+<h2>El efecto silencioso en tus ahorros</h2>
+<p>Hagamos una cuenta sencilla. Si los precios suben un 2% al año de media, algo que hoy cuesta 100 euros costará unos 122 euros dentro de diez años y unos 149 dentro de veinte. Dicho de otra forma, 10.000 euros guardados en un cajón durante veinte años comprarán, al final, aproximadamente lo mismo que hoy compran unos 6.700.</p>
+<p>Aquí conviene distinguir dos conceptos:</p>
+<ul>
+<li><strong>Rentabilidad nominal:</strong> lo que te paga un producto, sin más. Por ejemplo, un depósito al 2%.</li>
+<li><strong>Rentabilidad real:</strong> lo que ganas en poder de compra, que es aproximadamente la nominal menos la inflación. Si el depósito paga un 2% y la inflación es del 3%, tu rentabilidad real es negativa, de alrededor de un -1%.</li>
+</ul>
+<p>Y no olvides los impuestos: los intereses tributan, así que la rentabilidad real después de impuestos es todavía algo menor.</p>
+<h2>Qué puedes hacer (sin obsesionarte)</h2>
+<p>La inflación no significa que debas invertir todo tu dinero mañana. Tener un <strong>colchón de emergencia</strong> en liquidez, suficiente para cubrir varios meses de gastos, sigue siendo sensato aunque pierda algo de valor: su función es la tranquilidad, no la rentabilidad.</p>
+<p>Para el dinero que no vas a necesitar en muchos años, la historia muestra que los activos que representan una parte de la economía real, como las acciones de empresas, han tendido a superar a la inflación en plazos largos, aunque con caídas importantes por el camino y sin ninguna garantía de que vaya a repetirse. Los productos de renta fija, como depósitos, letras del Tesoro o fondos monetarios, ofrecen más estabilidad, y su rentabilidad depende mucho de los tipos de interés de cada momento.</p>
+<p>Un asistente de IA puede ayudarte a calcular tu inflación personal:</p>
+<p class="prompt">"Estos son mis gastos mensuales por categorías del año pasado y de este año. Calcula cuánto ha subido mi gasto total en porcentaje y qué categorías explican la mayor parte de la subida."</p>
+<p>Comprueba las cuentas y no le pases datos que te identifiquen, como números de cuenta o tu nombre completo.</p>
+<div class="takeaway"><strong>En resumen:</strong> la inflación reduce poco a poco lo que puedes comprar con tu dinero. Fíjate siempre en la rentabilidad real, después de inflación e impuestos, mantén un colchón de seguridad y piensa a largo plazo con el dinero que no vas a necesitar pronto.</div>
+"""},
+{
+"slug": "presupuesto-personal-con-ia",
+"cat": "Práctico",
+"title": "Cómo usar un asistente de IA para ordenar tus gastos y encontrar dinero para ahorrar",
+"dek": "Un método en cuatro pasos para convertir tus movimientos bancarios en un presupuesto realista, sin regalar tus datos.",
+"iso": "2026-12-07",
+"seed": 181,
+"body": """
+<p>Antes de pensar en qué invertir hay una pregunta más básica: ¿cuánto dinero te sobra cada mes? Mucha gente no lo sabe con precisión. No por descuido, sino porque los gastos pequeños y las suscripciones se diluyen entre decenas de movimientos. Un asistente de inteligencia artificial puede ayudarte a poner orden en una tarde. Eso sí, conviene hacerlo con método y con cuidado con tu privacidad.</p>
+<h2>Paso 1: prepara los datos (y límpialos)</h2>
+<p>La mayoría de bancos permiten descargar los movimientos de la cuenta en una hoja de cálculo. Descarga los de los últimos tres meses, o mejor seis, para que aparezcan los gastos que no son mensuales, como seguros o recibos trimestrales.</p>
+<p>Antes de compartir nada con un chatbot, <strong>elimina todo lo que te identifique</strong>: tu nombre, el número de cuenta o de tarjeta, el DNI, direcciones y nombres de otras personas que aparezcan en transferencias. Quédate solo con la fecha, el concepto genérico y el importe. Revisa también la política de privacidad de la herramienta que uses y si permite que tus conversaciones se utilicen para entrenar sus modelos.</p>
+<h2>Paso 2: pide que clasifique los gastos</h2>
+<p>Con los datos limpios, pídele al asistente que agrupe los movimientos en categorías. Cuanto más claro seas, mejor resultado obtendrás:</p>
+<p class="prompt">"Te paso mis movimientos bancarios de los últimos seis meses (fecha, concepto, importe). Clasifícalos en: vivienda, suministros, alimentación, transporte, restaurantes y ocio, suscripciones, seguros, salud, compras y otros. Dame una tabla con el total mensual medio de cada categoría y una lista de los movimientos que no sepas clasificar."</p>
+<p>Revisa la clasificación. Es normal que se equivoque con conceptos ambiguos, como un pago con tarjeta en un comercio que vende de todo. Corrige lo que haga falta y pídele que recalcule.</p>
+<h2>Paso 3: busca las fugas</h2>
+<p>Una vez tienes la foto general, el asistente es útil para detectar patrones que a simple vista pasan desapercibidos:</p>
+<ul>
+<li><strong>Suscripciones olvidadas:</strong> pídele una lista de todos los cargos que se repiten con el mismo importe cada mes o cada año.</li>
+<li><strong>Gastos hormiga:</strong> pequeñas compras frecuentes, como cafés, comida a domicilio o aplicaciones, que sumadas a final de mes suponen una cifra respetable.</li>
+<li><strong>Comisiones bancarias:</strong> mantenimiento, tarjetas o descubiertos que quizá puedas evitar.</li>
+<li><strong>Picos puntuales:</strong> meses con gastos anormalmente altos que conviene prever para que no te pillen por sorpresa.</li>
+</ul>
+<p>La idea no es eliminar todo lo que te gusta, sino decidir de forma consciente. Puede que la suscripción de música te compense y la del gimnasio al que no vas, no.</p>
+<h2>Paso 4: construye un presupuesto realista</h2>
+<p>Con tus datos reales, pide un presupuesto que puedas cumplir. Un método muy conocido es repartir los ingresos en tres bloques: necesidades, deseos y ahorro, por ejemplo con la proporción 50/30/20. Es una referencia orientativa, no una ley: si vives en una ciudad con alquileres altos, quizá tus necesidades se lleven más de la mitad.</p>
+<p class="prompt">"Mis ingresos netos mensuales son de X euros. Con la clasificación anterior, propón un presupuesto mensual por categorías que me permita ahorrar al menos un 10% de los ingresos, empezando por los recortes que menos afecten a mi calidad de vida. Explica cada recorte."</p>
+<p>Lo que el asistente proponga es un punto de partida. Tú conoces tus prioridades y tus circunstancias mejor que nadie.</p>
+<h2>Y después, automatiza</h2>
+<p>El mejor presupuesto es el que no depende de tu fuerza de voluntad. Una vez sepas cuánto puedes apartar, programa una transferencia automática a una cuenta separada el mismo día que cobras. Ese dinero formará primero tu colchón de emergencia y, cuando esté completo, podrá destinarse a objetivos a más largo plazo.</p>
+<p>Repite el análisis cada pocos meses. Los gastos cambian, y revisar te ayuda a detectar desviaciones antes de que se conviertan en costumbre.</p>
+<h2>Los límites de la herramienta</h2>
+<p>Recuerda que un chatbot puede equivocarse al sumar o al clasificar, así que verifica los totales importantes con una hoja de cálculo. Y no es un asesor financiero: puede ayudarte a ordenar tus números, pero no conoce toda tu situación ni asume responsabilidad por sus sugerencias.</p>
+<div class="takeaway"><strong>En resumen:</strong> descarga tus movimientos, anonimízalos, deja que la IA los clasifique y te señale las fugas, y conviértelo en un presupuesto con ahorro automático. Es una de las formas más útiles y sencillas de aprovechar estas herramientas en tus finanzas.</div>
+"""},
 ]
