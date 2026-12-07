@@ -70,6 +70,8 @@ ARTICLES = [
 <li>Reducir costes al automatizar tareas que antes hacía una persona.</li>
 <li>Darte información más clara para que no tomes decisiones impulsivas.</li>
 </ul>
+<h2>Y si no se trata de ganar, ¿de qué se trata?</h2>
+<p>Para la mayoría de los ahorradores, el objetivo real no es superar a un índice, sino llegar a una meta concreta: complementar la jubilación, comprar una vivienda o tener un colchón para imprevistos. Desde ese punto de vista, lo que más influye en el resultado no es acertar con el mejor algoritmo, sino cosas mucho más mundanas: cuánto ahorras cada mes, cuánto tiempo mantienes la inversión, cuánto pagas en comisiones y si eres capaz de no vender cuando el mercado se desploma. Ninguna de esas variables necesita una inteligencia artificial para mejorar, aunque algunas herramientas pueden ayudarte a ser más constante.</p>
 <div class="takeaway"><strong>En resumen:</strong> batir al mercado de forma constante es rarísimo, con o sin IA. Para la mayoría de personas, la tecnología resulta más útil para invertir con orden y bajo coste que para perseguir rentabilidades espectaculares.</div>
 """},
 {
@@ -111,6 +113,8 @@ ARTICLES = [
 <li>Si instalaste un programa de acceso remoto, desinstálalo y cambia las contraseñas desde otro dispositivo.</li>
 <li>Desconfía de quienes te ofrezcan "recuperar" tu dinero a cambio de un pago: suele ser una segunda estafa.</li>
 </ul>
+<h2>Una comprobación rápida antes de invertir</h2>
+<p>Si te ofrecen un bot y dudas, hazte tres preguntas. ¿Quién es exactamente la empresa, con nombre legal y domicilio? ¿Aparece en los registros oficiales de la CNMV como autorizada para lo que ofrece? ¿Puedo retirar mi dinero en cualquier momento y sin condiciones raras? Si alguna respuesta es "no lo sé" o "no", no inviertas. También puedes llamar al servicio de atención al inversor de la CNMV para consultar tus dudas antes de dar ningún paso. Es gratuito y mucho más barato que aprender la lección perdiendo dinero.</p>
 <div class="takeaway"><strong>En resumen:</strong> la inteligencia artificial no convierte una inversión en dinero fácil. Si algo parece demasiado bueno para ser verdad, probablemente lo sea.</div>
 """},
 {
@@ -197,6 +201,8 @@ ARTICLES = [
 <h2>Un ejemplo de petición útil</h2>
 <p class="prompt">"Te adjunto el informe anual de la empresa. Resume en diez puntos cómo gana dinero, cuáles son sus tres mayores riesgos según el propio informe y qué ha cambiado respecto al año anterior. Indica la página de cada dato."</p>
 <p>Al terminar este proceso no tendrás una respuesta del tipo "compra" o "no compres". Tendrás algo más valioso: una comprensión razonable de la empresa y una lista de preguntas a las que tú mismo debes responder antes de decidir.</p>
+<h2>Paso 5: compara con la competencia</h2>
+<p>Una cifra aislada dice poco. Un margen del 10% puede ser excelente en un supermercado y flojo en una empresa de software. Si descargas también los informes de dos o tres competidores, puedes pedir al asistente que construya una tabla comparativa con los mismos indicadores para todas ellas, siempre extraídos de los documentos que le das. Así verás si la empresa que te interesa destaca de verdad o simplemente se mueve con su sector.</p>
 <div class="takeaway"><strong>En resumen:</strong> trata al chatbot como a un becario rapidísimo y muy trabajador, pero al que hay que revisar todo. La decisión final, y la responsabilidad, siguen siendo tuyas.</div>
 """},
 {
@@ -236,6 +242,8 @@ ARTICLES = [
 <li>Revisar cuánto peso tiene realmente la tecnología en los fondos que ya posees.</li>
 <li>Tener claro tu horizonte temporal: el dinero que vas a necesitar pronto no debería depender de que no haya una corrección.</li>
 </ul>
+<h2>Cómo usar la IA para vigilar tu propia exposición</h2>
+<p>Un asistente de IA puede ayudarte a hacer este análisis si le das los datos. Descarga la ficha mensual de cada uno de tus fondos, donde aparecen las principales posiciones y el reparto por sectores, y pídele que calcule qué porcentaje total de tu cartera está en las mayores empresas tecnológicas. Comprueba el resultado con una hoja de cálculo, porque las sumas también pueden fallar. Si la cifra te sorprende, no hace falta vender nada de inmediato: basta con tenerlo en cuenta en tus próximas aportaciones.</p>
 <div class="takeaway"><strong>En resumen:</strong> nadie sabe con certeza si hay una burbuja hasta que estalla o no. Lo que sí está en tu mano es no apostarlo todo a una sola carta.</div>
 """},
 {
