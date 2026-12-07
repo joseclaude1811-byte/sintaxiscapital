@@ -8,19 +8,29 @@ ARTICLES = [
 "seed": 11,
 "body": """
 <p>Cada día se publican miles de noticias financieras, cientos de informes de resultados y millones de operaciones en las bolsas de todo el mundo. Ninguna persona puede leerlo todo. Una máquina, sí. Esa es la gran ventaja de la inteligencia artificial aplicada a la inversión: no se cansa, no se distrae y puede relacionar datos que a simple vista no tienen nada que ver.</p>
+<p>Pero detrás de esa ventaja hay matices que casi nunca aparecen en los anuncios de productos "impulsados por IA". En este artículo vemos qué es lo que de verdad ven las máquinas en los mercados, de dónde sacan la información y por qué ver más no siempre significa acertar más.</p>
 <h2>Patrones donde nosotros vemos ruido</h2>
 <p>Los modelos de aprendizaje automático buscan regularidades en grandes volúmenes de información. Pueden detectar, por ejemplo, que ciertos cambios en el tono de los directivos durante una presentación de resultados suelen preceder a revisiones de previsiones, o que algunos sectores reaccionan de forma parecida cuando suben los tipos de interés.</p>
+<p>La diferencia con un analista humano no es tanto la inteligencia como la escala. Una persona puede seguir con detalle unas decenas de empresas. Un sistema automático puede revisar miles a la vez, todos los días, sin saltarse ningún documento y aplicando siempre el mismo criterio.</p>
 <p>Las fuentes que utilizan van mucho más allá del precio de una acción:</p>
 <ul>
 <li><strong>Texto:</strong> noticias, informes anuales, actas de bancos centrales y transcripciones de conferencias.</li>
 <li><strong>Datos alternativos:</strong> imágenes por satélite de aparcamientos, tráfico de webs, ofertas de empleo o gasto con tarjetas agregado y anónimo.</li>
 <li><strong>Datos de mercado:</strong> volúmenes, volatilidad, flujos de los fondos y relaciones entre activos.</li>
 </ul>
+<h2>Cómo "lee" una máquina una noticia</h2>
+<p>Una de las aplicaciones más extendidas es el llamado <em>análisis de sentimiento</em>. El sistema procesa un texto, por ejemplo un titular o una transcripción de resultados, y le asigna una puntuación: más positivo, más negativo o neutro. Después se estudia si esas puntuaciones, agregadas a lo largo del tiempo, tienen alguna relación con lo que hacen los precios.</p>
+<p>Los modelos de lenguaje más recientes han hecho estas herramientas mucho más finas. Ya no se limitan a contar palabras como "crecimiento" o "pérdidas", sino que captan matices, ironías o cambios sutiles en cómo una empresa describe su situación respecto al trimestre anterior. Aun así, el lenguaje es ambiguo, y una frase prudente puede ser simple costumbre de un directivo y no una señal de problemas.</p>
 <h2>El detalle incómodo</h2>
 <p>Aquí viene lo que casi nadie cuenta: encontrar un patrón en el pasado no significa que vaya a repetirse. Los mercados cambian, y cuando muchos inversores descubren la misma señal, esta tiende a desaparecer. Los profesionales llaman a este problema <em>sobreajuste</em>: un modelo que explica a la perfección lo que ya pasó, pero falla con lo que está por venir.</p>
+<p>Un ejemplo sencillo ayuda a entenderlo. Si analizas miles de variables, por pura casualidad algunas parecerán predecir la bolsa durante unos años. Con suficientes datos siempre aparece alguna correlación espectacular que no tiene ninguna causa real detrás. Un modelo poco vigilado la tomará como una regla y la aplicará con confianza hasta que deje de funcionar.</p>
 <p>Por eso los equipos serios dedican más tiempo a intentar <em>romper</em> sus modelos que a construirlos. Los prueban con datos que el modelo nunca ha visto, en épocas de crisis y en mercados distintos. Si la señal sobrevive a todo eso, quizá merezca la pena.</p>
+<h2>Lo que la IA no ve</h2>
+<p>Hay cosas que ningún volumen de datos captura bien. Los acontecimientos realmente nuevos, como una pandemia o un cambio político inesperado, no tienen precedentes de los que aprender. Las decisiones de las personas que dirigen las empresas o los bancos centrales dependen de factores que no siempre quedan por escrito. Y la propia reacción del mercado cambia cuando los inversores saben que otros están usando herramientas parecidas.</p>
+<p>Además, los datos pueden tener errores o sesgos. Si un modelo se entrena con información de una época en la que los tipos de interés estaban en mínimos, puede comportarse de forma extraña cuando el entorno cambia por completo.</p>
 <h2>Entonces, ¿para qué sirve?</h2>
 <p>La IA es especialmente útil para tres tareas: resumir enormes cantidades de información, medir riesgos con más precisión y eliminar parte de los sesgos emocionales que nos llevan a vender en pánico o comprar por euforia. No es una bola de cristal, pero sí una lupa muy potente.</p>
+<p>Para un inversor particular, eso se traduce en usos muy concretos: pedir a un asistente que resuma un informe de resultados que no tienes tiempo de leer, apoyarte en un robo-advisor que reequilibra tu cartera sin dejarse llevar por el miedo, o usar herramientas que te muestren qué parte de tu dinero está expuesta a un mismo riesgo sin que te hayas dado cuenta.</p>
 <div class="takeaway"><strong>En resumen:</strong> la IA ve más datos que cualquier persona, pero ver más no siempre es acertar más. Su valor está en ayudarte a decidir con mejor información, no en adivinar el futuro.</div>
 """},
 {
@@ -32,14 +42,28 @@ ARTICLES = [
 "seed": 23,
 "body": """
 <p>"Ganar al mercado" significa obtener más rentabilidad que un índice de referencia, como el S&amp;P 500 o el Ibex 35, después de comisiones y con un riesgo parecido. Suena sencillo. En la práctica, es una de las cosas más difíciles del mundo financiero.</p>
+<p>Con la llegada de la inteligencia artificial, muchos productos prometen precisamente eso: que un algoritmo elegirá mejor que tú, y mejor que los gestores tradicionales. Antes de creerlo conviene mirar qué dicen los datos, tanto de los humanos como de las máquinas.</p>
 <h2>Lo que dicen los datos sobre los humanos</h2>
 <p>Antes de preguntarnos por las máquinas conviene mirar a los profesionales. Los informes SPIVA que publica S&amp;P Dow Jones Indices comparan año tras año los fondos de gestión activa con sus índices. Su conclusión se repite: en periodos largos, de diez o quince años, la gran mayoría de fondos activos no consigue superar a su índice.</p>
-<p>La razón principal no es la falta de talento, sino las comisiones y la competencia. Cuando miles de expertos bien informados compiten entre sí, cualquier ventaja dura poco.</p>
+<p>La razón principal no es la falta de talento, sino las comisiones y la competencia. Cuando miles de expertos bien informados compiten entre sí, cualquier ventaja dura poco. Y el gestor que tiene un año brillante no suele repetirlo de forma constante: los rankings de fondos cambian mucho de un periodo a otro.</p>
+<h2>Por qué es tan difícil: un juego de suma cero antes de costes</h2>
+<p>Hay un argumento sencillo que ayuda a entenderlo. El índice representa la rentabilidad media de todo el dinero invertido en ese mercado. Si unos inversores lo superan, otros tienen que quedarse por debajo, porque la media es la media. Ahora bien, a todos ellos hay que restarles los costes: comisiones, gastos de compraventa e impuestos. Por eso, en conjunto, el inversor activo medio tiende a quedar por detrás del índice.</p>
+<p>Una IA no cambia esa aritmética. Puede ayudar a que algunos inversores estén entre los que superan la media, pero siempre a costa de otros, y con sus propios costes de datos, tecnología y personal.</p>
 <h2>¿Y las máquinas?</h2>
 <p>Algunos fondos cuantitativos que usan modelos matemáticos y aprendizaje automático han obtenido resultados extraordinarios durante largos periodos. Pero son la excepción, cuentan con equipos de científicos, enormes infraestructuras y acceso a datos carísimos, y muchos están cerrados a inversores particulares.</p>
-<p>Al mismo tiempo, hay muchos fondos "impulsados por IA" que han tenido rentabilidades discretas o incluso peores que su índice. La etiqueta de inteligencia artificial no garantiza nada por sí sola.</p>
+<p>Al mismo tiempo, hay muchos fondos "impulsados por IA" que han tenido rentabilidades discretas o incluso peores que su índice. La etiqueta de inteligencia artificial no garantiza nada por sí sola. A veces ni siquiera está claro cuánto peso tiene realmente la IA en las decisiones y cuánto es estrategia de marketing.</p>
 <h2>La paradoja</h2>
 <p>Cuanto más se extiende una técnica, menos ventaja ofrece. Si todos los inversores usan modelos parecidos con datos parecidos, sus decisiones se parecen y las oportunidades se agotan. La IA puede hacer el mercado más eficiente, y eso, irónicamente, lo hace más difícil de batir.</p>
+<p>Hay además un riesgo añadido: cuando muchos sistemas siguen señales similares, pueden reaccionar a la vez ante una misma noticia y amplificar los movimientos del mercado, tanto al alza como a la baja.</p>
+<h2>Cómo evaluar un producto que promete batir al mercado</h2>
+<p>Si te ofrecen un fondo, una aplicación o un servicio que dice superar al mercado gracias a la IA, hazte estas preguntas:</p>
+<ul>
+<li><strong>¿Con qué índice se compara?</strong> Elegir una referencia fácil de batir es un truco habitual.</li>
+<li><strong>¿Los resultados son reales o simulados?</strong> Una simulación sobre datos pasados (<em>backtest</em>) siempre se puede ajustar para que salga bien.</li>
+<li><strong>¿Cuánto tiempo de historial tiene?</strong> Dos o tres años buenos pueden ser pura suerte.</li>
+<li><strong>¿Qué cuesta en total?</strong> Una ventaja de un 1% anual desaparece si la comisión es del 1,5%.</li>
+<li><strong>¿Está autorizado?</strong> Comprueba siempre la entidad en los registros de la CNMV.</li>
+</ul>
 <h2>Lo que sí puede hacer por ti</h2>
 <ul>
 <li>Ayudarte a mantener una cartera diversificada y reequilibrada sin esfuerzo.</li>
@@ -56,22 +80,35 @@ ARTICLES = [
 "iso": "2026-12-05",
 "seed": 37,
 "body": """
-<p>Las redes sociales están llenas de anuncios de robots de inversión "con inteligencia artificial" que supuestamente generan beneficios mientras duermes. Algunos son simples productos malos. Otros son estafas organizadas. Estas son las señales de alarma más habituales.</p>
+<p>Las redes sociales están llenas de anuncios de robots de inversión "con inteligencia artificial" que supuestamente generan beneficios mientras duermes. Algunos son simples productos malos. Otros son estafas organizadas. Estas son las señales de alarma más habituales, y lo que puedes hacer para no caer.</p>
+<h2>Primero, qué es (y qué no es) un bot de trading</h2>
+<p>Un bot de trading es un programa que compra y vende de forma automática según unas reglas. Existen de verdad y los usan desde grandes bancos hasta particulares con conocimientos técnicos. El problema no es la tecnología, sino lo que se promete con ella. Un algoritmo legítimo puede perder dinero, y de hecho muchos lo hacen. El que te aseguran que nunca pierde, normalmente no existe.</p>
 <h2>1. Rentabilidades garantizadas</h2>
-<p>Ningún producto de inversión legítimo puede garantizar ganancias, y menos aún cifras como un 1% o un 2% diario. Si alguien promete beneficios seguros y elevados, es casi con total seguridad un fraude.</p>
+<p>Ningún producto de inversión legítimo puede garantizar ganancias, y menos aún cifras como un 1% o un 2% diario. Haz la cuenta: un 1% diario compuesto durante un año multiplicaría el dinero por más de 30. Si eso fuera posible, quien tiene el bot no necesitaría tu dinero ni anunciarse en redes sociales. Si alguien promete beneficios seguros y elevados, es casi con total seguridad un fraude.</p>
 <h2>2. Presión para decidir ya</h2>
-<p>"Solo quedan tres plazas", "la oferta termina hoy". La urgencia sirve para que no tengas tiempo de investigar ni de consultar a nadie.</p>
+<p>"Solo quedan tres plazas", "la oferta termina hoy". La urgencia sirve para que no tengas tiempo de investigar ni de consultar a nadie. Una inversión seria sigue estando ahí mañana y no se enfada si te tomas una semana para pensarlo.</p>
 <h2>3. Famosos que nunca han dicho eso</h2>
-<p>Muchas estafas usan imágenes y vídeos manipulados de personajes conocidos, a veces creados con la propia IA, para dar credibilidad. Un famoso recomendando un bot en un anuncio no es una prueba de nada.</p>
+<p>Muchas estafas usan imágenes y vídeos manipulados de personajes conocidos, a veces creados con la propia IA, para dar credibilidad. Un famoso recomendando un bot en un anuncio no es una prueba de nada. Lo mismo vale para los testimonios de "usuarios" con fotos perfectas y las capturas de pantalla de ganancias, que se pueden fabricar en segundos.</p>
 <h2>4. Entidades que no están registradas</h2>
-<p>En España, quien ofrece servicios de inversión debe estar autorizado. Puedes comprobarlo en los registros oficiales de la CNMV, que además publica advertencias sobre entidades no autorizadas. Si la empresa no aparece o figura en esas advertencias, aléjate.</p>
+<p>En España, quien ofrece servicios de inversión debe estar autorizado. Puedes comprobarlo en los registros oficiales de la CNMV, que además publica advertencias sobre entidades no autorizadas. Si la empresa no aparece en los registros o figura en esas advertencias, aléjate. Y recuerda que no salir en la lista de advertencias no significa estar autorizado.</p>
 <h2>5. Puedes ingresar, pero no retirar</h2>
-<p>Un patrón clásico: el panel muestra ganancias cada día, te animan a ingresar más, y cuando intentas sacar tu dinero aparecen "comisiones de liberación", impuestos inventados o el servicio deja de responder.</p>
+<p>Un patrón clásico: el panel muestra ganancias cada día, te animan a ingresar más, y cuando intentas sacar tu dinero aparecen "comisiones de liberación", impuestos inventados o el servicio deja de responder. Los números de ese panel no son dinero real: son cifras que muestra una web controlada por los estafadores.</p>
+<h2>Otras señales que deberían hacerte dudar</h2>
+<ul>
+<li><strong>Te piden instalar un programa de acceso remoto</strong> "para configurarte la cuenta". Con él pueden operar en tu ordenador y, en el peor de los casos, en tu banca online.</li>
+<li><strong>Solo aceptan criptomonedas o transferencias a cuentas de particulares</strong> o a países lejanos.</li>
+<li><strong>Te contactan por WhatsApp o Telegram</strong> después de rellenar un formulario y te meten en grupos donde todos parecen ganar.</li>
+<li><strong>No explican qué hace el algoritmo</strong> más allá de palabras como "IA avanzada" o "redes neuronales", ni muestran resultados auditados.</li>
+<li><strong>Los resultados que enseñan son simulaciones</strong> sobre datos pasados, que se pueden ajustar para que siempre salgan bien.</li>
+</ul>
+<h2>Si quieres usar automatización de verdad</h2>
+<p>Existen formas legítimas de automatizar tu inversión, como los robo-advisors autorizados o las aportaciones periódicas programadas a fondos. Su objetivo es más modesto, mantener una cartera diversificada con costes bajos, pero también mucho más realista. Antes de contratar cualquier servicio automático, comprueba quién es la entidad, qué cobra en total y qué riesgo asumes.</p>
 <h2>Qué hacer si ya has caído</h2>
 <ul>
 <li>No ingreses más dinero, aunque te prometan recuperar lo perdido.</li>
 <li>Guarda conversaciones, recibos y capturas.</li>
 <li>Contacta con tu banco cuanto antes y denuncia ante la policía.</li>
+<li>Si instalaste un programa de acceso remoto, desinstálalo y cambia las contraseñas desde otro dispositivo.</li>
 <li>Desconfía de quienes te ofrezcan "recuperar" tu dinero a cambio de un pago: suele ser una segunda estafa.</li>
 </ul>
 <div class="takeaway"><strong>En resumen:</strong> la inteligencia artificial no convierte una inversión en dinero fácil. Si algo parece demasiado bueno para ser verdad, probablemente lo sea.</div>
@@ -85,6 +122,7 @@ ARTICLES = [
 "seed": 53,
 "body": """
 <p>Un robo-advisor es un servicio de gestión de carteras automatizado. Respondes a un cuestionario sobre tus objetivos, tu horizonte temporal y tu tolerancia al riesgo, y el sistema te asigna una cartera diversificada que después mantiene por ti.</p>
+<p>El nombre puede llevar a confusión: no hay ningún robo ni ningún robot físico, y en la mayoría de casos tampoco hay una inteligencia artificial tomando decisiones arriesgadas. Lo que hay es una forma ordenada y barata de invertir a largo plazo. Vamos a ver cómo funcionan, cuánto cuestan y para quién tienen sentido.</p>
 <h2>Cómo funcionan por dentro</h2>
 <p>La mayoría no intenta adivinar qué acción va a subir. Su trabajo es más aburrido y, precisamente por eso, más eficaz:</p>
 <ul>
@@ -92,17 +130,31 @@ ARTICLES = [
 <li><strong>Fondos indexados:</strong> suelen invertir en fondos o ETF de bajo coste que replican índices amplios.</li>
 <li><strong>Reequilibrio:</strong> cuando una parte de la cartera crece mucho, venden un poco y compran lo que se ha quedado atrás para mantener las proporciones.</li>
 </ul>
+<h2>El proceso, paso a paso</h2>
+<p>Contratar un robo-advisor suele ser bastante sencillo y se hace por completo desde el móvil o el ordenador:</p>
+<ul>
+<li><strong>El test de perfil:</strong> preguntas sobre tu edad, ingresos, patrimonio, experiencia invirtiendo, objetivos y cómo reaccionarías si tu inversión cayera un 20%. Contesta con sinceridad: si exageras tu tolerancia al riesgo, te asignarán una cartera que quizá no soportes en una caída.</li>
+<li><strong>La propuesta de cartera:</strong> el sistema te muestra en qué porcentaje invertirá en acciones, bonos y otros activos, y qué fondos usará.</li>
+<li><strong>La apertura de cuenta:</strong> verificación de identidad y firma del contrato de gestión.</li>
+<li><strong>Las aportaciones:</strong> puedes hacer una aportación inicial y programar aportaciones periódicas, algo muy útil para crear el hábito de ahorrar.</li>
+</ul>
+<p>A partir de ahí, el servicio se encarga del resto. Tú solo tienes que revisar de vez en cuando que tu perfil sigue siendo el adecuado, por ejemplo si cambian tus ingresos o se acerca la fecha en la que necesitarás el dinero.</p>
 <h2>¿Dónde entra la inteligencia artificial?</h2>
 <p>En muchos casos, menos de lo que sugiere el marketing. Los algoritmos de los robo-advisors son en general reglas claras y bien probadas. La IA empieza a usarse para personalizar mejor los perfiles, detectar cambios de riesgo o explicar las decisiones en lenguaje sencillo.</p>
+<p>Esto no es un defecto. La gestión pasiva y diversificada funciona precisamente porque no depende de predicciones. Desconfía más bien de los servicios que presumen de que su IA va a anticipar los movimientos del mercado.</p>
 <h2>Cuánto cuestan</h2>
 <p>Suelen cobrar una comisión anual sobre el patrimonio gestionado, a la que se suman los costes de los fondos que utilizan. El total acostumbra a ser bastante más bajo que el de muchos fondos tradicionales de gestión activa. Antes de contratar, revisa siempre el coste total, no solo la comisión de gestión.</p>
+<p>Fíjate en todos estos conceptos: comisión de gestión, comisión de custodia, gastos corrientes de los fondos y posibles comisiones por aportar o retirar dinero. Muchas plataformas aplican comisiones más bajas cuanto mayor es el patrimonio. Como explicamos al hablar del interés compuesto, una diferencia de pocas décimas al año se nota mucho a largo plazo.</p>
+<h2>Seguridad y fiscalidad</h2>
+<p>Un robo-advisor que opera en España debe estar autorizado y supervisado. Puedes comprobar la entidad en los registros de la CNMV. Tu dinero no se mezcla con el de la empresa: las participaciones de los fondos están a tu nombre y depositadas en una entidad custodia.</p>
+<p>En cuanto a impuestos, muchos robo-advisors españoles trabajan con fondos indexados en lugar de con ETF. Una de las razones es fiscal: en España los traspasos entre fondos no tributan en el momento, lo que permite reequilibrar la cartera sin pasar por Hacienda cada vez. Cuando reembolses el dinero, la ganancia tributará en la base del ahorro del IRPF.</p>
 <h2>¿Para quién tienen sentido?</h2>
 <ul>
 <li>Personas que quieren invertir a largo plazo sin dedicarle tiempo.</li>
 <li>Quien empieza con cantidades modestas y quiere diversificar desde el primer euro.</li>
 <li>Inversores que saben que, si lo hicieran solos, venderían en el peor momento.</li>
 </ul>
-<p>No son la mejor opción si quieres elegir tus propias empresas, si necesitas el dinero a corto plazo o si buscas asesoramiento fiscal y patrimonial complejo.</p>
+<p>No son la mejor opción si quieres elegir tus propias empresas, si necesitas el dinero a corto plazo o si buscas asesoramiento fiscal y patrimonial complejo. Tampoco te protegen de las caídas: si el mercado baja, tu cartera también bajará. Lo que hacen es ayudarte a no empeorar esa situación con decisiones impulsivas.</p>
 <div class="takeaway"><strong>En resumen:</strong> un robo-advisor es una forma sencilla y barata de invertir de forma diversificada. Comprueba que la entidad está registrada en la CNMV y compara el coste total antes de elegir.</div>
 """},
 {
@@ -114,6 +166,7 @@ ARTICLES = [
 "seed": 71,
 "body": """
 <p>Los asistentes conversacionales de inteligencia artificial se han convertido en una herramienta habitual para muchos inversores particulares. Bien usados, ahorran horas. Mal usados, te pueden llevar a decidir con datos que no existen.</p>
+<p>En esta guía te proponemos un método práctico para usar un chatbot como ayudante a la hora de estudiar una empresa cotizada: qué pedirle, en qué orden y dónde no debes fiarte de él. No se trata de que la IA elija por ti, sino de que te ayude a entender mejor lo que estás mirando.</p>
 <h2>Para qué son buenos</h2>
 <ul>
 <li><strong>Resumir documentos largos:</strong> pega el informe anual o la transcripción de resultados y pide los puntos clave.</li>
@@ -122,7 +175,17 @@ ARTICLES = [
 <li><strong>Ordenar tus ideas:</strong> construir una lista de comprobación antes de comprar.</li>
 </ul>
 <h2>El gran peligro: las alucinaciones</h2>
-<p>Estos modelos generan texto plausible, no necesariamente verdadero. Pueden darte una cifra de ventas, una fecha o una cita con total aplomo y que sea falsa. Además, su conocimiento tiene una fecha de corte: si no consultan fuentes actuales, no saben lo que ha pasado después.</p>
+<p>Estos modelos generan texto plausible, no necesariamente verdadero. Pueden darte una cifra de ventas, una fecha o una cita con total aplomo y que sea falsa. Además, su conocimiento tiene una fecha de corte: si no consultan fuentes actuales, no saben lo que ha pasado después. Por eso el método que proponemos parte siempre de documentos oficiales que tú mismo descargas.</p>
+<h2>Paso 1: consigue los documentos oficiales</h2>
+<p>Las empresas cotizadas publican sus cuentas anuales, sus resultados trimestrales y sus presentaciones para inversores en la sección de relación con inversores de su web. En España, la información regulada de las cotizadas también está disponible en la web de la CNMV. Descarga el último informe anual y la última presentación de resultados. Serán la base de todo lo demás.</p>
+<h2>Paso 2: entiende el negocio</h2>
+<p>Antes de mirar ningún número, asegúrate de que entiendes cómo gana dinero la empresa. Parece obvio, pero muchos errores de inversión vienen de comprar algo que no se entiende.</p>
+<p class="prompt">"Con el informe que te adjunto, explícame como si tuviera 15 años cómo gana dinero esta empresa: qué vende, a quién, en qué países y qué parte de los ingresos viene de cada actividad. Indica la página de cada dato."</p>
+<h2>Paso 3: revisa la salud financiera</h2>
+<p>El siguiente paso es mirar unos pocos indicadores básicos y, sobre todo, cómo han evolucionado en varios años. Pídele que extraiga del documento los ingresos, el beneficio neto, el flujo de caja y la deuda neta, y que te explique qué significa cada uno. Si algún dato no aparece en el documento, que lo diga en lugar de estimarlo.</p>
+<p>Fíjate en las tendencias más que en una cifra aislada: ¿crecen las ventas?, ¿los márgenes se mantienen?, ¿la deuda sube más deprisa que el negocio? Y comprueba tú mismo, en el documento original, al menos las cifras que más pesen en tu opinión.</p>
+<h2>Paso 4: busca los riesgos</h2>
+<p>Las cuentas anuales incluyen un apartado sobre los principales riesgos que identifica la propia empresa. Es una lectura muy útil y a menudo ignorada. Pide al asistente que los resuma y luego que haga de abogado del diablo: ¿qué tendría que pasar para que esta inversión saliera mal?</p>
 <h2>Cinco reglas para no caer</h2>
 <ul>
 <li>Dale tú la información: trabaja sobre documentos oficiales que hayas descargado.</li>
@@ -133,6 +196,7 @@ ARTICLES = [
 </ul>
 <h2>Un ejemplo de petición útil</h2>
 <p class="prompt">"Te adjunto el informe anual de la empresa. Resume en diez puntos cómo gana dinero, cuáles son sus tres mayores riesgos según el propio informe y qué ha cambiado respecto al año anterior. Indica la página de cada dato."</p>
+<p>Al terminar este proceso no tendrás una respuesta del tipo "compra" o "no compres". Tendrás algo más valioso: una comprensión razonable de la empresa y una lista de preguntas a las que tú mismo debes responder antes de decidir.</p>
 <div class="takeaway"><strong>En resumen:</strong> trata al chatbot como a un becario rapidísimo y muy trabajador, pero al que hay que revisar todo. La decisión final, y la responsabilidad, siguen siendo tuyas.</div>
 """},
 {
@@ -144,24 +208,33 @@ ARTICLES = [
 "seed": 89,
 "body": """
 <p>Cada gran revolución tecnológica ha venido acompañada de una oleada de entusiasmo en bolsa. El ferrocarril, la radio e internet cambiaron el mundo, y también provocaron burbujas en las que muchos inversores perdieron dinero. La pregunta de si la inteligencia artificial sigue el mismo camino divide a los analistas.</p>
+<p>Aquí no vas a encontrar una predicción, porque nadie puede hacerla con fiabilidad. Lo que sí podemos hacer es repasar qué es una burbuja, qué enseña la historia y qué señales miran los inversores para valorar el riesgo.</p>
+<h2>Qué es una burbuja (y qué no)</h2>
+<p>Hablamos de burbuja cuando el precio de un activo sube muy por encima de lo que justifican sus fundamentos, impulsado sobre todo por la expectativa de que seguirá subiendo. En algún momento esa expectativa se rompe y los precios caen con fuerza.</p>
+<p>El problema es que solo se puede confirmar a posteriori. Una subida fuerte no es necesariamente una burbuja: a veces refleja un cambio real en los beneficios esperados. Y un mercado puede estar caro durante años antes de corregir, o no corregir nunca si los beneficios acaban creciendo lo suficiente.</p>
 <h2>La lección de las puntocom</h2>
-<p>A finales de los años noventa, cualquier empresa con ".com" en su nombre parecía destinada a triunfar. Entre 2000 y 2002, el índice Nasdaq Composite perdió cerca de un 78% desde su máximo. Internet resultó ser tan importante como se decía, pero muchas de aquellas empresas desaparecieron y otras tardaron años en recuperar su valor.</p>
-<p>La enseñanza es clara: una tecnología puede ser revolucionaria y, aun así, sus acciones pueden estar demasiado caras.</p>
+<p>A finales de los años noventa, cualquier empresa con ".com" en su nombre parecía destinada a triunfar. Entre 2000 y 2002, el índice Nasdaq Composite perdió cerca de un 78% desde su máximo. Internet resultó ser tan importante como se decía, pero muchas de aquellas empresas desaparecieron y otras tardaron años en recuperar su valor. El propio índice no volvió a superar su máximo de marzo de 2000 hasta abril de 2015, quince años después.</p>
+<p>La enseñanza es clara: una tecnología puede ser revolucionaria y, aun así, sus acciones pueden estar demasiado caras. Y otra menos comentada: los grandes ganadores de una revolución tecnológica no siempre son las empresas que más brillaban al principio.</p>
 <h2>Señales que vigilan los inversores</h2>
 <ul>
 <li><strong>Valoraciones:</strong> cuánto se paga por cada euro de beneficio o de ventas, comparado con la historia.</li>
 <li><strong>Concentración:</strong> qué parte de los grandes índices depende de unas pocas empresas tecnológicas.</li>
 <li><strong>Inversión frente a ingresos:</strong> si el enorme gasto en centros de datos y chips se traduce en ingresos y beneficios.</li>
+<li><strong>Financiación:</strong> si ese gasto se paga con los beneficios de las empresas o cada vez más con deuda.</li>
 <li><strong>Euforia del inversor particular:</strong> cuando todo el mundo habla de lo mismo y el miedo a quedarse fuera domina las decisiones.</li>
 <li><strong>Empresas que solo cambian el nombre:</strong> compañías que añaden "IA" a su discurso sin cambiar su negocio.</li>
 </ul>
 <h2>Las diferencias con el año 2000</h2>
 <p>Quienes creen que esta vez es distinto señalan que muchas de las empresas que lideran la IA tienen beneficios enormes y negocios consolidados, algo que no ocurría con buena parte de las puntocom. Quienes ven una burbuja responden que las expectativas de crecimiento son tan altas que cualquier decepción podría provocar caídas fuertes.</p>
+<p>Ambas cosas pueden ser ciertas a la vez. Una empresa excelente puede ser una mala inversión si se compra a un precio que ya descuenta un futuro perfecto.</p>
+<h2>¿Estás más expuesto de lo que crees?</h2>
+<p>Aunque nunca hayas comprado una acción tecnológica, es probable que tengas una parte importante de tu dinero en ellas. Los fondos indexados que siguen índices globales o estadounidenses ponderan las empresas por su tamaño en bolsa, y las grandes tecnológicas pesan mucho en ellos. Merece la pena mirar la lista de las diez mayores posiciones de tus fondos, que aparece en su ficha mensual.</p>
 <h2>Qué puede hacer un inversor prudente</h2>
 <ul>
 <li>Diversificar y evitar concentrar demasiado dinero en un solo tema de moda.</li>
 <li>Invertir de forma periódica en lugar de todo de golpe.</li>
 <li>Revisar cuánto peso tiene realmente la tecnología en los fondos que ya posees.</li>
+<li>Tener claro tu horizonte temporal: el dinero que vas a necesitar pronto no debería depender de que no haya una corrección.</li>
 </ul>
 <div class="takeaway"><strong>En resumen:</strong> nadie sabe con certeza si hay una burbuja hasta que estalla o no. Lo que sí está en tu mano es no apostarlo todo a una sola carta.</div>
 """},
