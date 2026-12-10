@@ -575,4 +575,56 @@ ARTICLES = [
 <p>Recuerda que un chatbot puede equivocarse al sumar o al clasificar, así que verifica los totales importantes con una hoja de cálculo. Y no es un asesor financiero: puede ayudarte a ordenar tus números, pero no conoce toda tu situación ni asume responsabilidad por sus sugerencias.</p>
 <div class="takeaway"><strong>En resumen:</strong> descarga tus movimientos, anonimízalos, deja que la IA los clasifique y te señale las fugas, y conviértelo en un presupuesto con ahorro automático. Es una de las formas más útiles y sencillas de aprovechar estas herramientas en tus finanzas.</div>
 """},
+{
+"slug": "estafa-recovery-room-recuperar-dinero",
+"cat": "Alerta",
+"title": "Te ofrecen recuperar el dinero que te estafaron: así funciona la segunda estafa",
+"dek": "Los falsos «recuperadores de fondos» buscan precisamente a quien ya ha perdido dinero. Te contamos cómo reconocerlos y qué hacer de verdad.",
+"iso": "2026-12-10",
+"seed": 191,
+"body": """
+<p>Perder dinero en una inversión fraudulenta es un golpe doble: duele la cartera y duele el orgullo. Pasan unas semanas y, de repente, alguien te escribe. Dice ser abogado, o trabajar para una agencia especializada, o incluso para un organismo público. Sabe lo que te pasó, sabe cuánto perdiste y tiene una buena noticia: puede recuperarlo. Solo hay que pagar antes unas tasas.</p>
+<p>Ese mensaje casi nunca es una tabla de salvación. Es el comienzo de una segunda estafa, conocida como <em>recovery room</em> («sala de recuperación»). La CNMV, el INCIBE y la OCU llevan tiempo avisando de ella, porque se dirige justo a las personas más vulnerables en ese momento: las que ya han sido engañadas una vez.</p>
+<h2>Qué es exactamente un «recovery room»</h2>
+<p>Es un fraude en el que alguien se ofrece a recuperar el dinero que perdiste con un chiringuito financiero, una falsa plataforma de criptomonedas o un supuesto bróker. Para «poner en marcha» el proceso, te pide pagar por adelantado: honorarios, impuestos, gastos administrativos, una fianza o una comisión para «desbloquear» los fondos.</p>
+<p>Según el INCIBE y la OCU, ese proceso de recuperación no existe. Cuando pagas, los estafadores desaparecen o, peor, inventan un nuevo obstáculo que exige otro pago.</p>
+<p>La CNMV explica en su guía sobre estafas que estas «empresas de recuperación» pueden ser el mismo chiringuito que te engañó la primera vez o terceros que han comprado listas de personas afectadas. Por eso saben tantos detalles: tus datos ya circulan entre delincuentes.</p>
+<h2>Cómo se presentan</h2>
+<p>La clave de este fraude es parecer serio. Estas son las caras que suelen adoptar:</p>
+<ul>
+<li><strong>Despachos de abogados o asesores:</strong> con webs cuidadas, logotipos y nombres que a veces copian los de empresas reales.</li>
+<li><strong>Organismos públicos o fuerzas de seguridad:</strong> afirman hablar en nombre de la CNMV, la policía o una agencia internacional que ha «localizado» tu dinero.</li>
+<li><strong>Expertos en criptomonedas o «rastreo» de fondos:</strong> prometen seguir la pista de tus monedas con técnicas avanzadas.</li>
+<li><strong>Víctimas que ya lo consiguieron:</strong> testimonios, reseñas y capturas de supuestas devoluciones, todo inventado para generar confianza.</li>
+</ul>
+<p>Hay un dato que desmonta buena parte de estos engaños: la CNMV indica en su guía que <strong>no contacta directamente con posibles afectados</strong> y que no autoriza a nadie a usar su nombre o su imagen para recuperar pérdidas. Si alguien te llama «de parte de la CNMV» ofreciéndote tu dinero, ya sabes lo que es.</p>
+<h2>Señales de alerta</h2>
+<p>Las guías de la CNMV y del INCIBE coinciden en una serie de pistas que deberían encenderte todas las alarmas:</p>
+<ul>
+<li><strong>Te contactan sin que lo hayas pedido.</strong> Tú no has presentado ninguna reclamación ante ellos y, aun así, conocen tu caso.</li>
+<li><strong>Te piden dinero antes de recuperar nada.</strong> Es la señal más clara. La CNMV lo resume así: nunca hagas un pago adelantado por este tipo de servicio.</li>
+<li><strong>Te meten prisa.</strong> El plazo «vence mañana» o los fondos «se perderán para siempre» si no actúas ya.</li>
+<li><strong>Te piden acceso remoto a tu ordenador o móvil</strong>, o que instales una aplicación. Según el INCIBE, así pueden robar datos o credenciales bancarias.</li>
+<li><strong>Te piden crear una nueva billetera de criptomonedas</strong> o darles tus datos de tarjeta para «recibir» la devolución.</li>
+<li><strong>Te proponen volver a invertir</strong> para compensar lo perdido. La CNMV advierte de que algunos usan la excusa de la recuperación para captar nuevas aportaciones.</li>
+</ul>
+<h2>Por qué la tecnología lo pone más fácil</h2>
+<p>Este tipo de fraude no es nuevo, pero las herramientas digitales lo han abaratado. Hoy cualquiera puede montar en poco tiempo una web de aspecto profesional, generar reseñas en serie o redactar correos sin faltas en cualquier idioma con ayuda de un chatbot. Y, como contamos al hablar de las <a href="estafas-deepfake-famosos-inversion.html">estafas con deepfakes</a>, también es posible imitar la cara o la voz de una persona conocida.</p>
+<p>La consecuencia práctica es sencilla: la buena presentación ya no es una prueba de legitimidad. Que una empresa tenga una web impecable, un número con prefijo español o un gestor muy amable no dice nada sobre si es de fiar. Lo que importa es poder verificarla por fuentes independientes.</p>
+<h2>Qué hacer si te contactan (o si ya has pagado)</h2>
+<p>Si recibes una oferta de recuperación, estos pasos te protegen:</p>
+<ul>
+<li><strong>No pagues nada ni des datos.</strong> Ni transferencias, ni tasas, ni números de tarjeta, ni acceso remoto.</li>
+<li><strong>Verifica por tu cuenta.</strong> Busca los datos oficiales de la entidad o del organismo que dicen representar y contacta por esos canales, nunca por el teléfono o el enlace que te han dado. Puedes seguir los pasos de nuestra guía para <a href="comprobar-entidad-autorizada-cnmv.html">comprobar si una entidad está autorizada</a>.</li>
+<li><strong>Corta la comunicación.</strong> Bloquea el número o el perfil y marca los correos como spam.</li>
+<li><strong>Guarda pruebas.</strong> Mensajes, correos, números de teléfono y justificantes de pago. Te harán falta para denunciar.</li>
+<li><strong>Denuncia.</strong> Ante la Policía Nacional, la Guardia Civil o el juzgado. La CNMV también recomienda informarle de los hechos.</li>
+<li><strong>Pide orientación gratuita.</strong> La Línea de Ayuda en Ciberseguridad del INCIBE atiende en el <strong>017</strong>, y la CNMV tiene un teléfono de atención al inversor, el 900 535 015, para consultar si una entidad está autorizada.</li>
+</ul>
+<p>Si ya has pagado a un falso recuperador, no te culpes: estos grupos son profesionales del engaño y saben aprovechar el momento emocional. Lo importante ahora es no hacer ningún pago más, aunque te prometan que es el último, porque como recuerda la CNMV, las nuevas aportaciones tampoco suelen recuperarse. Habla también con tu banco cuanto antes por si puede hacer algo con las transferencias recientes.</p>
+<h2>¿Existe alguna forma legítima de recuperar el dinero?</h2>
+<p>Sí, pero no empieza con una llamada inesperada. Las vías reales son la denuncia ante las autoridades y, si procede, la reclamación con un abogado que <em>tú</em> hayas buscado y cuya colegiación puedas comprobar en el colegio de abogados correspondiente. Como señala la OCU, ningún organismo público, despacho serio o entidad financiera contacta por iniciativa propia con las víctimas si estas no han iniciado antes una reclamación por los canales oficiales.</p>
+<p>Conviene ser realista: recuperar dinero enviado a estafadores, sobre todo si está en criptomonedas o en el extranjero, es difícil y no siempre posible. Desconfía de cualquiera que te lo garantice.</p>
+<div class="takeaway"><strong>En resumen:</strong> si alguien te ofrece sin que lo pidas recuperar el dinero que perdiste en una estafa y te pide pagar por adelantado, casi seguro es un <em>recovery room</em>. No pagues, no des datos, verifica por canales oficiales y denuncia. La CNMV no llama a los afectados para devolverles su dinero.</div>
+"""},
 ]
