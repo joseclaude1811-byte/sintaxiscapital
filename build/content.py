@@ -627,4 +627,38 @@ ARTICLES = [
 <p>Conviene ser realista: recuperar dinero enviado a estafadores, sobre todo si está en criptomonedas o en el extranjero, es difícil y no siempre posible. Desconfía de cualquiera que te lo garantice.</p>
 <div class="takeaway"><strong>En resumen:</strong> si alguien te ofrece sin que lo pidas recuperar el dinero que perdiste en una estafa y te pide pagar por adelantado, casi seguro es un <em>recovery room</em>. No pagues, no des datos, verifica por canales oficiales y denuncia. La CNMV no llama a los afectados para devolverles su dinero.</div>
 """},
+    {"slug": "invertir-de-golpe-o-poco-a-poco",
+     "cat": "Guía",
+     "title": "¿Invertir todo de golpe o poco a poco? Lo que dicen los datos (y lo que no)",
+     "dek": "Si tienes una cantidad grande ahorrada, repartir la entrada parece lo prudente. La historia dice otra cosa, pero tu cabeza también cuenta.",
+     "iso": "2026-12-14",
+     "seed": 199,
+     "body": """<p>Imagina que recibes una herencia, una indemnización o simplemente que llevas años ahorrando y por fin tienes 20.000 euros quietos en la cuenta. Has decidido invertirlos a largo plazo, pero te asalta una duda muy humana: ¿y si lo meto todo hoy y mañana la bolsa cae un 15%? La alternativa que suele aparecer es repartirlo: invertir una parte cada mes durante un tiempo. Es una de las preguntas más repetidas entre quienes empiezan, y tiene una respuesta matemática bastante clara y otra psicológica igual de importante.</p>
+<h2>Dos formas de hacer lo mismo</h2>
+<p>La primera opción se conoce como <strong>inversión de golpe</strong> (en inglés, <em>lump sum</em>): pones todo el dinero en el mercado de una vez. La segunda se llama <strong>promediar el coste</strong> (<em>dollar cost averaging</em>, o simplemente aportaciones periódicas): divides la cantidad en trozos iguales y los inviertes a intervalos regulares, por ejemplo 2.000 euros al mes durante diez meses.</p>
+<p>La idea de promediar es atractiva. Si el mercado baja durante esos meses, tus siguientes compras se hacen a precios más bajos y compras más participaciones con el mismo dinero. Si sube, al menos una parte ya estaba dentro. Nunca aciertas el mejor momento, pero tampoco el peor.</p>
+<p>Ojo con una confusión habitual: no es lo mismo repartir un dinero que <em>ya tienes</em> que invertir cada mes una parte de tu nómina. Lo segundo no es una estrategia que elijas, es simplemente invertir el dinero a medida que lo ganas, y es la forma más natural de construir patrimonio. Este artículo trata del primer caso: tienes una cantidad grande disponible hoy y dudas sobre cómo entrar.</p>
+<h2>Lo que dicen los datos</h2>
+<p>La gestora Vanguard ha estudiado esta cuestión varias veces. En un análisis publicado en 2023 comparó ambas opciones con datos del índice de bolsa mundial MSCI World entre 1976 y 2022, mirando cuánto dinero había al cabo de un año. Invertir de golpe terminó con más dinero en torno al <strong>68% de los casos</strong>. Repitió la prueba con índices de Estados Unidos, Reino Unido, Europa, Canadá o Australia y el resultado fue parecido: aproximadamente dos de cada tres veces ganaba la inversión de golpe.</p>
+<p>La explicación es sencilla. A largo plazo, la bolsa ha subido más veces de las que ha bajado. Si el dinero espera fuera del mercado, durante ese tiempo se pierde, de media, la rentabilidad que habría obtenido dentro. Cuanto más alargas el reparto, más tiempo pasa una parte de tu dinero sin trabajar, y ya sabes que el tiempo es el ingrediente principal del <a href="interes-compuesto-explicado.html">interés compuesto</a>.</p>
+<p>Ahora bien, fíjate en lo que esa cifra también dice: en <strong>una de cada tres ocasiones</strong>, más o menos, repartir salió mejor. Son los periodos en los que el mercado cayó justo después de invertir. Y nadie puede saber de antemano si estás en uno de esos momentos. Por eso el dato histórico es una probabilidad, no una garantía, y la rentabilidad pasada no asegura la futura.</p>
+<h2>Entonces, ¿por qué tanta gente reparte?</h2>
+<p>Porque invertir no es solo un problema matemático. Los estudios de finanzas conductuales describen la <strong>aversión a las pérdidas</strong>: perder 1.000 euros nos duele más de lo que nos alegra ganarlos. Si inviertes todo y al mes siguiente ves tu cartera un 10% abajo, la tentación de vender en el peor momento es enorme. Y vender asustado sí que es caro de verdad. Hablamos de ello en el artículo sobre los <a href="sesgos-del-inversor.html">sesgos que nos cuestan dinero como inversores</a>.</p>
+<p>Repartir la entrada funciona como un seguro emocional: renuncias a algo de rentabilidad esperada a cambio de reducir el arrepentimiento si las cosas van mal al principio. Si esa tranquilidad es la que te permite mantener la inversión durante años, puede compensar con creces la pequeña diferencia media. La peor estrategia no es la de golpe ni la repartida: es la que abandonas a mitad de camino, o la de dejar el dinero quieto indefinidamente esperando el «momento perfecto» que nunca llega.</p>
+<h2>Cómo decidir en tu caso</h2>
+<p>Antes de elegir, hazte estas preguntas con sinceridad:</p>
+<ul>
+<li><strong>¿Es dinero para el largo plazo?</strong> Si puedes necesitarlo en uno o dos años, quizá no deba estar en bolsa, se invierta como se invierta. Ten antes tu fondo de emergencia aparte.</li>
+<li><strong>¿Cómo reaccionarías ante una caída fuerte justo después de invertir?</strong> Si sabes que dormirías mal o venderías, repartir tiene sentido.</li>
+<li><strong>¿Tu cartera es diversificada?</strong> Los datos históricos hablan de índices amplios. Concentrar todo en pocas acciones es otro riesgo distinto que el reparto en el tiempo no soluciona.</li>
+<li><strong>¿Cuánto te cuesta cada compra?</strong> Si tu bróker cobra una comisión fija por operación, dividir en muchas compras pequeñas puede encarecer el proceso. Con fondos indexados sin comisión de suscripción el problema suele desaparecer.</li>
+</ul>
+<p>Si decides repartir, hazlo con un plan cerrado: un número de aportaciones fijo, unas fechas y un periodo razonable, por ejemplo entre tres y doce meses. Programa las compras automáticas para no tener que decidir cada vez. El error típico es empezar a repartir y luego retrasar las aportaciones «porque el mercado está muy alto» o «porque va a bajar más», que es intentar adivinar el mercado por la puerta de atrás. Mientras tanto, el dinero que espera puede estar en una cuenta remunerada o en un fondo monetario para que no esté completamente parado.</p>
+<h2>¿Puede ayudarte la IA a decidir?</h2>
+<p>Un asistente de IA puede servirte para entender bien las dos opciones o para preparar un calendario de aportaciones. Por ejemplo:</p>
+<p class="prompt">Tengo 20.000 euros para invertir a largo plazo en un fondo indexado mundial. Explícame en lenguaje sencillo las ventajas e inconvenientes de invertirlo todo de una vez o repartirlo en 10 meses, y hazme una tabla con las fechas y cantidades si elijo repartirlo.</p>
+<p>Lo que no puede hacer es decirte qué hará la bolsa el mes que viene: ningún modelo lo sabe. Desconfía de cualquier herramienta que prometa detectar «el momento óptimo de entrada», y comprueba siempre las cifras que te dé un chatbot, porque puede equivocarse con los números.</p>
+<!--calc-link:interes-compuesto-->
+<div class="takeaway"><strong>En resumen:</strong> históricamente, invertir de golpe ha dejado más dinero en torno a dos de cada tres veces, porque el mercado tiende a subir con el tiempo. Repartir la entrada en unos meses sale algo peor de media, pero reduce el golpe emocional de una caída inicial. Si eso te ayuda a no abandonar, es una opción razonable; lo importante es tener un plan fijo y no dejar el dinero esperando para siempre.</div>
+"""},
 ]
