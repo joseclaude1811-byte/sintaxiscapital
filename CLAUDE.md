@@ -10,6 +10,27 @@ Web estática de divulgación sobre inteligencia artificial e inversión, en esp
 - Para incrustar una calculadora en un artículo, pon en su `body` `<!--calc:interes-compuesto-->`, `<!--calc:fire-->` o `<!--calc:comisiones-->` (calculadora completa) o `<!--calc-link:...-->` (recuadro con enlace). Úsalo cuando el artículo trate ese tema.
 - Nunca edites a mano los `.html` de `docs/`: se sobrescriben al generar.
 
+## Enfoque prioritario: fondos indexados (desde diciembre de 2026)
+Lo que más leen los visitantes son los artículos prácticos sobre invertir en fondos indexados, así que es el tema central del sitio.
+- **Al menos 2 de cada 3 artículos nuevos** deben tratar sobre fondos indexados o inversión pasiva. Mira los últimos artículos de `ARTICLES`: si los dos más recientes ya son de fondos indexados, el siguiente puede ser de otro tema del sitio (IA e inversión, alertas de fraude…).
+- Marca esos artículos con la clave `"tema": "fondos-indexados"` (justo debajo de `slug`). Así aparecen en la portada, en la página `docs/fondos-indexados.html` (enlazada desde el menú) y se recomiendan entre sí en «Sigue leyendo».
+- Enfoque práctico y para inversores en España: trucos, pasos concretos, errores frecuentes, fiscalidad española. Enlaza a otros artículos del tema cuando venga a cuento (`<a href="otro-slug.html">`) e incrusta la calculadora que encaje (comisiones, interés compuesto, FIRE).
+- Nunca recomiendes un fondo, gestora o plataforma concretos como "el mejor". Puedes citar ejemplos reales solo para ilustrar un concepto, con datos comprobados.
+- Ideas de temas pendientes (táchalas de la lista al publicarlas):
+  - Traspasos entre fondos paso a paso: cómo se hacen y errores que evitar.
+  - Cartera de fondos indexados para principiantes: uno, dos o tres fondos.
+  - Rebalancear la cartera: qué es, cuándo y cómo hacerlo con traspasos.
+  - Qué hacer con tus fondos indexados cuando la bolsa cae.
+  - Fondos indexados y Hacienda: cómo tributan al reembolsar y el método FIFO.
+  - Índices más usados explicados: MSCI World, MSCI ACWI, S&P 500, mercados emergentes.
+  - Fondos indexados de renta fija: para qué sirven.
+  - Clases de participación y mínimos de inversión: por qué el mismo fondo cuesta distinto.
+  - Aportaciones periódicas automáticas: cómo programarlas y qué importe elegir.
+  - Errores típicos del inversor indexado principiante.
+  - Fondos indexados para los hijos: a nombre de quién y qué tener en cuenta.
+  - Ponderación por capitalización: por qué tu fondo global pesa tanto en EE. UU.
+  - Plan de pensiones indexado frente a fondo indexado: diferencias.
+
 ## Cómo añadir un artículo nuevo
 1. Lee los títulos y slugs que ya hay en `build/content.py` y elige un tema que no repita ninguno.
 2. Añade un diccionario al final de `ARTICLES` con estas claves:
@@ -18,6 +39,7 @@ Web estática de divulgación sobre inteligencia artificial e inversión, en esp
    - `title`: titular que despierte curiosidad pero honesto. Nada de promesas de dinero ni clickbait engañoso.
    - `dek`: subtítulo de una frase.
    - `iso`: fecha de publicación `AAAA-MM-DD` (la de hoy, hora de Madrid).
+   - `tema` (opcional): `"fondos-indexados"` si el artículo es de ese tema.
    - `seed`: un entero distinto de los ya usados (cambia la ilustración de portada).
    - `body`: HTML con `<p>`, `<h2>`, `<ul><li>`, `<strong>`, `<em>` y, al final, un `<div class="takeaway"><strong>En resumen:</strong> …</div>`. Para una petición de ejemplo usa `<p class="prompt">`.
 3. Ejecuta `python3 build/build.py` y comprueba que no hay errores.

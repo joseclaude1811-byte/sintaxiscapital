@@ -35,6 +35,7 @@ ARTICLES = [
 """},
 {
 "slug": "puede-una-ia-ganarle-al-mercado",
+"tema": "fondos-indexados",
 "cat": "Debate",
 "title": "¿Puede una IA ganarle al mercado? La respuesta te sorprenderá menos de lo que crees",
 "dek": "Los grandes fondos llevan décadas gastando fortunas en intentarlo. Esto es lo que ha pasado.",
@@ -120,6 +121,7 @@ ARTICLES = [
 """},
 {
 "slug": "robo-advisors-que-son",
+"tema": "fondos-indexados",
 "cat": "Guía",
 "title": "Robo-advisors: el gestor automático que ya usan miles de españoles",
 "dek": "Qué son, cómo funcionan por dentro, cuánto cuestan y para quién tienen sentido.",
@@ -250,6 +252,7 @@ ARTICLES = [
 """},
 {
 "slug": "interes-compuesto-explicado",
+"tema": "fondos-indexados",
 "cat": "Guía",
 "title": "Interés compuesto: la regla aburrida que explica casi todo en la inversión",
 "dek": "Por qué empezar diez años antes puede importar más que elegir el producto perfecto, explicado con números sencillos.",
@@ -295,6 +298,7 @@ ARTICLES = [
 """},
 {
 "slug": "fondos-indexados-y-etf-diferencias",
+"tema": "fondos-indexados",
 "cat": "Guía",
 "title": "Fondos indexados y ETF: en qué se parecen y en qué no (sobre todo en Hacienda)",
 "dek": "Pueden seguir exactamente al mismo índice, pero en España no se compran igual ni tributan igual.",
@@ -628,6 +632,7 @@ ARTICLES = [
 <div class="takeaway"><strong>En resumen:</strong> si alguien te ofrece sin que lo pidas recuperar el dinero que perdiste en una estafa y te pide pagar por adelantado, casi seguro es un <em>recovery room</em>. No pagues, no des datos, verifica por canales oficiales y denuncia. La CNMV no llama a los afectados para devolverles su dinero.</div>
 """},
     {"slug": "invertir-de-golpe-o-poco-a-poco",
+"tema": "fondos-indexados",
      "cat": "Guía",
      "title": "¿Invertir todo de golpe o poco a poco? Lo que dicen los datos (y lo que no)",
      "dek": "Si tienes una cantidad grande ahorrada, repartir la entrada parece lo prudente. La historia dice otra cosa, pero tu cabeza también cuenta.",
@@ -660,5 +665,54 @@ ARTICLES = [
 <p>Lo que no puede hacer es decirte qué hará la bolsa el mes que viene: ningún modelo lo sabe. Desconfía de cualquier herramienta que prometa detectar «el momento óptimo de entrada», y comprueba siempre las cifras que te dé un chatbot, porque puede equivocarse con los números.</p>
 <!--calc-link:interes-compuesto-->
 <div class="takeaway"><strong>En resumen:</strong> históricamente, invertir de golpe ha dejado más dinero en torno a dos de cada tres veces, porque el mercado tiende a subir con el tiempo. Repartir la entrada en unos meses sale algo peor de media, pero reduce el golpe emocional de una caída inicial. Si eso te ayuda a no abandonar, es una opción razonable; lo importante es tener un plan fijo y no dejar el dinero esperando para siempre.</div>
+"""},
+{
+"slug": "como-leer-la-ficha-de-un-fondo-indexado",
+"tema": "fondos-indexados",
+"cat": "Práctico",
+"title": "Cómo leer la ficha de un fondo indexado: los seis datos que de verdad importan",
+"dek": "Dos fondos que copian el mismo índice pueden darte resultados distintos. La diferencia está escrita en su ficha, si sabes dónde mirar.",
+"iso": "2026-12-15",
+"seed": 211,
+"body": """
+<p>Has decidido que quieres invertir en un fondo indexado. Buscas uno que siga un índice mundial y te encuentras con una docena de opciones que, sobre el papel, hacen lo mismo. Todas prometen copiar el mercado, todas tienen nombres parecidos y todas enseñan gráficos que suben. ¿Cómo eliges?</p>
+<p>La respuesta está en dos documentos que cualquier fondo comercializado en España tiene que poner a tu disposición: el <strong>documento de datos fundamentales</strong>, un resumen breve y estandarizado, y la <strong>ficha mensual</strong> que publica la gestora. Parecen áridos, pero en cinco minutos puedes sacar de ellos casi todo lo que necesitas. Estos son los seis datos en los que merece la pena fijarse.</p>
+
+<h2>1. Qué índice copia exactamente</h2>
+<p>Parece obvio, pero es el error más frecuente. "Mundial" no significa lo mismo en todos los fondos. Algunos índices recogen solo las grandes empresas de los países desarrollados; otros añaden los mercados emergentes; otros incluyen también empresas medianas y pequeñas. Un fondo "de Estados Unidos" puede seguir solo a las 500 mayores compañías o a todo el mercado.</p>
+<p>Busca el nombre completo del índice de referencia en la ficha y comprueba qué países y qué tipo de empresas incluye. Dos fondos con índices distintos no son comparables entre sí, aunque sus nombres se parezcan. Y antes de compararlos por comisiones, asegúrate de que realmente quieres invertir en lo que ese índice representa.</p>
+
+<h2>2. Los gastos corrientes (el famoso TER)</h2>
+<p>Es el coste anual que el fondo descuenta de tu dinero para pagar su gestión, el depositario y otros gastos de funcionamiento. Aparece expresado en porcentaje y no lo verás nunca como un cargo en tu cuenta: se resta poco a poco del valor de las participaciones. Por eso es tan fácil olvidarlo.</p>
+<p>En un fondo indexado los gastos corrientes deberían ser bajos, porque no hay un equipo eligiendo empresas. Aun así, entre fondos que siguen el mismo índice puede haber diferencias apreciables. Una diferencia de unas décimas al año parece una tontería, pero a lo largo de veinte o treinta años se acumula. Puedes comprobarlo tú mismo con nuestra calculadora:</p>
+<!--calc-link:comisiones-->
+<p>Ojo: los gastos corrientes no son el único coste. Si contratas el fondo a través de un banco o una plataforma, pregunta si cobran custodia u otras comisiones aparte.</p>
+
+<h2>3. Cuánto se separa del índice</h2>
+<p>Ningún fondo indexado consigue exactamente la rentabilidad de su índice. Hay dos conceptos que conviene distinguir:</p>
+<ul>
+<li><strong>Diferencia de seguimiento</strong> (<em>tracking difference</em>): cuánto ha rendido el fondo por encima o por debajo del índice en un periodo, por ejemplo un año. Suele ser negativa y parecida a los gastos corrientes, porque esos costes son la principal causa de que el fondo se quede algo por detrás.</li>
+<li><strong>Error de seguimiento</strong> (<em>tracking error</em>): cuánto varía esa diferencia de un día a otro o de un mes a otro. Mide la regularidad con la que el fondo copia al índice. Cuanto más bajo, mejor.</li>
+</ul>
+<p>Para comparar fondos, el dato más útil es la rentabilidad del fondo frente a la de su índice durante varios años, que suele aparecer en la ficha o en el informe periódico. Si un fondo se queda sistemáticamente bastante más atrás de lo que explican sus gastos, algo en su gestión le está costando dinero.</p>
+
+<h2>4. Tamaño y antigüedad</h2>
+<p>El patrimonio del fondo, es decir, cuánto dinero gestiona en total, y su fecha de creación también cuentan. Un fondo grande y con años de historia te permite ver cómo ha seguido a su índice en mercados buenos y malos. Un fondo muy pequeño o muy reciente no es malo por definición, pero tiene menos historial que analizar y, si no atrae dinero suficiente, la gestora podría decidir fusionarlo o cerrarlo.</p>
+<p>No hace falta obsesionarse con este dato, pero es un buen filtro para desempatar entre opciones parecidas.</p>
+
+<h2>5. Acumulación o distribución, y la clase que te corresponde</h2>
+<p>Comprueba si el fondo es de <strong>acumulación</strong>, que reinvierte los dividendos automáticamente, o de <strong>distribución</strong>, que te los paga. Como explicamos en nuestro artículo sobre <a href="fondos-indexados-y-etf-diferencias.html">las diferencias entre fondos indexados y ETF</a>, para un residente en España la acumulación suele ser más eficiente fiscalmente, porque los dividendos cobrados tributan cada año.</p>
+<p>Fíjate también en la <strong>clase</strong>. Un mismo fondo puede tener varias clases de participaciones, cada una con su propio código ISIN, su inversión mínima y sus gastos. A veces la clase más barata exige una inversión mínima alta o solo está disponible en determinadas plataformas. Asegúrate de que el ISIN que contratas es el de la clase que has analizado.</p>
+
+<h2>6. Cómo replica el índice</h2>
+<p>La mayoría de fondos indexados usan <strong>réplica física</strong>: compran las acciones del índice, todas o una muestra representativa. Otros usan <strong>réplica sintética</strong>: obtienen la rentabilidad del índice mediante un contrato con un banco. Las dos fórmulas están reguladas y tienen límites de riesgo, pero conviene saber cuál usa tu fondo, porque la sintética añade la dependencia de esa contraparte.</p>
+<p>En la ficha también puedes ver si el fondo presta parte de sus acciones a otros inversores a cambio de una comisión, una práctica habitual para abaratar costes. No es necesariamente negativo, pero es bueno que lo sepas.</p>
+
+<h2>Un truco para no perderte: pídeselo a una IA, pero compruébalo</h2>
+<p>Si tienes varios documentos delante, puedes pegar el texto en un asistente de IA y pedirle que te prepare una tabla comparativa con estos seis datos.</p>
+<p class="prompt">Con estos dos documentos de datos fundamentales, hazme una tabla con: índice de referencia, gastos corrientes, tipo de réplica, acumulación o distribución, inversión mínima y patrimonio del fondo. Si un dato no aparece en el texto, escribe "no consta".</p>
+<p>Repasa después cada cifra en el documento original. Como contamos en <a href="por-que-los-chatbots-se-inventan-datos.html">por qué los chatbots se inventan datos financieros</a>, estos asistentes a veces rellenan huecos con números que suenan bien pero no están en ningún sitio.</p>
+
+<div class="takeaway"><strong>En resumen:</strong> antes de elegir un fondo indexado, mira qué índice copia, sus gastos corrientes, cuánto se separa del índice con los años, su tamaño, si acumula o distribuye (y qué clase contratas) y cómo replica. Con esos seis datos puedes comparar opciones de verdad, en lugar de fiarte del nombre o del gráfico.</div>
 """},
 ]

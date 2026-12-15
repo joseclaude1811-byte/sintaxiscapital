@@ -16,6 +16,8 @@ BY = {a["slug"]: a for a in ARTICLES}
 def link(slug, fallback):
     return BY[slug] if slug in BY else ARTICLES[fallback % len(ARTICLES)]
 LAST = max(a["iso"] for a in ARTICLES)
+# Tema prioritario del sitio: artículos marcados con "tema": "fondos-indexados"
+IDX = [a for a in ARTICLES if a.get("tema") == "fondos-indexados"]
 
 # ---------- covers: a market line read like a parse tree ----------
 def cover(seed, label=True):
@@ -90,7 +92,7 @@ def head(title, desc, root, canon):
 <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M8 4 3 15l5 11M22 4l5 11-5 11" fill="none" stroke="#8f7aa8" stroke-width="2.4" stroke-linecap="round"/><path d="M9 20l4-5 3 3 5-7" fill="none" stroke="#ff8fa3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
 <span>Sintaxis <b>Capital</b></span></a>
 <nav class="links" aria-label="Secciones">
-<a href="{root}todos-los-articulos.html">Artículos</a><a href="{root}herramientas/index.html">Calculadoras</a><a href="{root}articulos/trampas-bots-de-trading.html">Alertas</a><a href="{root}articulos/robo-advisors-que-son.html">Guías</a><a href="{root}sobre-nosotros.html">Quiénes somos</a><a href="{root}contacto.html">Contacto</a>
+<a href="{root}todos-los-articulos.html">Artículos</a><a href="{root}herramientas/index.html">Calculadoras</a><a href="{root}articulos/trampas-bots-de-trading.html">Alertas</a><a href="{root}fondos-indexados.html">Fondos indexados</a><a href="{root}sobre-nosotros.html">Quiénes somos</a><a href="{root}contacto.html">Contacto</a>
 </nav></div></header>
 <main id="contenido">
 """
@@ -103,7 +105,7 @@ def foot(root, js=False):
 <div><a class="logo" href="{root}index.html"><span>Sintaxis <b>Capital</b></span></a>
 <p>Divulgación independiente sobre inteligencia artificial e inversión, explicada sin humo.</p></div>
 <div><h4>Lo último</h4><ul>{"".join(f'<li><a href="{root}articulos/{a["slug"]}.html">{html.escape(a["title"])}</a></li>' for a in ARTICLES[:4])}<li><a href="{root}todos-los-articulos.html">Todos los artículos</a></li></ul></div>
-<div><h4>Sintaxis Capital</h4><ul><li><a href="{root}herramientas/index.html">Calculadoras</a></li><li><a href="{root}sobre-nosotros.html">Quiénes somos</a></li><li><a href="{root}contacto.html">Contacto</a></li><li><a href="{root}privacidad.html">Privacidad y cookies</a></li><li><a href="{root}aviso-legal.html">Aviso legal</a></li></ul></div>
+<div><h4>Sintaxis Capital</h4><ul><li><a href="{root}fondos-indexados.html">Guía de fondos indexados</a></li><li><a href="{root}herramientas/index.html">Calculadoras</a></li><li><a href="{root}sobre-nosotros.html">Quiénes somos</a></li><li><a href="{root}contacto.html">Contacto</a></li><li><a href="{root}privacidad.html">Privacidad y cookies</a></li><li><a href="{root}aviso-legal.html">Aviso legal</a></li></ul></div>
 </div>
 <p class="legal">El contenido de Sintaxis Capital es informativo y divulgativo. No constituye asesoramiento financiero ni una recomendación personalizada de inversión. Invertir conlleva riesgos, incluida la pérdida del capital. Las rentabilidades pasadas no garantizan rentabilidades futuras. © 2026 Sintaxis Capital.</p>
 </div></footer>
@@ -200,6 +202,14 @@ home += f"""
 
 <div class="wrap">{ad('horizontal')}</div>
 
+<section class="wrap" id="indexados">
+<h2 class="sec">Invertir en fondos indexados</h2>
+<div class="grid">
+{"".join(card(a, "") for a in IDX[:3])}
+</div>
+<p class="all"><a class="btn" href="fondos-indexados.html">Ver la guía completa de fondos indexados</a></p>
+</section>
+
 <section class="wrap teasers" aria-label="Preguntas que respondemos">
 {"".join(f'<a class="teaser" href="articulos/{a["slug"]}.html"><span class="q">{q}</span><span class="go">Leer la respuesta</span></a>' for a, q in [
  (link("puede-una-ia-ganarle-al-mercado",1), "¿Puede una máquina ganar a los mejores gestores del mundo?"),
@@ -241,7 +251,8 @@ for i, a in enumerate(ARTICLES):
     parts = body.split("</p>", 2)
     if len(parts) == 3:
         body = parts[0] + "</p>" + parts[1] + "</p>" + ad("in-article") + parts[2]
-    related = [x for x in ARTICLES if x is not a][:3]
+    same = [x for x in IDX if x is not a] if a in IDX else []
+    related = (same + [x for x in ARTICLES if x is not a and x not in same])[:3]
     nxt = ARTICLES[(i + 1) % len(ARTICLES)]
     p = head(f"{a['title']} | Sintaxis Capital", a["dek"], "../", f"articulos/{a['slug']}.html")
     p += f"""
@@ -370,6 +381,21 @@ page("aviso-legal.html", "Aviso legal", "Condiciones de uso y aviso legal de Sin
 <p>Este sitio puede contener enlaces a webs de terceros de cuyo contenido no somos responsables.</p>
 """)
 
+idx = head("Fondos indexados: guía para empezar y trucos para hacerlo mejor | Sintaxis Capital",
+           "Todo lo que publicamos sobre fondos indexados: qué son, en qué se diferencian de los ETF, cómo aportar, cuánto cuestan y cómo evitar errores. En lenguaje claro.",
+           "", "fondos-indexados.html")
+idx += f"""<article class="post"><header class="post-h wrap-narrow"><p class="cat">Guía</p><h1>Fondos indexados, explicados sin humo</h1>
+<p class="dek big">La forma más sencilla y barata de invertir a largo plazo para muchas personas. Aquí reunimos todo lo que hemos publicado sobre ellos, para que entiendas cómo funcionan antes de dar el paso.</p></header>
+<div class="wrap-narrow prose">
+<p>Un fondo indexado no intenta adivinar qué empresas lo harán mejor: copia un índice entero, como el de las grandes empresas de todo el mundo, y lo hace con comisiones bajas. Esa idea tan simple tiene muchos detalles prácticos que conviene conocer: la fiscalidad de los traspasos en España, el efecto de las comisiones a lo largo de décadas o qué hacer si tienes una cantidad grande para invertir.</p>
+<p>Estos artículos te ayudan a entenderlos. Ninguno es una recomendación de comprar un fondo concreto: el objetivo es que sepas qué mirar y qué preguntar.</p>
+</div>
+<section class="wrap" style="margin-top:36px"><h2 class="sec">Todos los artículos sobre fondos indexados</h2><div class="grid">{"".join(card(a, "") for a in IDX)}</div></section>
+<section class="wrap more"><h2 class="sec">Haz tus números</h2><div class="teasers">{"".join(tool_card(t, "") for t in TOOLS)}</div></section>
+</article>"""
+idx += foot("")
+write("fondos-indexados.html", idx)
+
 arch = head("Todos los artículos | Sintaxis Capital", "Archivo completo de artículos de Sintaxis Capital sobre inteligencia artificial e inversión.", "", "todos-los-articulos.html")
 arch += f'<section class="wrap" style="padding-top:48px"><h1 class="sec" style="font-size:clamp(34px,5vw,56px)">Todos los artículos</h1><div class="grid">{"".join(card(a, "") for a in ARTICLES)}</div></section>'
 arch += foot("")
@@ -378,7 +404,7 @@ write("todos-los-articulos.html", arch)
 # ---------- SEO / AdSense files ----------
 write("ads.txt", "google.com, pub-6836663577380326, DIRECT, f08c47fec0942fa0\n")
 write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {DOMAIN}/sitemap.xml\n")
-urls = ["", "todos-los-articulos.html", "herramientas/index.html"] + [f"herramientas/{t['page']}.html" for t in TOOLS] + [ "sobre-nosotros.html", "contacto.html", "privacidad.html", "aviso-legal.html"] + [f"articulos/{a['slug']}.html" for a in ARTICLES]
+urls = ["", "fondos-indexados.html", "todos-los-articulos.html", "herramientas/index.html"] + [f"herramientas/{t['page']}.html" for t in TOOLS] + [ "sobre-nosotros.html", "contacto.html", "privacidad.html", "aviso-legal.html"] + [f"articulos/{a['slug']}.html" for a in ARTICLES]
 write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
       "".join(f"  <url><loc>{DOMAIN}/{u}</loc><lastmod>{LAST}</lastmod></url>\n" for u in urls) + "</urlset>\n")
 print("ok")
