@@ -17,7 +17,7 @@ Lo que más leen los visitantes son los artículos prácticos sobre invertir en 
 - Enfoque práctico y para inversores en España: trucos, pasos concretos, errores frecuentes, fiscalidad española. Enlaza a otros artículos del tema cuando venga a cuento (`<a href="otro-slug.html">`) e incrusta la calculadora que encaje (comisiones, interés compuesto, FIRE).
 - Nunca recomiendes un fondo, gestora o plataforma concretos como "el mejor". Puedes citar ejemplos reales solo para ilustrar un concepto, con datos comprobados.
 - Ideas de temas pendientes (táchalas de la lista al publicarlas):
-  - Traspasos entre fondos paso a paso: cómo se hacen y errores que evitar.
+  - ~~Traspasos entre fondos paso a paso: cómo se hacen y errores que evitar.~~ (publicado el 2026-12-17)
   - Cartera de fondos indexados para principiantes: uno, dos o tres fondos.
   - Rebalancear la cartera: qué es, cuándo y cómo hacerlo con traspasos.
   - Qué hacer con tus fondos indexados cuando la bolsa cae.

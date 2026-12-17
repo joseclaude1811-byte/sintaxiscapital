@@ -715,4 +715,60 @@ ARTICLES = [
 
 <div class="takeaway"><strong>En resumen:</strong> antes de elegir un fondo indexado, mira qué índice copia, sus gastos corrientes, cuánto se separa del índice con los años, su tamaño, si acumula o distribuye (y qué clase contratas) y cómo replica. Con esos seis datos puedes comparar opciones de verdad, en lugar de fiarte del nombre o del gráfico.</div>
 """},
+{
+"slug": "traspasar-fondos-indexados-paso-a-paso",
+"tema": "fondos-indexados",
+"cat": "Práctico",
+"title": "Cómo traspasar un fondo indexado paso a paso (y seis errores que conviene evitar)",
+"dek": "Cambiar de fondo sin pasar por Hacienda es una de las grandes ventajas del inversor en España. Pero hay que pedirlo bien.",
+"iso": "2026-12-17",
+"seed": 223,
+"body": """
+<p>Llevas años en un fondo caro de tu banco y descubres otro que copia el mismo índice por bastante menos. Tu primer impulso es vender uno y comprar el otro. Espera: si haces eso y tienes ganancias, Hacienda se lleva su parte por el camino. En España existe una forma de hacer ese mismo cambio sin tributar en ese momento. Se llama <strong>traspaso</strong>, y pedirlo suele ser más sencillo de lo que parece.</p>
+<p>Este artículo es divulgativo y general: no es asesoramiento fiscal ni una recomendación de ningún producto.</p>
+
+<h2>Qué es un traspaso y qué ganas con él</h2>
+<p>Un traspaso es un reembolso de un fondo seguido de la suscripción de otro, con una condición: <strong>el dinero nunca pasa por tus manos</strong>. Va directamente de una entidad a otra. A cambio, la ganancia no tributa todavía y tampoco te practican retención. Las participaciones nuevas heredan el valor y la fecha de compra de las antiguas.</p>
+<p>Un ejemplo. Invertiste 10.000 euros y ahora tienes 14.000. Si reembolsas, afloran 4.000 euros de ganancia, que al 19% (el primer tramo del ahorro, hasta 6.000 euros) son 760 euros de impuestos. Si traspasas, los 14.000 euros enteros pasan al fondo nuevo. Eso sí, para Hacienda tu precio de compra sigue siendo 10.000 euros: el impuesto <strong>se aplaza, no desaparece</strong>, y lo pagarás cuando reembolses de verdad. Mientras tanto, esos 760 euros siguen invertidos.</p>
+
+<h2>Antes de pedirlo: cuatro comprobaciones</h2>
+<ul>
+<li><strong>Que los dos productos admitan el traspaso.</strong> Sirve para fondos españoles y para fondos europeos armonizados (los llamados UCITS) registrados en la CNMV y contratados a través de una entidad registrada. Los ETF quedan fuera, como contamos en <a href="fondos-indexados-y-etf-diferencias.html">las diferencias entre fondos indexados y ETF</a>.</li>
+<li><strong>Que llegas a la inversión mínima</strong> del fondo de destino. Si exige más de lo que traspasas, la operación no saldrá adelante.</li>
+<li><strong>Las comisiones.</strong> Como hay un reembolso y una suscripción, pueden cobrarte ambas si el folleto de cada fondo las contempla. Míralo antes.</li>
+<li><strong>Que el cambio merece la pena.</strong> Compara índice, gastos corrientes y clase del fondo. Te ayudará nuestra guía para <a href="como-leer-la-ficha-de-un-fondo-indexado.html">leer la ficha de un fondo indexado</a>.</li>
+</ul>
+<p>Para hacerte una idea de lo que supone pasar a un fondo más barato, prueba con tus números:</p>
+<!--calc:comisiones-->
+
+<h2>El traspaso, paso a paso</h2>
+<p>La regla que más sorprende es esta: <strong>el traspaso se pide en la entidad de destino</strong>, no en la que quieres dejar. No tienes que llamar a tu banco para despedirte.</p>
+<ul>
+<li><strong>1. Abre cuenta en la entidad de destino</strong>, si aún no la tienes, y comprueba que ofrece el fondo que buscas.</li>
+<li><strong>2. Ten a mano un extracto de tu fondo actual.</strong> Necesitarás identificarlo con claridad: nombre, código ISIN, entidad y número de participaciones.</li>
+<li><strong>3. Rellena la solicitud de traspaso</strong> en la entidad de destino, indicando el fondo de origen y el de destino. Puedes mover todo o solo una parte. Si es una parte, especifica cuántas participaciones.</li>
+<li><strong>4. Espera.</strong> La entidad de destino avisa a la de origen, que comprueba tus datos y envía el dinero junto con la información fiscal.</li>
+<li><strong>5. Revisa el resultado.</strong> Confirma que el importe, el valor de compra original y la fecha de adquisición han llegado bien, y guarda los justificantes.</li>
+</ul>
+<p>Si todo se hace dentro de la misma gestora o comercializadora, la CNMV habla de un máximo de <strong>5 días hábiles</strong>. Entre entidades distintas puede requerir <strong>hasta 8 días hábiles</strong>, y algo más si intervienen otras instituciones.</p>
+
+<h2>Seis errores que conviene evitar</h2>
+<ul>
+<li><strong>Reembolsar primero y suscribir después.</strong> Es el error más caro. En cuanto el dinero llega a tu cuenta, ya no es un traspaso: la ganancia tributa, aunque lo reinviertas al día siguiente.</li>
+<li><strong>Creer que es instantáneo.</strong> Desde que das la orden hasta que se vende el fondo antiguo pueden pasar varios días, y en ese tiempo el precio cambia. La OCU contó el caso de un socio que ordenó un traspaso en plena caída de marzo de 2020: tardó seis días hábiles y no pudo esquivar las pérdidas de esas jornadas. No es una herramienta para entrar y salir deprisa del mercado.</li>
+<li><strong>Dar mal los datos del fondo de origen.</strong> Un fondo puede tener varias clases con nombres casi idénticos. Un ISIN equivocado puede retrasar la operación. Copia el código del extracto, no lo escribas de memoria.</li>
+<li><strong>Olvidar las aportaciones automáticas.</strong> Si tenías programada una compra mensual en el fondo antiguo, revisa si sigue activa. De lo contrario, podrías seguir alimentando el fondo que querías dejar.</li>
+<li><strong>Traspasar para «compensar pérdidas».</strong> Igual que no afloran las ganancias, tampoco afloran las pérdidas. Si lo que buscas es compensarlas en la renta, un traspaso no sirve.</li>
+<li><strong>Cambiar demasiado.</strong> Que no tribute no significa que sea buena idea perseguir cada año el fondo que más ha subido. Ese impulso es uno de los <a href="sesgos-del-inversor.html">sesgos que más dinero nos cuestan</a>.</li>
+</ul>
+
+<h2>Cuándo suele tener sentido</h2>
+<p>Hay tres motivos razonables: pasar a un fondo equivalente con menos costes, reunir en un solo sitio fondos repartidos por varias entidades o ajustar el riesgo, por ejemplo moviendo una parte de bolsa a renta fija cuando te acercas a tu objetivo.</p>
+<p>Un detalle para los traspasos parciales: si compraste en varias fechas, la ley considera que salen primero las participaciones más antiguas. Suelen ser las que acumulan más ganancia, así que conviene saber cuáles te quedan en cada fondo.</p>
+<p>Si quieres llegar preparado, un asistente de IA puede ayudarte a ordenar las preguntas:</p>
+<p class="prompt">Quiero traspasar un fondo de inversión de mi banco a otra entidad en España. Hazme una lista de preguntas para ambas entidades sobre comisiones, inversión mínima, plazos y datos fiscales que deben enviarse.</p>
+<p>No compartas con él tu DNI ni tus números de cuenta, y contrasta las respuestas sobre impuestos con la Agencia Tributaria o la CNMV.</p>
+
+<div class="takeaway"><strong>En resumen:</strong> un traspaso te permite cambiar de fondo sin tributar en ese momento, siempre que el dinero no pase por tu cuenta. Pídelo en la entidad de destino, comprueba mínimos y comisiones, copia bien el ISIN y cuenta con hasta 8 días hábiles si cambias de entidad. El impuesto no se borra: se aplaza hasta que reembolses.</div>
+"""},
 ]
