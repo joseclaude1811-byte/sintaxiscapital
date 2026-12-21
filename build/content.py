@@ -771,4 +771,60 @@ ARTICLES = [
 
 <div class="takeaway"><strong>En resumen:</strong> un traspaso te permite cambiar de fondo sin tributar en ese momento, siempre que el dinero no pase por tu cuenta. Pídelo en la entidad de destino, comprueba mínimos y comisiones, copia bien el ISIN y cuenta con hasta 8 días hábiles si cambias de entidad. El impuesto no se borra: se aplaza hasta que reembolses.</div>
 """},
+{
+"slug": "rebalancear-cartera-fondos-indexados",
+"tema": "fondos-indexados",
+"cat": "Guía",
+"title": "Rebalancear tu cartera de fondos indexados: cuándo hacerlo, cómo y sin pagar impuestos por el camino",
+"dek": "Tu cartera cambia de riesgo aunque tú no toques nada. Devolverla a su sitio puede llevarte un rato al año.",
+"iso": "2026-12-21",
+"seed": 227,
+"body": """
+<p>Imagina que decidiste invertir con un reparto de 70% en bolsa y 30% en renta fija, porque con eso dormías tranquilo. Pasan unos años buenos, no tocas nada y un día miras: tienes más de un 75% en bolsa. No has tomado ninguna decisión, pero <strong>tu cartera ya no es la que elegiste</strong>. Es más arriesgada, y lo descubrirás en la próxima caída. Para corregirlo existe el rebalanceo.</p>
+<p>Este artículo es divulgativo: los porcentajes son ejemplos para entender el cálculo, no una recomendación de cartera ni asesoramiento fiscal.</p>
+
+<h2>Qué es rebalancear (y qué no es)</h2>
+<p>Rebalancear es devolver tu cartera a los porcentajes que te habías marcado: mover un poco de lo que más ha crecido hacia lo que se ha quedado atrás.</p>
+<p>Conviene tener claro para qué sirve. La gestora Vanguard lo resume así en su web para inversores: el objetivo es controlar el riesgo, no maximizar la rentabilidad. De hecho, si la bolsa sube durante muchos años seguidos, quien rebalancea puede acabar ganando menos que quien no lo hace. A cambio, no llega a la siguiente caída con más riesgo del que quería asumir.</p>
+<p>Tampoco es adivinar el mercado. No mueves dinero porque creas que la bolsa va a bajar, sino porque tu reparto se ha desviado del plan.</p>
+
+<h2>Un ejemplo con números</h2>
+<p>Partes de 20.000 euros: 14.000 en un fondo de bolsa y 6.000 en uno de renta fija. Es un 70/30. Supón que la bolsa sube un 30% y la renta fija se queda igual:</p>
+<ul>
+<li><strong>Bolsa:</strong> 18.200 euros, el 75,2% de la cartera.</li>
+<li><strong>Renta fija:</strong> 6.000 euros, el 24,8%.</li>
+<li><strong>Total:</strong> 24.200 euros.</li>
+</ul>
+<p>El cálculo tiene dos pasos. Multiplica el total por tu porcentaje objetivo: el 70% de 24.200 son 16.940 euros. Después, réstalo de lo que tienes: 18.200 menos 16.940 son <strong>1.260 euros</strong> que deberían pasar de bolsa a renta fija.</p>
+<p>Si la bolsa hubiera <em>caído</em> un 30%, te quedarían 9.800 euros en acciones, un 62% del total, y tocaría hacer lo contrario: llevar 1.260 euros de la renta fija a la bolsa. Esa es la parte difícil, porque hay que comprar justo cuando apetece menos.</p>
+
+<h2>Cuándo hacerlo: tres reglas sencillas</h2>
+<ul>
+<li><strong>Por calendario.</strong> Eliges una fecha fija, por ejemplo tu cumpleaños o el cambio de año, y revisas entonces.</li>
+<li><strong>Por desviación.</strong> Actúas solo si un activo se aleja de su objetivo más de un margen, por ejemplo 5 puntos porcentuales. Te obliga a vigilar más.</li>
+<li><strong>Combinada.</strong> Miras en una fecha fija, pero solo mueves dinero si la desviación supera tu margen.</li>
+</ul>
+<p>¿Cada cuánto? Vanguard considera que hacerlo todos los meses o trimestres es demasiado, que cada dos años es poco y que, para muchos inversores, una vez al año es lo adecuado. También añade que ser constante importa más que la fecha exacta. En nuestro ejemplo, con la regla combinada y un margen de 5 puntos, el 75,2% justificaría actuar. Un 72%, no.</p>
+
+<h2>Cómo hacerlo: del método más cómodo al menos eficiente</h2>
+<p><strong>1. Con tus aportaciones.</strong> Si ahorras cada mes, dirige el dinero nuevo al fondo que se ha quedado atrás. No vendes nada ni generas impuestos. En el ejemplo harían falta 1.800 euros en renta fija para volver al 70/30 si los precios no cambiaran: seis meses aportando 300 euros. Cuando la cartera es grande frente a lo que aportas, este método se queda corto.</p>
+<p><strong>2. Con un traspaso parcial.</strong> En España puedes pasar dinero de un fondo a otro sin tributar en ese momento, y sin retención: el impuesto se aplaza hasta que reembolses. Se puede mover solo una parte, indicando el número de participaciones. Para calcularlo, divide el importe entre el valor liquidativo, que es el precio de cada participación: 1.260 euros a 15 euros por participación son 84 participaciones. Tienes el proceso completo en nuestra guía para <a href="traspasar-fondos-indexados-paso-a-paso.html">traspasar un fondo indexado paso a paso</a>.</p>
+<p><strong>3. Vendiendo y comprando.</strong> Es el camino que queda con los ETF, que no pueden acogerse a esa ventaja fiscal, como contamos en <a href="fondos-indexados-y-etf-diferencias.html">las diferencias entre fondos indexados y ETF</a>. Si esos 1.260 euros salen de una inversión que ha subido un 30%, unos 291 euros son ganancia. Al 19%, el primer tramo del ahorro, serían unos 55 euros de impuestos. No es una fortuna, pero se repetiría cada vez que vendieras con ganancias.</p>
+
+<h2>Cinco errores que lo estropean</h2>
+<ul>
+<li><strong>Cambiar el objetivo según el ambiente.</strong> Si tras una gran subida decides que ahora eres «de 90% en bolsa», no estás rebalanceando: estás persiguiendo lo que ha subido, uno de los <a href="sesgos-del-inversor.html">sesgos más habituales del inversor</a>. El reparto se cambia cuando cambia tu vida (tus plazos, tus ingresos), no los titulares.</li>
+<li><strong>Mirar cada fondo por separado.</strong> Lo que cuenta es el conjunto. Si tienes fondos en dos entidades, súmalos antes de calcular.</li>
+<li><strong>Pasarte de preciso.</strong> Mover 80 euros para corregir medio punto no cambia tu riesgo.</li>
+<li><strong>Olvidar los plazos.</strong> Según la CNMV, un traspaso puede tardar hasta 5 días hábiles dentro de la misma entidad y hasta 8 entre entidades distintas, o más en algunos casos. El precio puede variar entretanto.</li>
+<li><strong>No mirar comisiones ni mínimos.</strong> Comprueba en el folleto si hay comisión de reembolso o de suscripción y si el fondo de destino exige una inversión mínima.</li>
+</ul>
+
+<h2>¿Y si prefieres no hacerlo tú?</h2>
+<p>Hay productos que mantienen el reparto por ti: los fondos mixtos, que combinan bolsa y renta fija en un solo fondo, y los <a href="robo-advisors-que-son.html">robo-advisors</a>. Ahorras trabajo y tentaciones, normalmente a cambio de un coste. Calcula cuánto supone a largo plazo antes de decidir:</p>
+<!--calc-link:comisiones-->
+<p>Y si te encargas tú, escribe hoy tu regla en una nota: «Mi reparto es X/Y. Lo reviso cada año en tal fecha. Solo actúo si se desvía más de 5 puntos». Decidirlo en frío te evitará improvisar cuando la bolsa esté en las noticias.</p>
+
+<div class="takeaway"><strong>En resumen:</strong> rebalancear es devolver tu cartera al reparto que elegiste, para controlar el riesgo y no para ganar más. Suele bastar con revisarla una vez al año y actuar solo si se ha desviado de forma clara. Usa primero tus aportaciones nuevas y, si no llega, un traspaso parcial entre fondos, que en España no tributa en ese momento.</div>
+"""},
 ]
