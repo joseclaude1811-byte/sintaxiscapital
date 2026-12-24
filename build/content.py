@@ -827,4 +827,61 @@ ARTICLES = [
 
 <div class="takeaway"><strong>En resumen:</strong> rebalancear es devolver tu cartera al reparto que elegiste, para controlar el riesgo y no para ganar más. Suele bastar con revisarla una vez al año y actuar solo si se ha desviado de forma clara. Usa primero tus aportaciones nuevas y, si no llega, un traspaso parcial entre fondos, que en España no tributa en ese momento.</div>
 """},
+{
+"slug": "fondos-indexados-hacienda-fifo-reembolso",
+"tema": "fondos-indexados",
+"cat": "Guía",
+"title": "Fondos indexados y Hacienda: cómo tributan al reembolsar y por qué importa el método FIFO",
+"dek": "Mientras no vendes, no pagas. Cuando vendes, qué participaciones salen primero puede cambiar bastante la factura.",
+"iso": "2026-12-24",
+"seed": 233,
+"body": """
+<p>Llevas años aportando a tu fondo indexado y un día necesitas parte del dinero: una entrada para un piso, una reforma, un colchón. Pides el reembolso, miras el extracto y descubres que la entidad te ha <strong>retenido una parte</strong> para Hacienda. ¿Cuánto es? ¿Sobre qué se calcula? ¿Y por qué tu vecino, que vendió lo mismo, pagó menos? La respuesta casi siempre está en una regla con nombre en inglés: FIFO.</p>
+<p>Este artículo es divulgativo y se refiere al IRPF de territorio común. Navarra y el País Vasco tienen sus propias normas. Para tu caso concreto, consulta la Agencia Tributaria o un asesor fiscal.</p>
+
+<h2>Cuándo pagas impuestos (y cuándo no)</h2>
+<p>Un fondo indexado de acumulación no reparte dividendos: los reinvierte. Por eso, mientras mantienes tus participaciones, <strong>no tributas nada</strong>, aunque el fondo haya subido mucho. El impuesto aparece solo cuando haces un reembolso, es decir, cuando vendes participaciones y el dinero llega a tu cuenta.</p>
+<p>Hay una excepción importante: el traspaso. Si mueves el dinero de un fondo a otro sin que pase por tu cuenta, no tributas en ese momento. Lo explicamos con detalle en <a href="traspasar-fondos-indexados-paso-a-paso.html">cómo traspasar un fondo indexado paso a paso</a>. Ojo: los ETF no tienen esta ventaja, como vimos en <a href="fondos-indexados-y-etf-diferencias.html">las diferencias entre fondos indexados y ETF</a>.</p>
+
+<h2>Cómo se calcula lo que pagas</h2>
+<p>Lo que tributa no es todo lo que retiras, sino la <strong>ganancia</strong>: lo que recibes al vender menos lo que te costaron esas participaciones. Si pagaste comisión de suscripción al comprar o de reembolso al vender, se tienen en cuenta en el cálculo. Esa ganancia va a la llamada base del ahorro, que en 2026 tributa por tramos:</p>
+<ul>
+<li>Hasta 6.000 euros: <strong>19%</strong>.</li>
+<li>De 6.000 a 50.000 euros: <strong>21%</strong>.</li>
+<li>De 50.000 a 200.000 euros: <strong>23%</strong>.</li>
+<li>De 200.000 a 300.000 euros: <strong>27%</strong>.</li>
+<li>Más de 300.000 euros: <strong>30%</strong>.</li>
+</ul>
+<p>Los tramos son progresivos: cada porcentaje se aplica solo a la parte que cae en ese tramo. Si en un año tus ganancias suman 8.000 euros, pagas el 19% de los primeros 6.000 (1.140 euros) y el 21% de los 2.000 restantes (420 euros): 1.560 euros en total.</p>
+<p>Al reembolsar, la entidad <strong>retiene el 19% de la ganancia</strong> como pago a cuenta; si hay pérdida, no retiene nada. Esa retención no es el impuesto definitivo: el ajuste se hace en la declaración de la renta del año siguiente, donde la operación debe aparecer aunque la retención ya la cubra. Suele venir en tus datos fiscales, pero revísala.</p>
+
+<h2>El método FIFO: lo primero que entra es lo primero que sale</h2>
+<p>Si has comprado participaciones del mismo fondo en fechas distintas, por ejemplo con <a href="invertir-de-golpe-o-poco-a-poco.html">aportaciones periódicas</a>, la ley no te deja elegir cuáles vendes. Se aplica el criterio FIFO (<em>first in, first out</em>): <strong>salen primero las más antiguas</strong>. Y las más antiguas suelen ser las que más han subido.</p>
+<p>Un ejemplo con números redondos. Compraste 100 participaciones a 10 euros hace años y otras 100 a 16 euros más tarde. Hoy cada una vale 18 euros y quieres retirar 1.800 euros, o sea, 100 participaciones:</p>
+<ul>
+<li><strong>Con FIFO</strong>, salen las compradas a 10 euros. Ganancia: 1.800 − 1.000 = <strong>800 euros</strong>. Retención: 152 euros.</li>
+<li><strong>Si salieran las recientes</strong>, la ganancia sería 1.800 − 1.600 = 200 euros, y la retención, 38 euros.</li>
+</ul>
+<p>Misma cantidad retirada, cuatro veces más ganancia a declarar. FIFO no te hace pagar más en total a lo largo de tu vida inversora, pero sí adelanta el impuesto.</p>
+
+<h2>El truco del traspaso previo (y sus límites)</h2>
+<p>El FIFO también se aplica a los traspasos parciales: si traspasas una parte del fondo, salen primero las participaciones antiguas. Eso permite un truco conocido. Antes de reembolsar, traspasas las 100 participaciones antiguas a otro fondo indexado parecido, sin tributar. En el fondo original quedan solo las recientes, y al reembolsarlas declaras 200 euros de ganancia en lugar de 800.</p>
+<p>Ten claro lo que es y lo que no es:</p>
+<ul>
+<li><strong>Es un aplazamiento, no una exención.</strong> Las participaciones traspasadas conservan su fecha y su coste original. Los 600 euros de diferencia tributarán cuando las vendas.</li>
+<li><strong>Exige un fondo de destino que te encaje.</strong> Comprueba comisiones, mínimo de inversión y que siga una estrategia que quieras tener.</li>
+<li><strong>Lleva tiempo.</strong> Según la CNMV, un traspaso puede tardar hasta 8 días hábiles entre entidades distintas. Planifícalo con margen si necesitas el dinero en una fecha concreta.</li>
+</ul>
+<p>¿Merece la pena aplazar? El dinero que no pagas hoy sigue invertido y puede seguir creciendo. Puedes ver el efecto de ese tiempo extra aquí:</p>
+<!--calc-link:interes-compuesto-->
+
+<h2>Cuando vendes con pérdidas</h2>
+<p>Las pérdidas también cuentan. Primero se restan de las ganancias del mismo año, por ejemplo de otro fondo que vendiste con beneficio. Si aún sobran, puedes compensarlas con intereses y dividendos hasta el 25% de esos rendimientos, y lo que quede se arrastra a los <strong>cuatro años siguientes</strong>.</p>
+<p>Una trampa frecuente: si vendes con pérdidas y en los <strong>dos meses anteriores o posteriores</strong> compras participaciones del mismo fondo, Hacienda no te deja aplicar esa pérdida todavía. Queda aplazada hasta que vendas definitivamente esas participaciones. Y si tienes una aportación automática programada, puede activar esta regla sin que te des cuenta.</p>
+<p>Si quieres ordenar tus números antes de decidir, un asistente de IA puede ayudarte con el cálculo, siempre comprobando el resultado:</p>
+<p class="prompt">Tengo participaciones de un fondo compradas en estas fechas y precios: [lista]. Si reembolso [número] participaciones a [precio], calcula la ganancia aplicando el criterio FIFO y la retención del 19%. Explícame cada paso.</p>
+<p>Recuerda que <a href="por-que-los-chatbots-se-inventan-datos.html">los chatbots pueden equivocarse</a>: usa el cálculo como borrador y contrástalo con la información fiscal que te da tu entidad.</p>
+
+<div class="takeaway"><strong>En resumen:</strong> tu fondo indexado solo tributa cuando reembolsas, y lo que paga es la ganancia, entre el 19% y el 30% según los tramos del ahorro. Por el criterio FIFO salen primero las participaciones más antiguas, que suelen tener más ganancia. Un traspaso parcial previo puede reducir lo que pagas este año, pero solo aplaza el impuesto. Y cuidado con recomprar el mismo fondo en los dos meses cercanos a una venta con pérdidas.</div>
+"""},
 ]

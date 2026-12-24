@@ -21,7 +21,7 @@ Lo que más leen los visitantes son los artículos prácticos sobre invertir en 
   - Cartera de fondos indexados para principiantes: uno, dos o tres fondos.
   - ~~Rebalancear la cartera: qué es, cuándo y cómo hacerlo con traspasos.~~ (publicado el 2026-12-21)
   - Qué hacer con tus fondos indexados cuando la bolsa cae.
-  - Fondos indexados y Hacienda: cómo tributan al reembolsar y el método FIFO.
+  - ~~Fondos indexados y Hacienda: cómo tributan al reembolsar y el método FIFO.~~ (publicado el 2026-12-24)
   - Índices más usados explicados: MSCI World, MSCI ACWI, S&P 500, mercados emergentes.
   - Fondos indexados de renta fija: para qué sirven.
   - Clases de participación y mínimos de inversión: por qué el mismo fondo cuesta distinto.
