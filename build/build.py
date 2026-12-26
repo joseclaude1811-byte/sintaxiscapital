@@ -94,6 +94,17 @@ def ld(a):
             "publisher": {"@type": "Organization", "name": "Sintaxis Capital", "url": DOMAIN}}
     return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + "</script>"
 
+def fecha(iso):
+    y, m, d = iso.split("-")
+    return f"{int(d)} de {MESES[int(m)-1]} de {y}"
+
+def ld_tool(t):
+    data = {"@context": "https://schema.org", "@type": "WebApplication", "name": t["title"], "description": t["dek"],
+            "url": f"{DOMAIN}/herramientas/{t['page']}.html", "inLanguage": "es-ES", "applicationCategory": "FinanceApplication",
+            "operatingSystem": "Cualquiera", "isAccessibleForFree": True, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
+            "publisher": {"@type": "Organization", "name": "Sintaxis Capital", "url": DOMAIN}}
+    return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + "</script>"
+
 def head(title, desc, root, canon):
     return f"""<!DOCTYPE html>
 <html lang="es">
@@ -153,6 +164,7 @@ def field(k, label, val, unit, step="1", mn="0", mx=None, hint=None):
 
 def calc_widget(kind, root):
     t = TOOL[kind]
+    note = "Simulación orientativa con rentabilidad constante, sin impuestos. No es asesoramiento financiero ni garantiza resultados."
     if kind == "interes-compuesto":
         form = ('<div class="fs">' + field("ini", "Capital inicial", 5000, "€", "100") + field("mes", "Aportación mensual", 200, "€", "10")
                 + field("anos", "Años", 25, "años", "1", "1", "60") + '</div><p class="fl">Rentabilidad anual de cada escenario</p><div class="fs">'
@@ -161,26 +173,39 @@ def calc_widget(kind, root):
                 + field("inf", "Inflación anual", 2, "%", "0.1", "-5", "20")
                 + '<label class="chk"><input type="checkbox" data-k="real"> Mostrar resultados en euros de hoy</label></div>')
     elif kind == "fire":
-        form = ('<div class="fs">' + field("gasto", "Gasto anual deseado", 24000, "€", "500") + field("tasa", "Tasa de retirada", 4, "%", "0.1", "1", "10")
-                + field("pat", "Patrimonio invertido hoy", 20000, "€", "500") + '</div><div class="fs">'
-                + field("mes", "Aportación mensual", 600, "€", "10") + field("rr", "Rentabilidad real anual", 4, "%", "0.1", "-5", "15", "Descontada la inflación")
-                + field("anos", "Años para conseguirlo", 20, "años", "1", "1", "60") + '</div>')
+        note = ("Simulación orientativa en euros de hoy y con rentabilidad constante. La estimación de impuestos usa la escala estatal y autonómica "
+                "del ahorro y supone que no tienes otras rentas de ese tipo. No es asesoramiento financiero ni garantiza resultados.")
+        form = ('<p class="fl">Tu vida cuando dejes de depender del trabajo</p><div class="fs">'
+                + field("gasto", "Gasto anual deseado", 24000, "€", "500", hint="Lo que gastas al mes, por 12")
+                + field("otros", "Otros ingresos al año", 0, "€", "500", hint="Alquiler, trabajo parcial… ya netos")
+                + field("tasa", "Tasa de retirada", 4, "%", "0.1", "1", "10", "Más baja, más prudente") + '</div>'
+                + '<p class="fl">Tu situación hoy</p><div class="fs">'
+                + field("edad", "Edad actual", 35, "años", "1", "16", "90") + field("pat", "Patrimonio invertido", 20000, "€", "500")
+                + field("mes", "Aportación mensual", 600, "€", "10") + '</div>'
+                + '<p class="fl">Tu plan</p><div class="fs">'
+                + field("rr", "Rentabilidad real anual", 4, "%", "0.1", "-5", "15", "Sin inflación ni comisiones")
+                + field("anos", "Plazo que te gustaría", 20, "años", "1", "1", "60") + '</div>'
+                + '<div class="fs"><label class="chk"><input type="checkbox" data-k="imp"> Sumar los impuestos al retirar (España)</label>'
+                + field("gan", "Parte de lo retirado que es ganancia", 50, "%", "5", "0", "100", "Solo si marcas los impuestos") + '</div>')
     else:
-        prods = [("Producto A", 0.2, 0, 0, 0), ("Producto B", 1.5, 0, 0, 0), ("Producto C", 0.15, 0, 0, 2)]
-        form = ('<div class="fs">' + field("ini", "Capital inicial", 10000, "€", "100") + field("mes", "Aportación mensual", 200, "€", "10")
+        prods = [("Mi fondo actual", 1.5, 0, 0, 0), ("Alternativa", 0.2, 0, 0, 0), ("Tercera opción", 0.15, 0, 0, 2)]
+        form = ('<div class="fs">' + field("ini", "Dinero ya invertido", 10000, "€", "100") + field("mes", "Aportación mensual", 200, "€", "10")
                 + field("anos", "Años", 25, "años", "1", "1", "60") + field("rb", "Rentabilidad anual antes de costes", 6, "%", "0.1", "-20", "30") + '</div>'
-                + '<p class="fl">Comisiones de cada producto <small>(valores de ejemplo: pon los de los productos que compares)</small></p><div class="prods">'
-                + "".join(f'<fieldset class="prod"><legend><input type="text" data-k="n{i}" value="{n}" aria-label="Nombre del producto {i+1}"></legend>'
+                + '<p class="fl">Comisiones de cada opción <small>(valores de ejemplo: pon los de los productos que compares)</small></p><div class="prods">'
+                + "".join(f'<fieldset class="prod" data-p="{i}"><legend><input type="text" data-k="n{i}" value="{n}" aria-label="Nombre de la opción {i+1}"></legend>'
                           + field(f"ter{i}", "Gastos corrientes (TER)", ter, "%/año", "0.01", "0", "10")
-                          + field(f"pc{i}", "Otras comisiones s/ patrimonio", pc, "%/año", "0.01", "0", "10")
+                          + field(f"pc{i}", "Custodia, asesor u otras", pc, "%/año", "0.01", "0", "10")
                           + field(f"fx{i}", "Cuota fija anual", fx, "€/año", "1")
-                          + field(f"op{i}", "Comisión por cada compra", op, "€", "0.5") + '</fieldset>'
-                          for i, (n, ter, pc, fx, op) in enumerate(prods)) + '</div>')
+                          + field(f"op{i}", "Comisión por cada compra", op, "€", "0.5")
+                          + (field(f"sw{i}", "Coste único de cambiarte", 0, "€", "10") if i else "") + '</fieldset>'
+                          for i, (n, ter, pc, fx, op) in enumerate(prods)) + '</div>'
+                + '<div class="fs"><label class="chk"><input type="checkbox" data-k="c3"> Comparar una tercera opción</label>'
+                + '<label class="chk"><input type="checkbox" data-k="real"> Resultados en euros de hoy</label>'
+                + field("inf", "Inflación anual", 2, "%", "0.1", "-5", "20", "Solo para euros de hoy") + '</div>')
     return (f'<section class="calc" data-calc="{kind}" aria-label="{html.escape(t["title"])}">'
             f'<form class="calc-f" onsubmit="return false">{form}</form>'
             f'<div class="calc-out" aria-live="polite"><noscript>Activa JavaScript para usar la calculadora.</noscript></div>'
-            f'<div class="calc-chart"></div><p class="calc-note">Simulación orientativa con rentabilidad constante, sin impuestos. '
-            f'No es asesoramiento financiero ni garantiza resultados.</p></section>')
+            f'<div class="calc-chart"></div><div class="calc-extra"></div><p class="calc-note">{note}</p></section>')
 
 def calc_link(kind, root):
     t = TOOL[kind]
@@ -313,13 +338,15 @@ for t in TOOLS:
     others = [x for x in TOOLS if x is not t]
     faq = "".join(f"<h3>{html.escape(q)}</h3><p>{html.escape(r)}</p>" for q, r in t["faq"])
     rel = [x for x in ARTICLES if f'herramientas/{t["page"]}' in x["body"] or f'calc:{t["slug"]}' in x["body"] or f'calc-link:{t["slug"]}' in x["body"]][:3]
-    p = head(f"{t['title']} | Sintaxis Capital", t["dek"], "../", f"herramientas/{t['page']}.html")
+    p = head(t.get("seo", f"{t['title']} | Sintaxis Capital"), t["dek"], "../", f"herramientas/{t['page']}.html")
     p += f"""
+{ld_tool(t)}
 <article class="post tool-page">
 <header class="post-h wrap-narrow">
 <p class="cat"><a href="index.html">Calculadoras</a></p>
 <h1>{html.escape(t['title'])}</h1>
 <p class="dek big">{html.escape(t['dek'])}</p>
+{f'<p class="meta">Gratis y sin registro · Actualizada el <time datetime="{t["act"]}">{fecha(t["act"])}</time></p>' if t.get("act") else ""}
 </header>
 <div class="wrap calc-wrap">{calc_widget(t['slug'], "../")}</div>
 <div class="{POST_G} wrap">
@@ -328,6 +355,7 @@ for t in TOOLS:
 {t['body'].strip()}
 <h2>Preguntas frecuentes</h2>
 <div class="faq">{faq}</div>
+{sources(t)}
 <p class="disc">Esta calculadora es una herramienta divulgativa y no constituye asesoramiento financiero. Los resultados son estimaciones basadas en los datos que introduces y en una rentabilidad constante que en la realidad no existe.</p>
 </div>
 {side()}
@@ -350,11 +378,11 @@ hub += f"""<article class="post"><header class="post-h wrap-narrow"><p class="ca
 <p>Una buena calculadora no te dice qué tienes que hacer, pero te ayuda a entender las consecuencias de cada decisión: empezar antes o después, aportar un poco más cada mes, elegir un producto más caro o más barato. Ver esas diferencias en euros suele ser más convincente que cualquier explicación.</p>
 <ul>
 <li><a href="{TOOL['interes-compuesto']['page']}.html"><strong>Interés compuesto con escenarios</strong></a>: cuánto podría crecer tu dinero con aportaciones periódicas en un escenario prudente, uno intermedio y uno optimista, también en euros de hoy.</li>
-<li><a href="{TOOL['fire']['page']}.html"><strong>Aportaciones y FIRE</strong></a>: qué patrimonio necesitarías para vivir de tus inversiones, cuánto tardarías y cuánto deberías ahorrar al mes.</li>
-<li><a href="{TOOL['comisiones']['page']}.html"><strong>Comparador de comisiones</strong></a>: cuánto se llevan los costes de un fondo, un ETF o un bróker a lo largo de los años.</li>
+<li><a href="{TOOL['fire']['page']}.html"><strong>Calculadora FIRE</strong></a>: qué patrimonio necesitarías para vivir de tus inversiones, a qué edad llegarías y cuánto deberías ahorrar al mes, con o sin impuestos.</li>
+<li><a href="{TOOL['comisiones']['page']}.html"><strong>Ahorro en comisiones</strong></a>: cuánto podrías ahorrar al pasar de un fondo caro a otro más barato y cuándo compensa el cambio.</li>
 </ul>
 <h2>Lo que debes saber antes de usarlas</h2>
-<p>Todas las simulaciones suponen una rentabilidad constante, algo que no ocurre en la vida real: los mercados suben y bajan, y hay años con pérdidas. No incluyen impuestos y no son una recomendación para invertir en ningún producto. Úsalas para entender órdenes de magnitud y comparar alternativas, y comprueba siempre los datos de los productos en sus documentos oficiales.</p>
+<p>Todas las simulaciones suponen una rentabilidad constante, algo que no ocurre en la vida real: los mercados suben y bajan, y hay años con pérdidas. Salvo que lo indiquen, no incluyen impuestos, y no son una recomendación para invertir en ningún producto. Úsalas para entender órdenes de magnitud y comparar alternativas, y comprueba siempre los datos de los productos en sus documentos oficiales.</p>
 </div></article>"""
 hub += foot("../")
 write("herramientas/index.html", hub)
@@ -450,6 +478,7 @@ write("ads.txt", "google.com, pub-6836663577380326, DIRECT, f08c47fec0942fa0\n")
 write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {DOMAIN}/sitemap.xml\n")
 urls = ["", "fondos-indexados.html", "todos-los-articulos.html", "herramientas/index.html"] + [f"herramientas/{t['page']}.html" for t in TOOLS] + [ "sobre-nosotros.html", "como-trabajamos.html", "contacto.html", "privacidad.html", "aviso-legal.html"] + [f"articulos/{a['slug']}.html" for a in ARTICLES]
 MOD = {f"articulos/{a['slug']}.html": a.get("act", a["iso"]) for a in ARTICLES}
+MOD.update({f"herramientas/{t['page']}.html": t["act"] for t in TOOLS if t.get("act")})
 write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
       "".join(f"  <url><loc>{DOMAIN}/{u}</loc><lastmod>{MOD.get(u, LAST)}</lastmod></url>\n" for u in urls) + "</urlset>\n")
 print("ok")
