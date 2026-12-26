@@ -8,6 +8,8 @@ Web estática de divulgación sobre inteligencia artificial e inversión, en esp
 - `docs/estilos.css`: estilos (se edita a mano, el generador no lo toca).
 - `build/tools.py`: textos de las calculadoras (sección Herramientas, `docs/herramientas/`). Los formularios los genera `build.py`; los cálculos están en `docs/calculadoras.js` (a mano).
 - Para incrustar una calculadora en un artículo, pon en su `body` `<!--calc:interes-compuesto-->`, `<!--calc:fire-->` o `<!--calc:comisiones-->` (calculadora completa) o `<!--calc-link:...-->` (recuadro con enlace). Úsalo cuando el artículo trate ese tema.
+- Cada calculadora admite en `build/tools.py` las claves opcionales `seo` (texto de la etiqueta `<title>`), `act` (última revisión) y `fuentes`. Los ejemplos numéricos de su `body` salen de la propia calculadora: si cambias el cálculo, recalcúlalos.
+- Los tramos del ahorro del IRPF que usa la calculadora FIRE están en `AHORRO`, en `docs/calculadoras.js`. Compruébalos cada año en la web de la Agencia Tributaria.
 - Nunca edites a mano los `.html` de `docs/`: se sobrescriben al generar.
 
 ## Enfoque prioritario: fondos indexados (desde diciembre de 2026)

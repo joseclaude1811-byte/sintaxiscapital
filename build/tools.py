@@ -26,7 +26,7 @@ TOOLS = [
 <ul>
 <li>Los rendimientos se reinvierten cada mes. Usamos el tipo mensual equivalente a la rentabilidad anual que indicas, de modo que un 5% anual es exactamente un 5% al cabo de doce meses.</li>
 <li>Las aportaciones se hacen al final de cada mes y no cambian con los años.</li>
-<li>No se descuentan comisiones ni impuestos. Para ver el efecto de los costes, usa el <a href="calculadora-comisiones.html">comparador de comisiones</a>.</li>
+<li>No se descuentan comisiones ni impuestos. Para ver el efecto de los costes, usa la <a href="calculadora-comisiones.html">calculadora de ahorro en comisiones</a>.</li>
 <li>La rentabilidad que pongas debería ser neta de los costes del producto si quieres un resultado más realista.</li>
 </ul>
 <h2>Lo que suele sorprender al usarla</h2>
@@ -46,70 +46,126 @@ TOOLS = [
 "slug": "fire",
 "page": "calculadora-fire-aportaciones",
 "cat": "Calculadora",
-"title": "Calculadora FIRE: cuánto necesitas ahorrar y cuándo llegarías",
-"short": "Aportaciones y FIRE",
-"dek": "Calcula el patrimonio que necesitarías para vivir de tus inversiones, cuántos años tardarías con tu ahorro actual y cuánto deberías aportar al mes para llegar en el plazo que quieras.",
-"cta": "¿Cuánto tendrías que ahorrar para vivir de tus inversiones?",
+"seo": "Calculadora FIRE España: cuánto necesitas y a qué edad llegas",
+"title": "Calculadora FIRE: cuánto necesitas y a qué edad llegarías",
+"short": "Calculadora FIRE",
+"dek": "Calcula cuánto dinero necesitas para vivir de tus inversiones, a qué edad llegarías con lo que ahorras y cuánto cambia la cuenta con los impuestos españoles.",
+"cta": "¿A qué edad podrías vivir de tus inversiones?",
 "seed": 223,
+"act": "2026-12-26",
+"fuentes": [
+  ("William P. Bengen: «Determining Withdrawal Rates Using Historical Data» (1994, en inglés)", "https://www.financialplanningassociation.org/sites/default/files/2021-04/MAR04%20Determining%20Withdrawal%20Rates%20Using%20Historical%20Data.pdf"),
+  ("Scott, Sharpe y Watson: «The 4% Rule. At What Price?», con el resumen del estudio Trinity (en inglés)", "https://web.stanford.edu/~wfsharpe/retecon/4percent.pdf"),
+  ("Agencia Tributaria: escala de la base del ahorro", "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-ayuda-presentacion/irpf-2025/8-cumplimentacion-irpf/8_4-cuota-integra/8_4_4-gravamen-base-liquidable-ahorro.html"),
+],
 "body": """
-<h2>Qué es el movimiento FIRE</h2>
-<p>FIRE son las siglas en inglés de <em>Financial Independence, Retire Early</em>: independencia financiera y retiro anticipado. La idea es acumular un patrimonio suficiente para que sus rendimientos cubran tus gastos, de modo que trabajar pase a ser una opción y no una obligación. No hace falta querer jubilarse a los 40 para que la cuenta te sea útil: también sirve para saber cuánto necesitarías para reducir jornada, tomarte un año sabático o complementar tu pensión.</p>
-<h2>La regla del 4% y de dónde sale</h2>
-<p>La cifra objetivo se calcula dividiendo tu gasto anual entre una <strong>tasa de retirada</strong>. La más conocida es el 4%, que equivale a multiplicar tus gastos anuales por 25. Si necesitas 24.000 euros al año, el objetivo sería de 600.000 euros.</p>
-<p>Esa referencia procede del trabajo del asesor financiero estadounidense William Bengen, publicado en 1994, y de un estudio posterior de tres profesores de la Universidad Trinity, en Texas. Ambos analizaron datos históricos de bolsa y bonos de Estados Unidos para ver qué porcentaje inicial se podía retirar cada año, ajustado por la inflación, sin que el dinero se agotara en un periodo de unos 30 años.</p>
-<p>Conviene tener claras sus limitaciones. Está basada en el pasado de un solo país, cuyo mercado ha tenido un comportamiento especialmente bueno, y pensada para unos 30 años de retiro. Si te retiras muy joven, el dinero tendrá que durar mucho más, y por eso muchas personas prefieren usar tasas más prudentes, del 3% o el 3,5%. Cuanto más baja es la tasa, más alto es el objetivo y más margen de seguridad tienes.</p>
-<h2>Cómo usar esta calculadora</h2>
+<h2>Cuánto dinero necesitas para ser FIRE</h2>
+<p>FIRE son las siglas en inglés de <em>Financial Independence, Retire Early</em>: independencia financiera y retiro anticipado. La idea es reunir un patrimonio que pague tus gastos, de modo que trabajar sea una opción. También sirve si solo quieres reducir jornada o tomarte un año sabático.</p>
+<p>La cuenta básica es una división: <strong>tu gasto anual entre la tasa de retirada</strong>. Con un 4%, equivale a multiplicar el gasto por 25. Esta tabla te da una primera idea:</p>
+<div class="tw"><table>
+<thead><tr><th>Gasto al mes</th><th>Con el 4%</th><th>Con el 3,5%</th><th>Con el 3%</th></tr></thead>
+<tbody>
+<tr><td>1.000 €</td><td>300.000 €</td><td>342.857 €</td><td>400.000 €</td></tr>
+<tr><td>1.500 €</td><td>450.000 €</td><td>514.286 €</td><td>600.000 €</td></tr>
+<tr><td>2.000 €</td><td>600.000 €</td><td>685.714 €</td><td>800.000 €</td></tr>
+<tr><td>2.500 €</td><td>750.000 €</td><td>857.143 €</td><td>1.000.000 €</td></tr>
+<tr><td>3.000 €</td><td>900.000 €</td><td>1.028.571 €</td><td>1.200.000 €</td></tr>
+</tbody><caption>Cálculo propio, en euros de hoy y sin impuestos.</caption></table></div>
+<h2>Cuántos años tardarías</h2>
+<p>El tiempo depende sobre todo de cuánto aportas. Un ejemplo para un objetivo de 600.000 euros, partiendo de cero:</p>
+<div class="tw"><table>
+<thead><tr><th>Aportas al mes</th><th>Rentabilidad real del 2%</th><th>Del 4%</th><th>Del 5%</th></tr></thead>
+<tbody>
+<tr><td>300 €</td><td>73 años y 9 meses</td><td>51 años y 7 meses</td><td>45 años y 5 meses</td></tr>
+<tr><td>600 €</td><td>49 años y 3 meses</td><td>37 años y 1 mes</td><td>33 años y 4 meses</td></tr>
+<tr><td>900 €</td><td>37 años y 6 meses</td><td>29 años y 7 meses</td><td>26 años y 11 meses</td></tr>
+<tr><td>1.200 €</td><td>30 años y 5 meses</td><td>24 años y 9 meses</td><td>22 años y 10 meses</td></tr>
+</tbody><caption>Cálculo propio con rentabilidad constante, descontada la inflación. No es una previsión.</caption></table></div>
+<p>La tabla «Qué pasa si…» de la calculadora hace esta comparación con tus datos. Gastar menos suele ser la palanca más potente, porque baja el objetivo y a la vez te deja más para invertir. Si no sabes cuánto gastas, empieza por <a href="../articulos/presupuesto-personal-con-ia.html">ordenar tu presupuesto</a>.</p>
+<h2>Los impuestos que casi nadie suma</h2>
+<p>Si necesitas 24.000 euros limpios al año, tendrás que retirar algo más. En España tributa la <strong>ganancia</strong>, no todo lo que retiras, con una <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-ayuda-presentacion/irpf-2025/8-cumplimentacion-irpf/8_4-cuota-integra/8_4_4-gravamen-base-liquidable-ahorro.html" rel="noopener">escala del ahorro</a> que va del 19% al 30%.</p>
+<p>Al marcar la casilla de impuestos, la calculadora busca la retirada bruta que te deja el dinero que necesitas. Si la mitad de lo que retiras es ganancia, para 24.000 euros limpios habría que sacar unos 26.682. Con el 4%, el objetivo sube de 600.000 a unos <strong>667.000 euros</strong>.</p>
+<p>La parte de ganancia crece con los años: si tu inversión se ha duplicado, es el 50%; si se ha triplicado, cerca del 67%. Además, Hacienda mira la ganancia sin descontar la inflación. En <a href="../articulos/fondos-indexados-hacienda-fifo-reembolso.html">fondos indexados y Hacienda</a> explicamos el cálculo completo.</p>
+<h2>De dónde sale la regla del 4% y por qué no es una garantía</h2>
+<p>La referencia nació en 1994 con el <a href="https://www.financialplanningassociation.org/sites/default/files/2021-04/MAR04%20Determining%20Withdrawal%20Rates%20Using%20Historical%20Data.pdf" rel="noopener">estudio del asesor William Bengen</a>. Con datos históricos de Estados Unidos, comprobó que retirar un 4% el primer año y ajustar después esa cantidad a la inflación nunca había agotado el dinero antes de 33 años.</p>
+<p>En 1998, tres profesores de la Universidad Trinity llegaron a algo parecido: con mitad en bolsa y mitad en bonos, el 4% aguantó 30 años en <a href="https://web.stanford.edu/~wfsharpe/retecon/4percent.pdf" rel="noopener">el 95% de los periodos analizados</a>.</p>
+<p>Tiene dos límites importantes. Usa el pasado de un solo país y mira plazos de unos 30 años. Si dejas de trabajar a los 45, el dinero podría tener que durar 50. Por eso mucha gente hace la cuenta también con el 3% o el 3,5%, y la calculadora te enseña las tres.</p>
+<h2>Qué es Coast FIRE</h2>
+<p>Es el punto en el que ya no necesitas aportar más: lo que tienes, si crece como esperas, llega solo al objetivo. Para reunir 600.000 euros en 20 años con un 4% real, harían falta hoy unos <strong>274.000 euros</strong>. A partir de ahí, te bastaría con ganar lo justo para tus gastos.</p>
+<h2>Cómo rellenar la calculadora</h2>
 <ul>
-<li><strong>Gasto anual:</strong> lo que necesitarías al año para vivir, a precios de hoy. Si no lo sabes, revisa tus gastos de los últimos meses; nuestra guía para <a href="../articulos/presupuesto-personal-con-ia.html">ordenar tus gastos con ayuda de la IA</a> te puede servir.</li>
-<li><strong>Tasa de retirada:</strong> el porcentaje que retirarías cada año. Prueba con 4%, 3,5% y 3% para ver la diferencia.</li>
-<li><strong>Patrimonio actual y aportación mensual:</strong> lo que ya tienes invertido y lo que puedes añadir cada mes.</li>
-<li><strong>Rentabilidad real:</strong> la rentabilidad esperada <em>menos</em> la inflación. Como el objetivo está en euros de hoy, hay que usar una rentabilidad descontada de inflación para que la comparación sea coherente.</li>
-<li><strong>Años para conseguirlo:</strong> el plazo que te gustaría. La calculadora te dirá cuánto deberías aportar al mes para llegar en ese tiempo.</li>
+<li><strong>Gasto anual:</strong> a precios de hoy, sin olvidar los gastos que llegan una vez al año.</li>
+<li><strong>Otros ingresos:</strong> solo los que tendrías desde el primer día, como un alquiler o un trabajo parcial. No incluyas la pensión pública si vas a parar antes de cobrarla.</li>
+<li><strong>Rentabilidad real:</strong> la que esperas <em>menos</em> la inflación y las comisiones. Prueba varias y planifica con la más prudente.</li>
+<li><strong>Plazo:</strong> en cuántos años te gustaría llegar. Verás cuánto tendrías que aportar al mes.</li>
 </ul>
-<h2>Cómo leer el resultado</h2>
-<p>Verás tres datos. El <strong>objetivo</strong> es el patrimonio que necesitarías. Los <strong>años hasta llegar</strong> son los que tardarías manteniendo tu aportación actual con la rentabilidad indicada. Y la <strong>aportación necesaria</strong> es lo que tendrías que invertir cada mes para alcanzar el objetivo en el plazo que has elegido.</p>
-<p>Lo más útil suele ser jugar con las palancas. Reducir el gasto anual tiene un efecto doble: baja el objetivo y, a la vez, te deja más dinero para aportar. Aumentar la rentabilidad supuesta, en cambio, es la palanca más tentadora y la menos fiable, porque no depende de ti.</p>
-<h2>Lo que la calculadora no tiene en cuenta</h2>
-<p>El resultado es orientativo. No incluye impuestos, que en España se pagan al vender con ganancias; tampoco comisiones, pensiones públicas futuras, gastos imprevistos ni la posibilidad de que los mercados caigan justo cuando empiezas a retirar dinero, que es uno de los mayores riesgos de cualquier plan de este tipo. Úsala para hacerte una idea del orden de magnitud y para tomar decisiones de ahorro, no como una promesa.</p>
+<h2>Lo que la calculadora no puede saber</h2>
+<p>Supone una rentabilidad igual todos los años, y eso no ocurre. Una caída fuerte justo al empezar a retirar es uno de los mayores riesgos de estos planes. Tampoco incluye la futura pensión pública, los cambios en los impuestos ni los gastos inesperados. Úsala para hacerte una idea del tamaño de la meta, no como una promesa.</p>
+<div class="takeaway"><strong>En resumen:</strong> divide tu gasto anual entre 0,04 para tener una primera cifra, repite la cuenta con el 3% y suma los impuestos. Si el plan solo sale con la hipótesis más optimista, todavía le falta margen.</div>
 """,
 "faq": [
- ("¿La regla del 4% garantiza que no me quedaré sin dinero?", "No. Es una referencia histórica de Estados Unidos, no una garantía. El futuro puede ser peor que el pasado, y un plazo de retiro más largo exige más prudencia."),
- ("¿Qué rentabilidad real es razonable?", "Depende de en qué inviertas y de cuánto riesgo asumas, y nadie la conoce de antemano. Usa varias cifras y planifica pensando en la más prudente."),
- ("¿Por qué el objetivo no tiene en cuenta la inflación?", "Sí la tiene, de forma implícita: todo está en euros de hoy y la rentabilidad que introduces es real, es decir, ya descontada la inflación."),
+ ("¿Cuánto dinero necesito para vivir de las rentas con 2.000 euros al mes?", "Con una tasa de retirada del 4%, unos 600.000 euros antes de impuestos; con el 3%, unos 800.000. Si sumas los impuestos y la mitad de lo que retiras es ganancia, la cifra al 4% sube a unos 667.000."),
+ ("¿La regla del 4% garantiza que no me quedaré sin dinero?", "No. Es una referencia basada en el pasado de Estados Unidos y en plazos de unos 30 años. El futuro puede ser peor, y un retiro más largo exige más prudencia."),
+ ("¿Tengo que contar la inflación aparte?", "No. Todo está en euros de hoy y la rentabilidad que introduces es real, es decir, ya sin la inflación."),
+ ("¿Incluyo el valor de mi casa en el patrimonio?", "Si vives en ella, no: no te da dinero para pagar gastos. Lo que sí cambia es tu gasto anual, que será menor si no pagas alquiler ni hipoteca."),
 ],
 },
 {
 "slug": "comisiones",
 "page": "calculadora-comisiones",
 "cat": "Calculadora",
-"title": "Comparador de comisiones: cuánto te cuestan de verdad tus fondos o tu bróker",
-"short": "Comparador de comisiones",
-"dek": "Compara hasta tres productos con sus comisiones anuales, de custodia y por operación, y descubre cuánto dinero se queda por el camino en 10, 20 o 30 años.",
-"cta": "¿Cuánto se llevan las comisiones de tu inversión a largo plazo?",
+"seo": "Calculadora de ahorro en comisiones de fondos de inversión",
+"title": "Calculadora de ahorro en comisiones: cuánto te quedarías al cambiar de fondo",
+"short": "Ahorro en comisiones",
+"dek": "Compara lo que pagas hoy por tu fondo con una alternativa más barata y descubre cuánto ahorrarías con los años y cuándo compensa el cambio.",
+"cta": "¿Cuánto ahorrarías en comisiones si cambiaras de fondo?",
 "seed": 239,
+"act": "2026-12-26",
+"fuentes": [
+  ("CNMV: las principales comisiones de los fondos de inversión", "https://www.cnmv.es/portal/inversor/fondos-comisiones?lang=es"),
+  ("CNMV: Boletín I/2026, con la comisión media de gestión de 2025", "https://www.cnmv.es/DocPortal/Publicaciones/Boletin/Boletin_I_2026_ES.pdf"),
+  ("CNMV: guía rápida de traspasos entre fondos", "https://www.cnmv.es/docportal/publicaciones/fichas/gr15_traspasos_entre_fondos.pdf"),
+  ("CNMV: guía de fiscalidad de los fondos de inversión", "https://www.cnmv.es/docportal/publicaciones/guias/guia_fiscalidad_fondos_de_inversion.pdf"),
+],
 "body": """
-<h2>Por qué una comisión pequeña puede salir tan cara</h2>
-<p>Una comisión del 1,5% anual suena pequeña. El problema es que no se cobra una vez, sino cada año, y sobre un capital que va creciendo. Además, el dinero que se lleva la comisión deja de generar rendimientos durante el resto del periodo. Es el interés compuesto funcionando en tu contra.</p>
-<p>Este comparador te permite poner cifras a ese efecto. Introduce lo que inviertes y las comisiones de hasta tres productos, y verás cuánto tendrías al final con cada uno y cuánto te han costado las comisiones, incluida la rentabilidad que ese dinero ha dejado de generar.</p>
-<h2>Qué comisiones puedes comparar</h2>
+<h2>Cuánto se ahorra al bajar las comisiones</h2>
+<p>Una comisión del 1,5% parece poca cosa. Pero se cobra todos los años, sobre un dinero que va creciendo, y lo que se lleva deja de generar rendimientos. Por eso la diferencia se dispara con el tiempo.</p>
+<p>Este es el resultado de invertir 10.000 euros y añadir 200 al mes, con la misma rentabilidad del 6% antes de costes:</p>
+<div class="tw"><table>
+<thead><tr><th>Años</th><th>Con un 1,5%</th><th>Con un 0,83%</th><th>Con un 0,2%</th><th>Ahorro del 1,5% al 0,2%</th></tr></thead>
+<tbody>
+<tr><td>10</td><td>45.354 €</td><td>47.539 €</td><td>49.697 €</td><td>4.343 €</td></tr>
+<tr><td>20</td><td>99.787 €</td><td>109.390 €</td><td>119.378 €</td><td>19.592 €</td></tr>
+<tr><td>30</td><td>183.593 €</td><td>211.298 €</td><td>241.694 €</td><td>58.101 €</td></tr>
+</tbody><caption>Cálculo propio con rentabilidad constante, sin impuestos ni inflación. No es una previsión.</caption></table></div>
+<p>El 0,83% no es casual: es la <a href="https://www.cnmv.es/DocPortal/Publicaciones/Boletin/Boletin_I_2026_ES.pdf" rel="noopener">comisión media de gestión en 2025</a> que publica la CNMV para las instituciones de inversión colectiva españolas. Solo cuenta la gestión, así que el coste total es algo mayor. El 1,5% y el 0,2% son ejemplos nuestros.</p>
+<h2>Cómo usar la calculadora</h2>
 <ul>
-<li><strong>Gastos corrientes o TER (% anual):</strong> lo que cobra el propio fondo o ETF por gestionarlo. Aparece en el documento de datos fundamentales del producto. No se ve como un cargo en tu cuenta porque se descuenta directamente del valor de las participaciones.</li>
-<li><strong>Otras comisiones anuales sobre el patrimonio (%):</strong> por ejemplo, la comisión de un robo-advisor o la de custodia de algunas entidades.</li>
-<li><strong>Cuota fija anual (€):</strong> lo que algunas plataformas cobran al año por mantener la cuenta, independientemente de cuánto tengas.</li>
-<li><strong>Comisión por compra (€ por aportación):</strong> lo que pagas cada vez que compras, habitual al comprar ETF o acciones en un bróker. Si aportas cada mes, se paga doce veces al año.</li>
+<li><strong>Pon tu fondo actual en la primera columna</strong> y la alternativa en la segunda. Puedes cambiarles el nombre y añadir una tercera opción.</li>
+<li><strong>Usa la misma rentabilidad para todos.</strong> Así ves solo el efecto de los costes. La calculadora ya lo hace por ti.</li>
+<li><strong>Mira el ahorro y la tabla por años.</strong> Si vas a necesitar el dinero pronto, la diferencia puede ser pequeña.</li>
+<li><strong>Marca los euros de hoy</strong> para descontar la inflación en plazos largos.</li>
 </ul>
-<p>Los valores que aparecen por defecto son un <strong>ejemplo ilustrativo</strong>, no las comisiones de ninguna entidad concreta. Sustitúyelos por los de los productos que estés valorando: los encontrarás en el folleto, en el documento de datos fundamentales y en las tarifas que cada entidad publica.</p>
-<h2>Cómo leer el resultado</h2>
-<p>Para cada producto verás el valor final estimado y el <strong>coste total de las comisiones</strong>, calculado como la diferencia entre lo que tendrías sin ningún coste y lo que tienes con ellos. Esa cifra suele ser bastante mayor que la simple suma de lo que has pagado, porque incluye los rendimientos perdidos.</p>
-<p>Fíjate también en cómo cambian las cosas con el tamaño de la inversión. Una cuota fija o una comisión por operación pesan mucho cuando aportas cantidades pequeñas y casi nada cuando el patrimonio es grande. Las comisiones porcentuales hacen lo contrario: cuanto más tienes, más pagas. Por eso no existe un producto más barato para todo el mundo; depende de cuánto inviertes y de cómo lo haces.</p>
-<h2>Lo que debes tener en cuenta</h2>
-<p>El coste no lo es todo. Un producto barato que no encaja con tu perfil de riesgo no es una buena elección, y dos productos con comisiones parecidas pueden comportarse de forma muy distinta. Tampoco olvides la fiscalidad: en España, los traspasos entre fondos de inversión no tributan en el momento, mientras que la venta de un ETF para comprar otro sí. Lo explicamos en nuestro artículo sobre <a href="../articulos/fondos-indexados-y-etf-diferencias.html">fondos indexados y ETF</a>. Si te interesan las carteras automatizadas, en la guía de <a href="../articulos/robo-advisors-que-son.html">robo-advisors</a> repasamos qué conceptos suelen cobrar.</p>
-<p>La simulación supone una rentabilidad constante antes de costes, sin impuestos, y no es una recomendación de ningún producto. Su objetivo es que puedas comparar con números en la mano.</p>
+<h2>Qué comisiones tienes que buscar</h2>
+<ul>
+<li><strong>Gastos corrientes o TER:</strong> suma la gestión, el depósito y otros gastos del fondo. <a href="https://www.cnmv.es/portal/inversor/fondos-comisiones?lang=es" rel="noopener">Se descuenta del valor del fondo</a>, así que no verás ningún cargo en tu cuenta. Aparece en el documento de datos fundamentales; te ayudamos a encontrarlo en la <a href="../articulos/como-leer-la-ficha-de-un-fondo-indexado.html">guía para leer la ficha de un fondo</a>.</li>
+<li><strong>Custodia, asesor u otras:</strong> lo que cobra aparte la plataforma o un <a href="../articulos/robo-advisors-que-son.html">robo-advisor</a>, en porcentaje anual.</li>
+<li><strong>Cuota fija y comisión por compra:</strong> son importes en euros, habituales en algunos brókers. Pesan mucho si inviertes poco y casi nada si inviertes mucho.</li>
+<li><strong>Coste único de cambiarte:</strong> la comisión de reembolso o suscripción, si la hay, y los impuestos que pagues por vender.</li>
+</ul>
+<h2>¿Compensa cambiar si tengo que pagar algo?</h2>
+<p>Escribe ese importe en «Coste único de cambiarte» y la calculadora te dirá cuánto tardas en recuperarlo. Con el ejemplo anterior, pasar del 1,5% al 0,2% pagando 200 euros se compensa en 1 año y 5 meses. Si el cambio cuesta 500 euros, hacen falta 3 años.</p>
+<p>En España, <a href="https://www.cnmv.es/docportal/publicaciones/guias/guia_fiscalidad_fondos_de_inversion.pdf" rel="noopener">los traspasos entre fondos no tributan en el momento</a>: el impuesto se aplaza hasta que retiras el dinero. Con los ETF no ocurre lo mismo, y vender con ganancias para comprar otro sí se paga ese año. Antes de mover nada, lee <a href="../articulos/traspasar-fondos-indexados-paso-a-paso.html">cómo hacer un traspaso paso a paso</a> y las <a href="../articulos/fondos-indexados-y-etf-diferencias.html">diferencias entre fondos indexados y ETF</a>.</p>
+<h2>Lo barato no siempre es comparable</h2>
+<p>El cálculo solo es justo si comparas productos parecidos. Un fondo de bonos barato no sustituye a uno de bolsa caro, porque tienen riesgos distintos. Fíjate en que ambos inviertan en lo mismo y, si son indexados, en que sigan el mismo índice o uno muy similar.</p>
+<p>La simulación supone una rentabilidad constante y no incluye los impuestos al retirar el dinero. No es una recomendación de ningún producto.</p>
+<div class="takeaway"><strong>En resumen:</strong> suma todo lo que pagas al año, compáralo con una alternativa que invierta en lo mismo y mira el ahorro en tu plazo real. Si cambiar tiene un coste, comprueba primero cuánto tardas en recuperarlo.</div>
 """,
 "faq": [
- ("¿Dónde encuentro el TER de un fondo o ETF?", "En el documento de datos fundamentales (DFI o KID) del producto, normalmente bajo el epígrafe de costes corrientes, y en la web de la gestora."),
- ("¿Por qué el coste total es mayor que la suma de comisiones pagadas?", "Porque el dinero que se lleva cada comisión deja de crecer. El comparador calcula la diferencia entre invertir sin costes y con ellos, que incluye esa rentabilidad perdida."),
- ("¿Incluye la comisión por vender?", "No. Si el producto tiene comisión de reembolso o de venta, réstala aparte del valor final."),
+ ("¿Cómo sé qué comisión estoy pagando?", "Busca los gastos corrientes en el documento de datos fundamentales de tu fondo y suma lo que cobre tu banco o plataforma por custodia o asesoramiento, que figura en sus tarifas."),
+ ("¿Por qué el coste es mayor que las comisiones pagadas?", "Porque el dinero de cada comisión deja de crecer. La tabla «De dónde sale el coste» separa lo que pagas de la rentabilidad que pierdes."),
+ ("¿Pago impuestos si cambio de fondo?", "Si haces un traspaso entre fondos que cumplen los requisitos, no en ese momento. Si vendes un ETF o reembolsas el fondo para comprar otro, la ganancia tributa ese año."),
+ ("¿Cuánto es una comisión razonable?", "Depende del tipo de producto. Compara siempre con otros que inviertan en lo mismo: entre fondos que siguen el mismo índice, una diferencia de costes suele ser fácil de ver y difícil de justificar."),
 ],
 },
 ]
