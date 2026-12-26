@@ -31,6 +31,9 @@ Lo que más leen los visitantes son los artículos prácticos sobre invertir en 
   - Ponderación por capitalización: por qué tu fondo global pesa tanto en EE. UU.
   - Plan de pensiones indexado frente a fondo indexado: diferencias.
 
+## Mejora tras el rechazo de AdSense (26-12-2026)
+Google rechazó la web por «Contenido de poco valor». La publicación automática está en pausa por decisión de Jose: no la reactives ni publiques artículos nuevos sin que él lo pida. Prioridad: calidad de lo publicado, no cantidad.
+
 ## Cómo añadir un artículo nuevo
 1. Lee los títulos y slugs que ya hay en `build/content.py` y elige un tema que no repita ninguno.
 2. Añade un diccionario al final de `ARTICLES` con estas claves:
@@ -41,13 +44,18 @@ Lo que más leen los visitantes son los artículos prácticos sobre invertir en 
    - `iso`: fecha de publicación `AAAA-MM-DD` (la de hoy, hora de Madrid).
    - `tema` (opcional): `"fondos-indexados"` si el artículo es de ese tema.
    - `seed`: un entero distinto de los ya usados (cambia la ilustración de portada).
+   - `act` (opcional): fecha de la última revisión de fondo, `AAAA-MM-DD`.
+   - `fuentes` (obligatorio): lista de pares `("texto", "https://…")` con las fuentes que has abierto y comprobado. Se muestran al final del artículo.
    - `body`: HTML con `<p>`, `<h2>`, `<ul><li>`, `<strong>`, `<em>` y, al final, un `<div class="takeaway"><strong>En resumen:</strong> …</div>`. Para una petición de ejemplo usa `<p class="prompt">`.
 3. Ejecuta `python3 build/build.py` y comprueba que no hay errores.
 4. Haz commit (`Nuevo artículo: <título>`) y push a `main`.
 
 ## Normas editoriales (obligatorias)
-- Entre 700 y 1.100 palabras, original, útil y con estructura clara: gancho inicial, 3–5 secciones con `<h2>`, cierre "En resumen".
+- Entre 700 y 1.100 palabras (sin contar tablas), original, útil y con estructura clara: gancho inicial, 3–5 secciones con `<h2>`, cierre "En resumen".
 - Antes de escribir, busca en la web para comprobar cualquier dato actual (cifras, normas, empresas, noticias). Si no puedes comprobar un dato, no lo pongas.
+- Enlaza en el propio texto la fuente de los datos clave, y usa fuentes primarias (CNMV, Agencia Tributaria, BOE, BCE, INE, estudio original).
+- Aporta algo propio: una tabla, un ejemplo calculado o una comparación. Señala los cálculos propios y los ejemplos ficticios. Nunca inventes experiencia personal ni credenciales.
+- `iso` es siempre la fecha real de publicación. No antedates artículos.
 - Nunca recomiendes comprar o vender un valor concreto, ni prometas rentabilidades. No inventes citas, testimonios, estudios ni cifras.
 - Temas evergreen preferentemente (conceptos, guías, alertas de fraude, historia de los mercados, herramientas), con alguno de actualidad comprobada.
 - Tono cercano y claro, tuteando al lector, sin jerga sin explicar.

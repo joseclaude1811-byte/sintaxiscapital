@@ -20,6 +20,7 @@
 
 ## Contenido automático
 - Tarea programada **"Sintaxis Capital: nuevo artículo"**: lunes y jueves a las 10:43 (hora de Madrid).
+- **En pausa desde el 26-12-2026** (AdSense rechazó la web por «Contenido de poco valor»). Se prioriza mejorar lo publicado.
 - Escribe un artículo nuevo siguiendo `CLAUDE.md`, lo publica y avisa con el enlace para revisarlo.
 
 ## Pendiente

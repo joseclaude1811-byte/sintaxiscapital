@@ -1,4 +1,4 @@
-import os, re, html, sys
+import os, re, html, sys, json
 sys.path.insert(0, os.path.dirname(__file__))
 from content import ARTICLES
 from tools import TOOLS
@@ -10,12 +10,15 @@ ARTICLES.sort(key=lambda a: a["iso"], reverse=True)
 for a in ARTICLES:
     y, m, d = a["iso"].split("-")
     a["date"] = f"{int(d)} de {MESES[int(m)-1]} de {y}"
+    if a.get("act"):
+        y, m, d = a["act"].split("-")
+        a["act_date"] = f"{int(d)} de {MESES[int(m)-1]} de {y}"
     words = len(re.sub(r"<[^>]+>", " ", a["body"]).split())
     a["min"] = max(2, round(words / 200))
 BY = {a["slug"]: a for a in ARTICLES}
 def link(slug, fallback):
     return BY[slug] if slug in BY else ARTICLES[fallback % len(ARTICLES)]
-LAST = max(a["iso"] for a in ARTICLES)
+LAST = max(a.get("act", a["iso"]) for a in ARTICLES)
 # Tema prioritario del sitio: artículos marcados con "tema": "fondos-indexados"
 IDX = [a for a in ARTICLES if a.get("tema") == "fondos-indexados"]
 
@@ -59,12 +62,37 @@ def cover(seed, label=True):
 # ---------- shared bits ----------
 ADS_HEAD = """<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6836663577380326" crossorigin="anonymous"></script>"""
 
+# Bloques de anuncio: pon aquí el data-ad-slot de cada bloque cuando AdSense apruebe la web.
+# Mientras un hueco esté vacío no se dibuja nada (ni recuadro ni columna lateral).
+AD_SLOTS = {"horizontal": "", "in-article": "", "vertical": ""}
+
 def ad(kind="horizontal"):
+    slot = AD_SLOTS[kind]
+    if not slot:
+        return ""
     return f"""<aside class="ad ad-{kind}" aria-label="Publicidad"><span>Publicidad</span>
-<!-- Bloque AdSense ({kind}): pega aquí el código del bloque de anuncio, por ejemplo:
-<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6836663577380326" data-ad-slot="0000000000" data-ad-format="auto" data-full-width-responsive="true"></ins>
-<script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script>
---></aside>"""
+<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6836663577380326" data-ad-slot="{slot}" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></aside>"""
+
+def side():
+    block = ad("vertical")
+    return f'<aside class="side">{block}</aside>' if block else ""
+
+POST_G = "post-g" if AD_SLOTS["vertical"] else "post-g solo"
+
+def sources(a):
+    if not a.get("fuentes"):
+        return ""
+    items = "".join(f'<li><a href="{html.escape(u)}" rel="noopener">{html.escape(t)}</a></li>' for t, u in a["fuentes"])
+    return f'<section class="src"><h2>Fuentes</h2><ul>{items}</ul><p>¿Has visto un error? <a href="../contacto.html">Avísanos</a> y lo corregimos. Así <a href="../como-trabajamos.html">elaboramos los artículos</a>.</p></section>'
+
+def ld(a):
+    data = {"@context": "https://schema.org", "@type": "Article", "headline": a["title"], "description": a["dek"],
+            "inLanguage": "es-ES", "datePublished": a["iso"], "dateModified": a.get("act", a["iso"]),
+            "mainEntityOfPage": f"{DOMAIN}/articulos/{a['slug']}.html",
+            "author": {"@type": "Organization", "name": "Sintaxis Capital", "url": f"{DOMAIN}/sobre-nosotros.html"},
+            "publisher": {"@type": "Organization", "name": "Sintaxis Capital", "url": DOMAIN}}
+    return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + "</script>"
 
 def head(title, desc, root, canon):
     return f"""<!DOCTYPE html>
@@ -105,7 +133,7 @@ def foot(root, js=False):
 <div><a class="logo" href="{root}index.html"><span>Sintaxis <b>Capital</b></span></a>
 <p>Divulgación independiente sobre inteligencia artificial e inversión, explicada sin humo.</p></div>
 <div><h4>Lo último</h4><ul>{"".join(f'<li><a href="{root}articulos/{a["slug"]}.html">{html.escape(a["title"])}</a></li>' for a in ARTICLES[:4])}<li><a href="{root}todos-los-articulos.html">Todos los artículos</a></li></ul></div>
-<div><h4>Sintaxis Capital</h4><ul><li><a href="{root}fondos-indexados.html">Guía de fondos indexados</a></li><li><a href="{root}herramientas/index.html">Calculadoras</a></li><li><a href="{root}sobre-nosotros.html">Quiénes somos</a></li><li><a href="{root}contacto.html">Contacto</a></li><li><a href="{root}privacidad.html">Privacidad y cookies</a></li><li><a href="{root}aviso-legal.html">Aviso legal</a></li></ul></div>
+<div><h4>Sintaxis Capital</h4><ul><li><a href="{root}fondos-indexados.html">Guía de fondos indexados</a></li><li><a href="{root}herramientas/index.html">Calculadoras</a></li><li><a href="{root}sobre-nosotros.html">Quiénes somos</a></li><li><a href="{root}como-trabajamos.html">Cómo trabajamos</a></li><li><a href="{root}contacto.html">Contacto</a></li><li><a href="{root}privacidad.html">Privacidad y cookies</a></li><li><a href="{root}aviso-legal.html">Aviso legal</a></li></ul></div>
 </div>
 <p class="legal">El contenido de Sintaxis Capital es informativo y divulgativo. No constituye asesoramiento financiero ni una recomendación personalizada de inversión. Invertir conlleva riesgos, incluida la pérdida del capital. Las rentabilidades pasadas no garantizan rentabilidades futuras. © 2026 Sintaxis Capital.</p>
 </div></footer>
@@ -200,7 +228,7 @@ home += f"""
 <span class="hero-cap"><em>{html.escape(feat['cat'])}</em>{html.escape(feat['title'])}</span></a>
 </div></section>
 
-<div class="wrap">{ad('horizontal')}</div>
+{f'<div class="wrap">{ad("horizontal")}</div>' if AD_SLOTS["horizontal"] else ""}
 
 <section class="wrap" id="indexados">
 <h2 class="sec">Invertir en fondos indexados</h2>
@@ -256,20 +284,22 @@ for i, a in enumerate(ARTICLES):
     nxt = ARTICLES[(i + 1) % len(ARTICLES)]
     p = head(f"{a['title']} | Sintaxis Capital", a["dek"], "../", f"articulos/{a['slug']}.html")
     p += f"""
+{ld(a)}
 <article class="post">
 <header class="post-h wrap-narrow">
 <p class="cat">{html.escape(a['cat'])}</p>
 <h1>{html.escape(a['title'])}</h1>
 <p class="dek big">{html.escape(a['dek'])}</p>
-<p class="meta">Redacción Sintaxis Capital · <time datetime="{a['iso']}">{a['date']}</time> · {a['min']} min de lectura</p>
+<p class="meta"><a href="../como-trabajamos.html">Redacción Sintaxis Capital</a> · Publicado el <time datetime="{a['iso']}">{a['date']}</time>{f' · Actualizado el <time datetime="{a["act"]}">{a["act_date"]}</time>' if a.get("act") else ""} · {a['min']} min de lectura</p>
 </header>
 <div class="post-cover wrap">{cover(a['seed'])}</div>
-<div class="post-g wrap">
+<div class="{POST_G} wrap">
 <div class="prose">{body}
+{sources(a)}
 <p class="disc">Este artículo es divulgativo y no constituye asesoramiento financiero. Antes de invertir, valora tu situación personal y, si lo necesitas, consulta con un profesional autorizado.</p>
 <a class="next" href="{nxt['slug']}.html"><span>Siguiente lectura</span>{html.escape(nxt['title'])}</a>
 </div>
-<aside class="side">{ad('vertical')}</aside>
+{side()}
 </div>
 </article>
 <section class="wrap more"><h2 class="sec">Sigue leyendo</h2><div class="grid">{"".join(card(x, "../") for x in related)}</div></section>
@@ -292,7 +322,7 @@ for t in TOOLS:
 <p class="dek big">{html.escape(t['dek'])}</p>
 </header>
 <div class="wrap calc-wrap">{calc_widget(t['slug'], "../")}</div>
-<div class="post-g wrap">
+<div class="{POST_G} wrap">
 <div class="prose">
 {ad("in-article")}
 {t['body'].strip()}
@@ -300,7 +330,7 @@ for t in TOOLS:
 <div class="faq">{faq}</div>
 <p class="disc">Esta calculadora es una herramienta divulgativa y no constituye asesoramiento financiero. Los resultados son estimaciones basadas en los datos que introduces y en una rentabilidad constante que en la realidad no existe.</p>
 </div>
-<aside class="side">{ad('vertical')}</aside>
+{side()}
 </div>
 </article>
 <section class="wrap more"><h2 class="sec">Más calculadoras</h2><div class="teasers">{"".join(tool_card(x, "../") for x in others)}</div></section>
@@ -342,8 +372,22 @@ page("sobre-nosotros.html", "Quiénes somos", "Qué es Sintaxis Capital y por qu
 <h2>Qué encontrarás aquí</h2>
 <ul><li>Explicaciones de cómo funcionan los modelos de IA aplicados a los mercados.</li><li>Guías prácticas sobre herramientas como los robo-advisors o los asistentes de IA.</li><li>Alertas sobre fraudes y prácticas engañosas.</li><li>Análisis de las grandes tendencias del mercado relacionadas con la inteligencia artificial.</li></ul>
 <h2>Nuestros principios</h2>
-<ul><li><strong>Independencia:</strong> no recomendamos comprar ni vender valores concretos.</li><li><strong>Rigor:</strong> citamos fuentes reconocidas y corregimos los errores cuando los detectamos.</li><li><strong>Transparencia:</strong> el sitio se financia con publicidad, claramente identificada como tal.</li></ul>
+<ul><li><strong>Independencia:</strong> no recomendamos comprar ni vender valores concretos.</li><li><strong>Rigor:</strong> cada artículo termina con sus fuentes enlazadas, y corregimos los errores cuando los detectamos.</li><li><strong>Transparencia:</strong> el sitio se financia con publicidad, claramente identificada como tal. También contamos <a href="como-trabajamos.html">cómo usamos la inteligencia artificial</a> para escribir.</li></ul>
+<h2>Quién está detrás</h2>
+<p>El titular y responsable del sitio es Jose Arenas Mesa. Sus datos de contacto están en el <a href="aviso-legal.html">aviso legal</a>.</p>
 <p>¿Tienes una pregunta o una propuesta de tema? <a href="contacto.html">Escríbenos</a>.</p>
+""")
+
+page("como-trabajamos.html", "Cómo trabajamos", "Cómo se escriben los artículos de Sintaxis Capital, qué papel tiene la inteligencia artificial y cómo se corrigen los errores.", """
+<p class="dek big">Escribimos sobre dinero, así que tienes derecho a saber de dónde sale lo que lees.</p>
+<h2>Usamos inteligencia artificial</h2>
+<p>Los artículos y las calculadoras se elaboran con la ayuda de un asistente de IA, tanto para buscar información como para redactar. Lo decimos porque estas herramientas pueden equivocarse, como explicamos en <a href="articulos/por-que-los-chatbots-se-inventan-datos.html">por qué los chatbots se inventan datos</a>. El responsable de lo que se publica es el titular del sitio, no la herramienta.</p>
+<h2>De dónde salen los datos</h2>
+<ul><li><strong>Fuentes primarias siempre que se puede:</strong> CNMV, Agencia Tributaria, BOE, Banco de España, BCE, INE o el estudio original.</li><li><strong>Enlazadas al final de cada artículo,</strong> para que puedas comprobarlas tú.</li><li><strong>Cálculos propios, señalados como tales:</strong> indicamos la rentabilidad, el plazo y lo que no se tiene en cuenta.</li><li><strong>Ejemplos inventados, también señalados:</strong> cuando un fondo o una persona son ficticios, lo decimos.</li></ul>
+<h2>Fechas y correcciones</h2>
+<p>Cada artículo muestra cuándo se publicó y cuándo se actualizó. Las normas fiscales y los datos de mercado cambian, así que mira la fecha antes de usar una cifra. Si ves un error, <a href="contacto.html">escríbenos</a>: lo corregimos y actualizamos la fecha.</p>
+<h2>Lo que no hacemos</h2>
+<ul><li>No recomendamos comprar ni vender productos concretos, ni damos asesoramiento personalizado.</li><li>No cobramos por hablar bien de una entidad. Si algún día publicamos contenido patrocinado, lo verás indicado.</li><li>No prometemos rentabilidades.</li></ul>
 """)
 
 page("contacto.html", "Contacto", "Cómo contactar con Sintaxis Capital.", """
@@ -404,7 +448,8 @@ write("todos-los-articulos.html", arch)
 # ---------- SEO / AdSense files ----------
 write("ads.txt", "google.com, pub-6836663577380326, DIRECT, f08c47fec0942fa0\n")
 write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {DOMAIN}/sitemap.xml\n")
-urls = ["", "fondos-indexados.html", "todos-los-articulos.html", "herramientas/index.html"] + [f"herramientas/{t['page']}.html" for t in TOOLS] + [ "sobre-nosotros.html", "contacto.html", "privacidad.html", "aviso-legal.html"] + [f"articulos/{a['slug']}.html" for a in ARTICLES]
+urls = ["", "fondos-indexados.html", "todos-los-articulos.html", "herramientas/index.html"] + [f"herramientas/{t['page']}.html" for t in TOOLS] + [ "sobre-nosotros.html", "como-trabajamos.html", "contacto.html", "privacidad.html", "aviso-legal.html"] + [f"articulos/{a['slug']}.html" for a in ARTICLES]
+MOD = {f"articulos/{a['slug']}.html": a.get("act", a["iso"]) for a in ARTICLES}
 write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-      "".join(f"  <url><loc>{DOMAIN}/{u}</loc><lastmod>{LAST}</lastmod></url>\n" for u in urls) + "</urlset>\n")
+      "".join(f"  <url><loc>{DOMAIN}/{u}</loc><lastmod>{MOD.get(u, LAST)}</lastmod></url>\n" for u in urls) + "</urlset>\n")
 print("ok")
