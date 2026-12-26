@@ -52,6 +52,7 @@ a:focus-visible,.btn:focus-visible{outline:2px solid var(--rose);outline-offset:
 .ad-vertical{min-height:600px;position:sticky;top:90px;margin:0}
 
 /* teasers */
+#indexados + .teasers{margin-top:48px}
 .teasers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-block:8px 48px}
 .teaser{display:flex;flex-direction:column;justify-content:space-between;gap:18px;padding:24px;border-radius:16px;background:var(--bg2);border:1px solid var(--line);text-decoration:none;transition:border-color .2s,transform .2s}
 .teaser:hover{border-color:var(--rose);transform:translateY(-3px)}
@@ -106,6 +107,19 @@ a:focus-visible,.btn:focus-visible{outline:2px solid var(--rose);outline-offset:
 .next:hover{border-color:var(--rose)}
 .next span{display:block;font:600 14px Inter,sans-serif;color:var(--rose);margin-bottom:6px}
 .more{margin-top:48px}
+
+/* artículos: columna única sin anuncios, tablas y fuentes */
+.post-g.solo{display:block;max-width:780px}
+.post-g.solo .prose{max-width:none}
+.meta a{color:inherit}
+.prose table{border-collapse:collapse;width:100%;margin:24px 0;font-size:16px;font-variant-numeric:tabular-nums}
+.prose caption{caption-side:bottom;text-align:left;font-size:14px;line-height:1.5;color:#9d8da8;padding-top:10px}
+.prose th,.prose td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+.prose thead th{color:var(--mut);font-weight:600;font-size:14px}
+.prose td:first-child{font-weight:600}
+.src{margin:40px 0;font-size:16px}
+.src h2{font-size:22px;margin:0 0 10px}
+.prose .src li,.prose .src p{font-size:16px}
 
 /* footer */
 .foot{border-top:1px solid var(--line);margin-top:72px;padding-block:48px;font-size:15px;color:var(--mut)}

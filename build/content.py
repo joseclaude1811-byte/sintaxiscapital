@@ -6,6 +6,11 @@ ARTICLES = [
 "dek": "Millones de datos por segundo, patrones invisibles al ojo humano y un detalle incómodo que casi nadie cuenta.",
 "iso": "2026-12-07",
 "seed": 11,
+"act": "2026-12-26",
+"fuentes": [
+  ('IOSCO: inteligencia artificial en los mercados de capitales, usos y riesgos (2025, en inglés)', 'https://www.iosco.org/library/pubdocs/pdf/IOSCOPD788.pdf'),
+  ('ESMA: adopción de la IA en los mercados de valores europeos (2026, en inglés)', 'https://www.esma.europa.eu/sites/default/files/2026-02/ESMA50-481369926-30599_TRV_Risk_Analysis_AI_adoption_and_trends_in_securities_markets.pdf'),
+],
 "body": """
 <p>Cada día se publican miles de noticias financieras, cientos de informes de resultados y millones de operaciones en las bolsas de todo el mundo. Ninguna persona puede leerlo todo. Una máquina, sí. Esa es la gran ventaja de la inteligencia artificial aplicada a la inversión: no se cansa, no se distrae y puede relacionar datos que a simple vista no tienen nada que ver.</p>
 <p>Pero detrás de esa ventaja hay matices que casi nunca aparecen en los anuncios de productos "impulsados por IA". En este artículo vemos qué es lo que de verdad ven las máquinas en los mercados, de dónde sacan la información y por qué ver más no siempre significa acertar más.</p>
@@ -39,13 +44,29 @@ ARTICLES = [
 "cat": "Debate",
 "title": "¿Puede una IA ganarle al mercado? La respuesta te sorprenderá menos de lo que crees",
 "dek": "Los grandes fondos llevan décadas gastando fortunas en intentarlo. Esto es lo que ha pasado.",
-"iso": "2026-12-06",
+"iso": "2026-12-07",
 "seed": 23,
+"act": "2026-12-26",
+"fuentes": [
+  ('S&P Dow Jones Indices: SPIVA Europe, primer semestre de 2026 (en inglés)', 'https://www.spglobal.com/spdji/en/documents/spiva/spiva-europe-mid-year-2026.pdf'),
+  ('ESMA: adopción de la IA en los mercados de valores europeos (2026, en inglés)', 'https://www.esma.europa.eu/sites/default/files/2026-02/ESMA50-481369926-30599_TRV_Risk_Analysis_AI_adoption_and_trends_in_securities_markets.pdf'),
+  ('CNMV: buscador de entidades registradas', 'https://www.cnmv.es/portal/consultas/busquedaporentidad'),
+],
 "body": """
 <p>"Ganar al mercado" significa obtener más rentabilidad que un índice de referencia, como el S&amp;P 500 o el Ibex 35, después de comisiones y con un riesgo parecido. Suena sencillo. En la práctica, es una de las cosas más difíciles del mundo financiero.</p>
 <p>Con la llegada de la inteligencia artificial, muchos productos prometen precisamente eso: que un algoritmo elegirá mejor que tú, y mejor que los gestores tradicionales. Antes de creerlo conviene mirar qué dicen los datos, tanto de los humanos como de las máquinas.</p>
 <h2>Lo que dicen los datos sobre los humanos</h2>
-<p>Antes de preguntarnos por las máquinas conviene mirar a los profesionales. Los informes SPIVA que publica S&amp;P Dow Jones Indices comparan año tras año los fondos de gestión activa con sus índices. Su conclusión se repite: en periodos largos, de diez o quince años, la gran mayoría de fondos activos no consigue superar a su índice.</p>
+<p>Antes de preguntarnos por las máquinas conviene mirar a los profesionales. Los informes SPIVA que publica S&amp;P Dow Jones Indices comparan año tras año los fondos de gestión activa con sus índices. Su conclusión se repite: en periodos largos, la gran mayoría de fondos activos no consigue superar a su índice. Estos son los datos europeos más recientes:</p>
+<div class="tw"><table>
+<caption>Porcentaje de fondos activos que quedaron por detrás de su índice, a 30 de junio de 2026. Fuente: <a href="https://www.spglobal.com/spdji/en/documents/spiva/spiva-europe-mid-year-2026.pdf" rel="noopener">SPIVA Europe</a>, cifras redondeadas.</caption>
+<thead><tr><th>Fondos en euros que invierten en…</th><th>A 1 año</th><th>A 5 años</th><th>A 10 años</th></tr></thead>
+<tbody>
+<tr><td>Bolsa mundial</td><td>72%</td><td>95%</td><td>98%</td></tr>
+<tr><td>Bolsa de EE. UU.</td><td>70%</td><td>96%</td><td>97%</td></tr>
+<tr><td>Bolsa de la eurozona</td><td>83%</td><td>91%</td><td>97%</td></tr>
+<tr><td>Bolsa española</td><td>98%</td><td>99%</td><td>98%</td></tr>
+</tbody></table></div>
+<p>Fíjate en la primera columna: a un año, casi tres de cada diez fondos de bolsa mundial sí ganaron a su índice. A diez años quedan unos dos de cada cien. Por eso un buen año reciente dice tan poco.</p>
 <p>La razón principal no es la falta de talento, sino las comisiones y la competencia. Cuando miles de expertos bien informados compiten entre sí, cualquier ventaja dura poco. Y el gestor que tiene un año brillante no suele repetirlo de forma constante: los rankings de fondos cambian mucho de un periodo a otro.</p>
 <h2>Por qué es tan difícil: un juego de suma cero antes de costes</h2>
 <p>Hay un argumento sencillo que ayuda a entenderlo. El índice representa la rentabilidad media de todo el dinero invertido en ese mercado. Si unos inversores lo superan, otros tienen que quedarse por debajo, porque la media es la media. Ahora bien, a todos ellos hay que restarles los costes: comisiones, gastos de compraventa e impuestos. Por eso, en conjunto, el inversor activo medio tiende a quedar por detrás del índice.</p>
@@ -81,8 +102,14 @@ ARTICLES = [
 "cat": "Alerta",
 "title": "5 trampas de los bots de trading que prometen hacerte rico",
 "dek": "Rentabilidades del 2% diario, capturas de pantalla perfectas y testimonios entusiastas. Así reconocerás el engaño.",
-"iso": "2026-12-05",
+"iso": "2026-12-07",
 "seed": 37,
+"act": "2026-12-26",
+"fuentes": [
+  ('CNMV: guía de estafas y fraudes', 'https://www.cnmv.es/docportal/publicaciones/guias/guia_estafas_y_fraudes.pdf'),
+  ('CNMV: advertencias al público', 'https://www.cnmv.es/portal/advertencias'),
+  ('CNMV: buscador de entidades registradas', 'https://www.cnmv.es/portal/consultas/busquedaporentidad'),
+],
 "body": """
 <p>Las redes sociales están llenas de anuncios de robots de inversión "con inteligencia artificial" que supuestamente generan beneficios mientras duermes. Algunos son simples productos malos. Otros son estafas organizadas. Estas son las señales de alarma más habituales, y lo que puedes hacer para no caer.</p>
 <h2>Primero, qué es (y qué no es) un bot de trading</h2>
@@ -125,8 +152,14 @@ ARTICLES = [
 "cat": "Guía",
 "title": "Robo-advisors: el gestor automático que ya usan miles de españoles",
 "dek": "Qué son, cómo funcionan por dentro, cuánto cuestan y para quién tienen sentido.",
-"iso": "2026-12-04",
+"iso": "2026-12-07",
 "seed": 53,
+"act": "2026-12-26",
+"fuentes": [
+  ('CNMV: guía de fiscalidad de los fondos de inversión', 'https://www.cnmv.es/docportal/publicaciones/guias/guia_fiscalidad_fondos_de_inversion.pdf'),
+  ('CNMV: cuáles son las entidades autorizadas', 'https://www.cnmv.es/portal/inversor/entidades-autorizadas'),
+  ('IOSCO: inteligencia artificial en los mercados de capitales (2025, en inglés)', 'https://www.iosco.org/library/pubdocs/pdf/IOSCOPD788.pdf'),
+],
 "body": """
 <p>Un robo-advisor es un servicio de gestión de carteras automatizado. Respondes a un cuestionario sobre tus objetivos, tu horizonte temporal y tu tolerancia al riesgo, y el sistema te asigna una cartera diversificada que después mantiene por ti.</p>
 <p>El nombre puede llevar a confusión: no hay ningún robo ni ningún robot físico, y en la mayoría de casos tampoco hay una inteligencia artificial tomando decisiones arriesgadas. Lo que hay es una forma ordenada y barata de invertir a largo plazo. Vamos a ver cómo funcionan, cuánto cuestan y para quién tienen sentido.</p>
@@ -152,10 +185,19 @@ ARTICLES = [
 <h2>Cuánto cuestan</h2>
 <p>Suelen cobrar una comisión anual sobre el patrimonio gestionado, a la que se suman los costes de los fondos que utilizan. El total acostumbra a ser bastante más bajo que el de muchos fondos tradicionales de gestión activa. Antes de contratar, revisa siempre el coste total, no solo la comisión de gestión.</p>
 <p>Fíjate en todos estos conceptos: comisión de gestión, comisión de custodia, gastos corrientes de los fondos y posibles comisiones por aportar o retirar dinero. Muchas plataformas aplican comisiones más bajas cuanto mayor es el patrimonio. Como explicamos al hablar del interés compuesto, una diferencia de pocas décimas al año se nota mucho a largo plazo.</p>
+<div class="tw"><table>
+<caption>Cálculo propio: 150 € al mes, 5% anual constante antes de costes, sin impuestos. Los porcentajes son ejemplos, no tarifas de ninguna entidad.</caption>
+<thead><tr><th>Coste total anual</th><th>A 10 años</th><th>A 20 años</th><th>A 30 años</th></tr></thead>
+<tbody>
+<tr><td>0,4%</td><td>22.700 €</td><td>58.300 €</td><td>114.000 €</td></tr>
+<tr><td>0,8%</td><td>22.200 €</td><td>55.800 €</td><td>106.400 €</td></tr>
+<tr><td>1,5%</td><td>21.500 €</td><td>51.700 €</td><td>94.400 €</td></tr>
+<tr><td>2%</td><td>20.900 €</td><td>49.000 €</td><td>86.800 €</td></tr>
+</tbody></table></div>
 <!--calc-link:comisiones-->
 <h2>Seguridad y fiscalidad</h2>
 <p>Un robo-advisor que opera en España debe estar autorizado y supervisado. Puedes comprobar la entidad en los registros de la CNMV. Tu dinero no se mezcla con el de la empresa: las participaciones de los fondos están a tu nombre y depositadas en una entidad custodia.</p>
-<p>En cuanto a impuestos, muchos robo-advisors españoles trabajan con fondos indexados en lugar de con ETF. Una de las razones es fiscal: en España los traspasos entre fondos no tributan en el momento, lo que permite reequilibrar la cartera sin pasar por Hacienda cada vez. Cuando reembolses el dinero, la ganancia tributará en la base del ahorro del IRPF.</p>
+<p>En cuanto a impuestos, muchos robo-advisors españoles trabajan con fondos indexados en lugar de con ETF. Una de las razones es fiscal: en España <a href="https://www.cnmv.es/docportal/publicaciones/guias/guia_fiscalidad_fondos_de_inversion.pdf" rel="noopener">los traspasos entre fondos no tributan en el momento</a>, lo que permite reequilibrar la cartera sin pasar por Hacienda cada vez. Cuando reembolses el dinero, la ganancia tributará en la base del ahorro del IRPF.</p>
 <h2>¿Para quién tienen sentido?</h2>
 <ul>
 <li>Personas que quieren invertir a largo plazo sin dedicarle tiempo.</li>
@@ -170,8 +212,14 @@ ARTICLES = [
 "cat": "Práctico",
 "title": "Cómo usar un chatbot de IA para analizar una empresa (sin que te engañe)",
 "dek": "Los asistentes de IA pueden ahorrarte horas de lectura. También pueden inventarse un dato con total seguridad.",
-"iso": "2026-12-03",
+"iso": "2026-12-07",
 "seed": 71,
+"act": "2026-12-26",
+"fuentes": [
+  ('OpenAI: por qué alucinan los modelos de lenguaje (2025, en inglés)', 'https://openai.com/index/why-language-models-hallucinate/'),
+  ('AEPD: recomendaciones para usuarios de chatbots con IA', 'https://www.aepd.es/infografias/info-recomendaciones-chatbots-ia.pdf'),
+  ('CNMV: buscador de entidades y emisores', 'https://www.cnmv.es/portal/consultas/busquedaporentidad'),
+],
 "body": """
 <p>Los asistentes conversacionales de inteligencia artificial se han convertido en una herramienta habitual para muchos inversores particulares. Bien usados, ahorran horas. Mal usados, te pueden llevar a decidir con datos que no existen.</p>
 <p>En esta guía te proponemos un método práctico para usar un chatbot como ayudante a la hora de estudiar una empresa cotizada: qué pedirle, en qué orden y dónde no debes fiarte de él. No se trata de que la IA elija por ti, sino de que te ayude a entender mejor lo que estás mirando.</p>
@@ -214,8 +262,13 @@ ARTICLES = [
 "cat": "Mercados",
 "title": "¿Estamos en una burbuja de la IA? Las señales que vigilan los inversores",
 "dek": "La historia de las puntocom tiene lecciones que conviene no olvidar. Y también diferencias importantes.",
-"iso": "2026-12-02",
+"iso": "2026-12-07",
 "seed": 89,
+"act": "2026-12-26",
+"fuentes": [
+  ('Fortune: el Nasdaq supera su máximo de la burbuja de internet (2015, en inglés)', 'https://fortune.com/2015/04/23/nasdaq-supasses-internet-bubble-peak-to-set-new-record/'),
+  ('CNMV: guía de los fondos de inversión', 'https://www.cnmv.es/DocPortal/Publicaciones/Guias/Los_fondos_de_inversion.pdf'),
+],
 "body": """
 <p>Cada gran revolución tecnológica ha venido acompañada de una oleada de entusiasmo en bolsa. El ferrocarril, la radio e internet cambiaron el mundo, y también provocaron burbujas en las que muchos inversores perdieron dinero. La pregunta de si la inteligencia artificial sigue el mismo camino divide a los analistas.</p>
 <p>Aquí no vas a encontrar una predicción, porque nadie puede hacerla con fiabilidad. Lo que sí podemos hacer es repasar qué es una burbuja, qué enseña la historia y qué señales miran los inversores para valorar el riesgo.</p>
@@ -223,7 +276,7 @@ ARTICLES = [
 <p>Hablamos de burbuja cuando el precio de un activo sube muy por encima de lo que justifican sus fundamentos, impulsado sobre todo por la expectativa de que seguirá subiendo. En algún momento esa expectativa se rompe y los precios caen con fuerza.</p>
 <p>El problema es que solo se puede confirmar a posteriori. Una subida fuerte no es necesariamente una burbuja: a veces refleja un cambio real en los beneficios esperados. Y un mercado puede estar caro durante años antes de corregir, o no corregir nunca si los beneficios acaban creciendo lo suficiente.</p>
 <h2>La lección de las puntocom</h2>
-<p>A finales de los años noventa, cualquier empresa con ".com" en su nombre parecía destinada a triunfar. Entre 2000 y 2002, el índice Nasdaq Composite perdió cerca de un 78% desde su máximo. Internet resultó ser tan importante como se decía, pero muchas de aquellas empresas desaparecieron y otras tardaron años en recuperar su valor. El propio índice no volvió a superar su máximo de marzo de 2000 hasta abril de 2015, quince años después.</p>
+<p>A finales de los años noventa, cualquier empresa con ".com" en su nombre parecía destinada a triunfar. Entre 2000 y 2002, el índice Nasdaq Composite <a href="https://fortune.com/2015/04/23/nasdaq-supasses-internet-bubble-peak-to-set-new-record/" rel="noopener">perdió cerca de un 78%</a> desde su máximo. Internet resultó ser tan importante como se decía, pero muchas de aquellas empresas desaparecieron y otras tardaron años en recuperar su valor. El propio índice no volvió a superar su máximo de marzo de 2000 hasta abril de 2015, quince años después.</p>
 <p>La enseñanza es clara: una tecnología puede ser revolucionaria y, aun así, sus acciones pueden estar demasiado caras. Y otra menos comentada: los grandes ganadores de una revolución tecnológica no siempre son las empresas que más brillaban al principio.</p>
 <h2>Señales que vigilan los inversores</h2>
 <ul>
@@ -258,6 +311,10 @@ ARTICLES = [
 "dek": "Por qué empezar diez años antes puede importar más que elegir el producto perfecto, explicado con números sencillos.",
 "iso": "2026-12-07",
 "seed": 101,
+"act": "2026-12-26",
+"fuentes": [
+  ('CNMV: guía de los fondos de inversión (gastos y comisiones)', 'https://www.cnmv.es/DocPortal/Publicaciones/Guias/Los_fondos_de_inversion.pdf'),
+],
 "body": """
 <p>Si tuvieras que quedarte con una sola idea de todo lo que se ha escrito sobre inversión, probablemente debería ser esta: el dinero que ganas también puede generar ganancias. Eso es el interés compuesto. No tiene nada de mágico ni de secreto, pero sus efectos a largo plazo son tan poco intuitivos que mucha gente los subestima hasta que es tarde.</p>
 <p>En este artículo vamos a verlo con ejemplos sencillos, sin fórmulas complicadas, y también vamos a hablar de su cara B: el mismo mecanismo que hace crecer tus ahorros hace crecer tus deudas y tus comisiones.</p>
@@ -277,7 +334,16 @@ ARTICLES = [
 <h2>Empezar pronto frente a aportar más</h2>
 <p>Veamos un ejemplo con dos personas imaginarias que consiguen la misma rentabilidad, un 5% anual, durante toda su vida.</p>
 <p><strong>Lucía</strong> aporta 100 euros al mes desde los 25 hasta los 35 años y luego deja de aportar, pero no toca el dinero. <strong>Andrés</strong> empieza a los 35 y aporta 100 euros al mes durante 30 años, hasta los 65.</p>
-<p>Lucía ha puesto de su bolsillo 12.000 euros; Andrés, 36.000. Sin embargo, con capitalización mensual, a los 65 años Lucía tendría alrededor de 69.700 euros y Andrés unos 83.600. Lucía ha aportado la tercera parte y termina con más del 80% de lo que tiene Andrés, porque su dinero ha pasado treinta años extra creciendo sin que ella hiciera nada. La lección: cada año que se adelanta el comienzo vale mucho.</p>
+<p>Lucía ha puesto de su bolsillo 12.000 euros; Andrés, 36.000. Sin embargo, a los 65 años Lucía tendría alrededor de 66.700 euros y Andrés unos 81.500. Lucía ha aportado la tercera parte y termina con más del 80% de lo que tiene Andrés, porque su dinero ha pasado treinta años extra creciendo sin que ella hiciera nada. La lección: cada año que se adelanta el comienzo vale mucho.</p>
+<div class="tw"><table>
+<caption>Cálculo propio: 100 € al final de cada mes, 5% anual constante, sin comisiones ni impuestos. Es el mismo método que usa nuestra calculadora.</caption>
+<thead><tr><th></th><th>Lucía</th><th>Andrés</th></tr></thead>
+<tbody>
+<tr><td>Aporta</td><td>De los 25 a los 35</td><td>De los 35 a los 65</td></tr>
+<tr><td>Dinero puesto</td><td>12.000 €</td><td>36.000 €</td></tr>
+<tr><td>Rendimientos</td><td>54.700 €</td><td>45.500 €</td></tr>
+<tr><td>Total a los 65</td><td>66.700 €</td><td>81.500 €</td></tr>
+</tbody></table></div>
 <p>Esto no significa que si empiezas a los 45 no merezca la pena. Significa que el mejor momento para empezar suele ser el más cercano posible, con la cantidad que puedas permitirte sin agobios.</p>
 <!--calc:interes-compuesto-->
 <h2>La cara B: comisiones, deudas e inflación</h2>
@@ -287,6 +353,17 @@ ARTICLES = [
 <li><strong>Deudas caras:</strong> las tarjetas revolving o los créditos rápidos aplican intereses sobre intereses. Si solo pagas el mínimo, la deuda puede crecer más deprisa de lo que la amortizas.</li>
 <li><strong>Inflación:</strong> si los precios suben cada año, el dinero parado pierde poder de compra también de forma compuesta.</li>
 </ul>
+<p>Así se ve el efecto de las comisiones con 10.000 euros iniciales y 200 euros al mes:</p>
+<div class="tw"><table>
+<caption>Cálculo propio: rentabilidad del 6% anual antes de costes, constante y sin impuestos. El coste se resta de la rentabilidad.</caption>
+<thead><tr><th>Coste anual</th><th>A 10 años</th><th>A 20 años</th><th>A 30 años</th></tr></thead>
+<tbody>
+<tr><td>0,2%</td><td>49.700 €</td><td>119.600 €</td><td>242.300 €</td></tr>
+<tr><td>0,5%</td><td>48.800 €</td><td>115.000 €</td><td>228.000 €</td></tr>
+<tr><td>1%</td><td>47.200 €</td><td>107.700 €</td><td>206.300 €</td></tr>
+<tr><td>1,5%</td><td>45.600 €</td><td>100.900 €</td><td>186.900 €</td></tr>
+</tbody></table></div>
+<p>Entre pagar un 0,2% y un 1,5% hay unos 4.000 euros de diferencia a diez años y más de 55.000 a treinta.</p>
 <p>Por eso, antes de pensar en invertir, suele tener sentido liquidar las deudas con intereses altos. Ninguna inversión razonable te va a dar de forma fiable lo que te cuesta una deuda al 20%.</p>
 <!--calc-link:comisiones-->
 <h2>Qué puede hacer la tecnología por ti</h2>
@@ -304,6 +381,13 @@ ARTICLES = [
 "dek": "Pueden seguir exactamente al mismo índice, pero en España no se compran igual ni tributan igual.",
 "iso": "2026-12-07",
 "seed": 113,
+"act": "2026-12-26",
+"fuentes": [
+  ('CNMV: guía de fiscalidad de los fondos de inversión', 'https://www.cnmv.es/docportal/publicaciones/guias/guia_fiscalidad_fondos_de_inversion.pdf'),
+  ('CNMV: guía de los fondos de inversión', 'https://www.cnmv.es/DocPortal/Publicaciones/Guias/Los_fondos_de_inversion.pdf'),
+  ('Agencia Tributaria: régimen de diferimiento en los traspasos', 'https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c11-ganancias-perdidas-patrimoniales/determinacion-importe-ganancias-perdidas-patrimon-especificas/transmisiones-reembolsos-acciones-iic/regimen-especial-diferimiento-tributacion.html'),
+  ('BOE: Ley 35/2006 del IRPF', 'https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764'),
+],
 "body": """
 <p>Si has empezado a leer sobre inversión pasiva, habrás visto que casi todo el mundo recomienda lo mismo: productos baratos que copian un índice en lugar de intentar batirlo. Hasta ahí todo claro. El lío empieza cuando descubres que hay dos formas principales de hacerlo, los fondos indexados y los ETF, y que en España la diferencia entre ellos no es solo técnica: tiene consecuencias fiscales.</p>
 <p>Este artículo es divulgativo y general. No es asesoramiento fiscal ni una recomendación de producto. Si tu situación tiene particularidades, consulta con un profesional.</p>
@@ -321,6 +405,17 @@ ARTICLES = [
 <h2>Diferencia 3: dividendos y retenciones</h2>
 <p>Tanto fondos como ETF pueden ser de <strong>acumulación</strong> (reinvierten automáticamente los dividendos de las empresas) o de <strong>distribución</strong> (te los pagan). Si eliges distribución, esos pagos tributan cada año en tu declaración. Con acumulación, la tributación se aplaza hasta que vendes, lo que deja actuar más al interés compuesto.</p>
 <p>Otro detalle: al reembolsar un fondo, la entidad practica una retención a cuenta del IRPF, mientras que en la venta de un ETF cotizado en un mercado regulado normalmente no hay retención. En ambos casos el resultado final se ajusta en la declaración de la renta.</p>
+<h2>Las diferencias, de un vistazo</h2>
+<div class="tw"><table>
+<caption>Comparación general para residentes en España. Fiscalidad según la <a href="https://www.cnmv.es/docportal/publicaciones/guias/guia_fiscalidad_fondos_de_inversion.pdf" rel="noopener">guía de la CNMV</a>.</caption>
+<thead><tr><th></th><th>Fondo indexado</th><th>ETF</th></tr></thead>
+<tbody>
+<tr><td>Dónde se contrata</td><td>Gestora, banco o plataforma</td><td>Bróker, en bolsa</td></tr>
+<tr><td>Precio</td><td>Uno al día (valor liquidativo)</td><td>Cambia durante la sesión</td></tr>
+<tr><td>Cambiar a otro producto</td><td>Traspaso sin tributar en ese momento</td><td>Vender y comprar: la ganancia tributa</td></tr>
+<tr><td>Coste por operación</td><td>A menudo ninguno; mira el folleto</td><td>Normalmente, una comisión por orden</td></tr>
+<tr><td>Aportación mensual pequeña</td><td>Cómoda: admite importes exactos</td><td>Depende del bróker y del precio del ETF</td></tr>
+</tbody></table></div>
 <h2>Entonces, ¿cuál elegir?</h2>
 <p>No hay una respuesta universal, pero sí algunas preguntas que te ayudan a decidir:</p>
 <ul>
@@ -340,9 +435,15 @@ ARTICLES = [
 "dek": "Vídeos y voces generados con IA, webs que imitan periódicos y una llamada que llega después. Así se monta el engaño y así lo desmontas.",
 "iso": "2026-12-07",
 "seed": 127,
+"act": "2026-12-26",
+"fuentes": [
+  ('CNMV: guía de estafas y fraudes', 'https://www.cnmv.es/docportal/publicaciones/guias/guia_estafas_y_fraudes.pdf'),
+  ('CNMV: otras alertas para inversores', 'https://www.cnmv.es/portal/gpage?id=Alertas-Inversor'),
+  ('Banco de España: registro de entidades', 'https://app.bde.es/rbe_spa/home'),
+],
 "body": """
 <p>Un presentador conocido aparece en un vídeo explicando que ha descubierto una plataforma que le hace ganar dinero cada día. Un empresario famoso "revela" en una supuesta entrevista el método que los bancos no quieren que conozcas. El vídeo parece real, la voz suena igual que la suya y el anuncio enlaza a una página con aspecto de periódico serio. Nada de eso es verdad.</p>
-<p>La Comisión Nacional del Mercado de Valores (CNMV) lleva tiempo alertando de este tipo de fraudes. En sus avisos describe anuncios en redes sociales que usan la imagen de actores, cantantes e incluso responsables públicos para atribuirles declaraciones que nunca hicieron, a veces con voces simuladas mediante inteligencia artificial y con páginas que imitan a medios de comunicación. Todo conduce a una entidad que no está autorizada para ofrecer servicios de inversión.</p>
+<p>La Comisión Nacional del Mercado de Valores (CNMV) <a href="https://www.cnmv.es/portal/gpage?id=Alertas-Inversor" rel="noopener">lleva tiempo alertando de este tipo de fraudes</a>. En sus avisos describe anuncios en redes sociales que usan la imagen de actores, cantantes e incluso responsables públicos para atribuirles declaraciones que nunca hicieron, a veces con voces simuladas mediante inteligencia artificial y con páginas que imitan a medios de comunicación. Todo conduce a una entidad que no está autorizada para ofrecer servicios de inversión.</p>
 <h2>Qué es un deepfake y por qué ahora es tan fácil</h2>
 <p>Un <em>deepfake</em> es un vídeo, una imagen o un audio generado o manipulado con IA para que parezca que una persona real dice o hace algo que nunca dijo ni hizo. Hace unos años crear uno convincente requería conocimientos técnicos y muchas horas. Hoy existen herramientas que clonan una voz a partir de pocos segundos de grabación o que sincronizan los labios de alguien con un texto nuevo.</p>
 <p>Los famosos son el objetivo perfecto: hay horas de vídeo suyas disponibles en internet, el público confía en ellos y su cara capta la atención mientras haces scroll. El estafador no necesita que el vídeo sea perfecto; le basta con que lo parezca durante los cinco segundos en que decides si haces clic.</p>
@@ -350,7 +451,7 @@ ARTICLES = [
 <p>Aunque cambian los nombres y las caras, el guion suele repetirse:</p>
 <ul>
 <li><strong>El anuncio:</strong> un vídeo o una noticia falsa con un famoso que promete ganancias rápidas, a menudo con criptomonedas o con un "robot de trading con IA".</li>
-<li><strong>El formulario:</strong> te piden nombre, teléfono y correo para "darte acceso". A partir de aquí, tus datos ya están en manos de los estafadores, y la CNMV ha advertido de que estos formularios pueden alimentar redes que venden los datos a terceros.</li>
+<li><strong>El formulario:</strong> te piden nombre, teléfono y correo para "darte acceso". A partir de aquí, tus datos ya están en manos de los estafadores, y según la <a href="https://www.cnmv.es/docportal/publicaciones/guias/guia_estafas_y_fraudes.pdf" rel="noopener">guía de la CNMV</a> hay redes que compran listas de afectados para volver a contactarlos.</li>
 <li><strong>La llamada:</strong> un supuesto asesor, muy amable, te explica que basta con una inversión inicial pequeña, normalmente de unos pocos cientos de euros.</li>
 <li><strong>Las ganancias falsas:</strong> en tu panel de usuario ves que tu dinero crece. Incluso pueden dejarte retirar una cantidad pequeña para ganarse tu confianza.</li>
 <li><strong>La presión:</strong> te animan a invertir más, a veces pidiéndote que instales programas de acceso remoto "para ayudarte" o que pidas un préstamo.</li>
@@ -377,6 +478,13 @@ ARTICLES = [
 "dek": "Una guía paso a paso para usar los registros de la CNMV y el Banco de España antes de confiar tu dinero a nadie.",
 "iso": "2026-12-07",
 "seed": 131,
+"act": "2026-12-26",
+"fuentes": [
+  ('CNMV: buscador de entidades registradas', 'https://www.cnmv.es/portal/consultas/busquedaporentidad'),
+  ('CNMV: advertencias al público', 'https://www.cnmv.es/portal/advertencias'),
+  ('CNMV: cuáles son las entidades autorizadas', 'https://www.cnmv.es/portal/inversor/entidades-autorizadas'),
+  ('Banco de España: registro de entidades', 'https://app.bde.es/rbe_spa/home'),
+],
 "body": """
 <p>Cada vez es más fácil abrir una cuenta de inversión desde el móvil. Eso es una buena noticia, pero también significa que es más fácil caer en una plataforma que no tiene permiso para operar. La buena noticia es que comprobarlo es gratis, rápido y está al alcance de cualquiera. Solo hay que saber dónde mirar.</p>
 <p>Esta guía te explica, paso a paso, qué consultar antes de enviar dinero a una empresa que te ofrece invertir, ya sea en bolsa, en fondos, en divisas o en criptoactivos.</p>
@@ -384,7 +492,7 @@ ARTICLES = [
 <p>Antes de buscar nada, recopila tres cosas: el <strong>nombre legal completo</strong> de la sociedad (no solo la marca comercial), la <strong>dirección web</strong> exacta y, si lo tienes, el <strong>número de registro</strong> que dice tener. Las plataformas legales suelen mostrar estos datos al pie de su web o en su aviso legal.</p>
 <p>Si no encuentras el nombre de la sociedad que hay detrás, ni un domicilio, ni un número de registro, ya tienes la primera señal de alarma. Una entidad autorizada no tiene ningún motivo para esconder quién es.</p>
 <h2>Paso 2: búscala en los registros de la CNMV</h2>
-<p>La Comisión Nacional del Mercado de Valores es el organismo que supervisa en España a quienes prestan servicios de inversión. En su web tiene un buscador de entidades donde puedes comprobar si una empresa está registrada y para qué está autorizada.</p>
+<p>La Comisión Nacional del Mercado de Valores es el organismo que supervisa en España a quienes prestan servicios de inversión. En su web tiene un <a href="https://www.cnmv.es/portal/consultas/busquedaporentidad" rel="noopener">buscador de entidades</a> donde puedes comprobar si una empresa está registrada y para qué está autorizada.</p>
 <p>Al consultar, fíjate en estos detalles:</p>
 <ul>
 <li><strong>Tipo de entidad:</strong> agencia o sociedad de valores, gestora de fondos, empresa de asesoramiento financiero, entidad de crédito, etc.</li>
@@ -393,12 +501,12 @@ ARTICLES = [
 <li><strong>Criptoactivos:</strong> la CNMV también publica información sobre los proveedores de servicios de criptoactivos autorizados bajo la normativa europea.</li>
 </ul>
 <h2>Paso 3: revisa las advertencias</h2>
-<p>La CNMV publica advertencias sobre entidades no autorizadas, popularmente llamadas "chiringuitos financieros". En la misma sección se recogen también avisos de supervisores de otros países, a través de la red internacional de reguladores de valores (IOSCO).</p>
+<p>La CNMV publica <a href="https://www.cnmv.es/portal/advertencias" rel="noopener">advertencias sobre entidades no autorizadas</a>, popularmente llamadas "chiringuitos financieros". En la misma sección se recogen también avisos de supervisores de otros países, a través de la red internacional de reguladores de valores (IOSCO).</p>
 <p>Aquí conviene tener muy presente una idea: <strong>no aparecer en la lista de advertencias no significa estar autorizado</strong>. Los estafadores cambian de nombre y de web constantemente, y los supervisores no pueden detectar todos los casos a tiempo. La comprobación que de verdad vale es la del paso anterior: que la entidad esté en el registro oficial.</p>
 <h2>Paso 4: cuidado con los clones</h2>
 <p>Una táctica cada vez más común es suplantar a una entidad real. El estafador usa el nombre de una empresa legal, incluso su número de registro, pero con una web, un correo o un teléfono distintos. Por eso no basta con encontrar el nombre en el registro: <strong>compara la web y los datos de contacto</strong> con los que figuran en la información oficial. Si no coinciden, desconfía y contacta con la entidad real a través de los canales que aparecen en el registro, nunca con los que te han facilitado.</p>
 <h2>Paso 5: si te ofrecen un depósito o un préstamo, mira en el Banco de España</h2>
-<p>Los bancos y otras entidades de crédito, así como las entidades de pago y de dinero electrónico, se consultan en el registro del Banco de España. Si alguien te ofrece un depósito con una rentabilidad muy por encima del mercado, o un préstamo a cambio de pagar antes unos gastos, compruébalo ahí.</p>
+<p>Los bancos y otras entidades de crédito, así como las entidades de pago y de dinero electrónico, se consultan en el <a href="https://app.bde.es/rbe_spa/home" rel="noopener">registro del Banco de España</a>. Si alguien te ofrece un depósito con una rentabilidad muy por encima del mercado, o un préstamo a cambio de pagar antes unos gastos, compruébalo ahí.</p>
 <h2>Cómo puede ayudarte la IA (y cómo no)</h2>
 <p>Un chatbot puede ser útil para preparar la búsqueda: por ejemplo, para leer el aviso legal de una web y localizar el nombre de la sociedad y su número de registro, o para explicarte qué significa cada tipo de entidad.</p>
 <p class="prompt">"Te pego el aviso legal de una plataforma de inversión. Dime qué sociedad hay detrás, en qué país está registrada, qué número de registro indica y qué supervisor menciona. No inventes nada que no aparezca en el texto."</p>
@@ -414,6 +522,11 @@ ARTICLES = [
 "dek": "Las llamadas alucinaciones no son un fallo puntual, sino una consecuencia de cómo funcionan estos modelos. Entenderlo te protege.",
 "iso": "2026-12-07",
 "seed": 149,
+"act": "2026-12-26",
+"fuentes": [
+  ('OpenAI: por qué alucinan los modelos de lenguaje (2025, en inglés)', 'https://openai.com/index/why-language-models-hallucinate/'),
+  ('AEPD: recomendaciones para usuarios de chatbots con IA', 'https://www.aepd.es/infografias/info-recomendaciones-chatbots-ia.pdf'),
+],
 "body": """
 <p>Le preguntas a un asistente de IA por el beneficio de una empresa el año pasado y te da una cifra precisa, con decimales y en un tono totalmente seguro. Lo compruebas en el informe anual y no se parece en nada. No es que el chatbot quiera engañarte. Es que, en cierto sentido, no sabe que no lo sabe.</p>
 <p>A este fenómeno se le llama <strong>alucinación</strong>: el modelo genera información falsa que suena perfectamente plausible. En temas de dinero, puede salir caro. Vamos a ver por qué ocurre y qué hacer para que no te pille desprevenido.</p>
@@ -421,7 +534,7 @@ ARTICLES = [
 <p>Los chatbots más conocidos se basan en <strong>grandes modelos de lenguaje</strong>. Durante su entrenamiento leen enormes cantidades de texto y aprenden a predecir qué palabra viene a continuación en una frase. Con suficiente escala, esa habilidad aparentemente simple les permite redactar, resumir, traducir y razonar de forma sorprendente.</p>
 <p>Pero hay un matiz importante: el modelo no guarda una tabla con los resultados de cada empresa. Guarda patrones estadísticos. Cuando le pides una cifra concreta, genera la respuesta que le parece más probable según esos patrones. Si el dato aparecía muchas veces en su entrenamiento, es probable que acierte. Si era raro, reciente o ambiguo, puede producir un número con la forma correcta pero el valor equivocado.</p>
 <h2>Por qué responde con tanta seguridad</h2>
-<p>Un artículo publicado en 2025 por investigadores de OpenAI planteaba una explicación interesante: buena parte de las alucinaciones se mantienen porque los modelos se entrenan y se evalúan de forma que premia acertar más que reconocer la duda. Es como un examen tipo test sin penalización por fallar: contestar algo al azar da más puntos que dejarlo en blanco. Si el sistema aprende que "no lo sé" nunca puntúa, tiende a arriesgar.</p>
+<p><a href="https://openai.com/index/why-language-models-hallucinate/" rel="noopener">Un artículo publicado en 2025 por investigadores de OpenAI</a> planteaba una explicación interesante: buena parte de las alucinaciones se mantienen porque los modelos se entrenan y se evalúan de forma que premia acertar más que reconocer la duda. Es como un examen tipo test sin penalización por fallar: contestar algo al azar da más puntos que dejarlo en blanco. Si el sistema aprende que "no lo sé" nunca puntúa, tiende a arriesgar.</p>
 <p>A eso se suma que el tono del texto no depende de la certeza del dato. Un modelo puede escribir con la misma fluidez una cifra correcta que una inventada. Nuestra intuición, acostumbrada a que la gente segura suele saber de lo que habla, nos juega aquí una mala pasada.</p>
 <h2>Los datos financieros son terreno abonado</h2>
 <p>Hay varios motivos por los que las finanzas son especialmente propensas a los errores:</p>
@@ -453,9 +566,13 @@ ARTICLES = [
 "dek": "La psicología explica por qué vendemos en pánico, compramos en euforia y nos creemos más listos que el mercado.",
 "iso": "2026-12-07",
 "seed": 157,
+"act": "2026-12-26",
+"fuentes": [
+  ('Fundación Nobel: premio de Economía de 2002 (en inglés)', 'https://www.nobelprize.org/prizes/economic-sciences/2002/press-release/'),
+],
 "body": """
 <p>Podrías tener acceso a la mejor información del mundo y aun así tomar malas decisiones con tu dinero. No por falta de inteligencia, sino porque el cerebro humano utiliza atajos mentales que funcionan bien en muchas situaciones de la vida diaria, pero que en los mercados financieros suelen jugarnos en contra.</p>
-<p>La economía conductual, una rama que mezcla psicología y economía, lleva décadas estudiando estos atajos. Psicólogos como Daniel Kahneman y Amos Tversky describieron muchos de ellos, y Kahneman recibió el Premio Nobel de Economía en 2002 en buena parte por ese trabajo. Estos son siete de los que más afectan al inversor particular.</p>
+<p>La economía conductual, una rama que mezcla psicología y economía, lleva décadas estudiando estos atajos. Psicólogos como Daniel Kahneman y Amos Tversky describieron muchos de ellos, y Kahneman recibió el <a href="https://www.nobelprize.org/prizes/economic-sciences/2002/press-release/" rel="noopener">Premio Nobel de Economía en 2002</a> por llevar esas ideas a la economía. Estos son siete de los que más afectan al inversor particular.</p>
 <h2>1. Aversión a las pérdidas</h2>
 <p>Perder 100 euros nos duele más de lo que nos alegra ganar 100 euros. Esta asimetría hace que muchas personas vendan en cuanto su inversión cae, para cortar el sufrimiento, o que no inviertan nunca por miedo a ver números rojos, aunque a largo plazo su dinero parado pierda valor con la inflación.</p>
 <h2>2. Efecto disposición</h2>
@@ -480,21 +597,27 @@ ARTICLES = [
 "slug": "flash-crash-2010-algoritmos",
 "cat": "Mercados",
 "title": "36 minutos de pánico: lo que el 'flash crash' de 2010 enseñó sobre los algoritmos",
-"dek": "Un jueves de mayo, Wall Street perdió casi un billón de dólares de valor y lo recuperó en minutos. La historia sigue siendo una lección.",
+"dek": "Un jueves de mayo, Wall Street se desplomó y se recuperó casi por completo en cuestión de minutos. La historia sigue siendo una lección.",
 "iso": "2026-12-07",
 "seed": 163,
+"act": "2026-12-26",
+"fuentes": [
+  ('SEC y CFTC: informe conjunto sobre el 6 de mayo de 2010 (en inglés)', 'https://www.sec.gov/files/marketevents-report.pdf'),
+  ('CFTC: estudio sobre la negociación de alta frecuencia en el flash crash (en inglés)', 'https://www.cftc.gov/idc/groups/public/@economicanalysis/documents/file/oce_flashcrash0314.pdf'),
+  ('Reuters: condena de Navinder Sarao (2020, en inglés)', 'https://finance.yahoo.com/news/flash-crash-trader-sentenced-time-002318951.html'),
+],
 "body": """
 <p>El 6 de mayo de 2010, a media tarde en Nueva York, los mercados estadounidenses vivieron uno de los episodios más extraños de su historia. En cuestión de minutos, el índice Dow Jones se desplomó cerca de 1.000 puntos, alrededor de un 9%. Algunas acciones de grandes empresas llegaron a cotizar a un céntimo de dólar y otras a precios absurdamente altos. Poco después, la mayor parte de la caída se había recuperado.</p>
 <p>Aquello se bautizó como el <em>flash crash</em>, el desplome relámpago. Más de quince años después sigue siendo el ejemplo de referencia de lo que puede pasar cuando el mercado está dominado por máquinas que operan a una velocidad que ningún humano puede seguir.</p>
 <h2>Qué pasó aquel día</h2>
-<p>El contexto ya era nervioso: Europa estaba en plena crisis de deuda griega y los mercados llevaban toda la jornada a la baja. Hacia las 14:32, hora de Nueva York, empezó la parte más intensa del episodio, que duró unos 36 minutos.</p>
-<p>Según el informe conjunto que publicaron meses después los dos grandes supervisores estadounidenses, la SEC y la CFTC, el detonante fue una orden de venta muy grande: un gestor de fondos lanzó, mediante un algoritmo, la venta de 75.000 contratos de futuros sobre el S&amp;P 500, valorados en unos 4.100 millones de dólares, para cubrir el riesgo de su cartera. El algoritmo estaba programado para vender según el volumen negociado, sin tener en cuenta ni el precio ni el tiempo.</p>
+<p>El contexto ya era nervioso: Europa estaba en plena crisis de deuda griega y los mercados llevaban toda la jornada a la baja. Hacia las 14:32, hora de Nueva York, empezó la parte más intensa del episodio, que duró <a href="https://www.cftc.gov/idc/groups/public/@economicanalysis/documents/file/oce_flashcrash0314.pdf" rel="noopener">unos 36 minutos</a>.</p>
+<p>Según el <a href="https://www.sec.gov/files/marketevents-report.pdf" rel="noopener">informe conjunto</a> que publicaron meses después los dos grandes supervisores estadounidenses, la SEC y la CFTC, el detonante fue una orden de venta muy grande: un gestor de fondos lanzó, mediante un algoritmo, la venta de 75.000 contratos de futuros sobre el S&amp;P 500, valorados en unos 4.100 millones de dólares, para cubrir el riesgo de su cartera. El algoritmo estaba programado para vender según el volumen negociado, sin tener en cuenta ni el precio ni el tiempo.</p>
 <h2>La espiral</h2>
 <p>Aquí entra en juego la parte más interesante. Muchas de las órdenes de compra que absorbieron esas ventas venían de operadores de alta frecuencia, programas que compran y venden en milisegundos. Cuando empezaron a acumular contratos y vieron que el precio seguía cayendo, comenzaron a revenderlos rápidamente entre ellos. Eso disparó el volumen negociado. Y como el algoritmo vendedor estaba atado al volumen, interpretó que el mercado tenía mucha actividad y aceleró sus ventas.</p>
 <p>Al mismo tiempo, muchos creadores de mercado, que normalmente ofrecen precios de compra y venta de forma continua, se retiraron ante la confusión. Con menos compradores dispuestos, algunas órdenes de venta se ejecutaron contra lo único que quedaba en el libro: ofertas simbólicas de un céntimo. Por eso aparecieron esos precios absurdos.</p>
 <p>El mercado de futuros se detuvo unos segundos de forma automática, y esa pausa ayudó a que los compradores volvieran. A partir de ahí, los precios se recuperaron con casi la misma rapidez con la que habían caído.</p>
 <h2>Un protagonista inesperado</h2>
-<p>Años después apareció otro nombre en la historia: Navinder Sarao, un operador que trabajaba desde su casa en las afueras de Londres. Las autoridades estadounidenses le acusaron en 2015 de manipular el mercado de futuros mediante una técnica llamada <em>spoofing</em>: lanzar grandes órdenes que no tenía intención de ejecutar para mover los precios y cancelarlas después. Se declaró culpable y en 2020 fue condenado a un año de arresto domiciliario. Su papel en el desplome de 2010 sigue siendo objeto de debate, porque el episodio tuvo muchas causas encadenadas.</p>
+<p>Años después apareció otro nombre en la historia: Navinder Sarao, un operador que trabajaba desde su casa en las afueras de Londres. Las autoridades estadounidenses le acusaron en 2015 de manipular el mercado de futuros mediante una técnica llamada <em>spoofing</em>: lanzar grandes órdenes que no tenía intención de ejecutar para mover los precios y cancelarlas después. Se declaró culpable en 2016 y en 2020 <a href="https://finance.yahoo.com/news/flash-crash-trader-sentenced-time-002318951.html" rel="noopener">fue condenado</a> a los cuatro meses de cárcel que ya había cumplido y a un año de arresto domiciliario. Su papel en el desplome de 2010 sigue siendo objeto de debate, porque el episodio tuvo muchas causas encadenadas.</p>
 <h2>Qué cambió después</h2>
 <p>Los supervisores reaccionaron con varias medidas. Entre las primeras estuvieron las pausas automáticas para acciones concretas: si un valor importante se movía más de un 10% en cinco minutos, la negociación se detenía brevemente. También se aprobaron normas más claras para anular operaciones claramente erróneas, como las ejecutadas a un céntimo. Con los años, esos mecanismos se fueron ampliando y refinando.</p>
 <p>La idea de fondo es sencilla: cuando las máquinas reaccionan en milisegundos, a veces hace falta un freno que les obligue a parar el tiempo suficiente para que el mercado recupere el sentido.</p>
@@ -515,14 +638,20 @@ ARTICLES = [
 "dek": "Qué es la inflación, cómo se mide, por qué el BCE apunta al 2% y qué significa para tus ahorros.",
 "iso": "2026-12-07",
 "seed": 173,
+"act": "2026-12-26",
+"fuentes": [
+  ('BCE: actualización de la estrategia de política monetaria (2025, en inglés)', 'https://www.ecb.europa.eu/press/pr/date/2025/html/ecb.pr250630~aabf988af8.en.html'),
+  ('INE: metodología del IPC, base 2025', 'https://www.ine.es/metodologia/t25/metodologia_IPC_base_2025.pdf'),
+  ('INE: índice de precios de consumo armonizado', 'https://www.ine.es/prensa/ipca_prensa.htm'),
+],
 "body": """
 <p>Tener el dinero en la cuenta corriente da sensación de seguridad: el saldo no baja, no hay sustos y siempre está disponible. Pero hay un movimiento que no aparece en el extracto. Si los precios suben, cada euro de esa cuenta compra un poco menos que el año anterior. Eso es la inflación, y entenderla es el primer paso para tomar decisiones sensatas con tus ahorros.</p>
 <h2>Qué es exactamente la inflación</h2>
 <p>La inflación es la subida generalizada y sostenida de los precios de bienes y servicios a lo largo del tiempo. No se trata de que un producto concreto se encarezca, sino de que, en conjunto, la vida cuesta más.</p>
-<p>En España, la medida más conocida es el <strong>Índice de Precios de Consumo (IPC)</strong>, que elabora el Instituto Nacional de Estadística. Para compararse con el resto de la zona euro se usa el <strong>IPC armonizado</strong>, calculado con una metodología común. Ambos se basan en una "cesta" de productos y servicios que representa el gasto medio de los hogares: alimentación, vivienda, transporte, ocio, etc.</p>
+<p>En España, la medida más conocida es el <strong>Índice de Precios de Consumo (IPC)</strong>, que <a href="https://www.ine.es/metodologia/t25/metodologia_IPC_base_2025.pdf" rel="noopener">elabora el Instituto Nacional de Estadística</a>. Para compararse con el resto de la zona euro se usa el <strong>IPC armonizado</strong>, calculado con una metodología común. Ambos se basan en una "cesta" de productos y servicios que representa el gasto medio de los hogares: alimentación, vivienda, transporte, ocio, etc.</p>
 <p>Esa "media" es importante: tu inflación personal puede ser mayor o menor que la oficial según en qué gastes tu dinero. Si gran parte de tu presupuesto se va en alquiler y alimentación, y esas partidas suben más que el resto, notarás más la subida de precios que lo que dice la estadística.</p>
 <h2>Por qué el BCE quiere un 2% y no un 0%</h2>
-<p>Podría parecer que lo ideal es que los precios no suban nunca. Sin embargo, el Banco Central Europeo, que fija la política monetaria de la zona euro, tiene como objetivo una inflación del <strong>2% a medio plazo</strong>, y considera igual de indeseables las desviaciones por encima y por debajo de esa cifra. En su revisión de estrategia de 2025 confirmó ese objetivo.</p>
+<p>Podría parecer que lo ideal es que los precios no suban nunca. Sin embargo, el Banco Central Europeo, que fija la política monetaria de la zona euro, tiene como objetivo una inflación del <strong>2% a medio plazo</strong>, y considera igual de indeseables las desviaciones por encima y por debajo de esa cifra. En su <a href="https://www.ecb.europa.eu/press/pr/date/2025/html/ecb.pr250630~aabf988af8.en.html" rel="noopener">revisión de estrategia de 2025</a> confirmó ese objetivo.</p>
 <p>La razón principal es que una inflación demasiado baja, o una caída de precios (deflación), también es peligrosa. Si la gente espera que las cosas sean más baratas mañana, retrasa compras e inversiones, la economía se frena y el desempleo puede aumentar. Un pequeño margen positivo da espacio a los bancos centrales para actuar y facilita los ajustes en la economía.</p>
 <p>Su herramienta principal son los <strong>tipos de interés</strong>. Cuando la inflación sube demasiado, el BCE tiende a subirlos para encarecer el crédito y enfriar la demanda. Cuando está por debajo del objetivo, tiende a bajarlos.</p>
 <h2>El efecto silencioso en tus ahorros</h2>
@@ -549,11 +678,15 @@ ARTICLES = [
 "dek": "Un método en cuatro pasos para convertir tus movimientos bancarios en un presupuesto realista, sin regalar tus datos.",
 "iso": "2026-12-07",
 "seed": 181,
+"act": "2026-12-26",
+"fuentes": [
+  ('AEPD: recomendaciones para usuarios de chatbots con IA', 'https://www.aepd.es/infografias/info-recomendaciones-chatbots-ia.pdf'),
+],
 "body": """
 <p>Antes de pensar en qué invertir hay una pregunta más básica: ¿cuánto dinero te sobra cada mes? Mucha gente no lo sabe con precisión. No por descuido, sino porque los gastos pequeños y las suscripciones se diluyen entre decenas de movimientos. Un asistente de inteligencia artificial puede ayudarte a poner orden en una tarde. Eso sí, conviene hacerlo con método y con cuidado con tu privacidad.</p>
 <h2>Paso 1: prepara los datos (y límpialos)</h2>
 <p>La mayoría de bancos permiten descargar los movimientos de la cuenta en una hoja de cálculo. Descarga los de los últimos tres meses, o mejor seis, para que aparezcan los gastos que no son mensuales, como seguros o recibos trimestrales.</p>
-<p>Antes de compartir nada con un chatbot, <strong>elimina todo lo que te identifique</strong>: tu nombre, el número de cuenta o de tarjeta, el DNI, direcciones y nombres de otras personas que aparezcan en transferencias. Quédate solo con la fecha, el concepto genérico y el importe. Revisa también la política de privacidad de la herramienta que uses y si permite que tus conversaciones se utilicen para entrenar sus modelos.</p>
+<p>Antes de compartir nada con un chatbot, <strong>elimina todo lo que te identifique</strong>: tu nombre, el número de cuenta o de tarjeta, el DNI, direcciones y nombres de otras personas que aparezcan en transferencias. Quédate solo con la fecha, el concepto genérico y el importe. La Agencia Española de Protección de Datos <a href="https://www.aepd.es/infografias/info-recomendaciones-chatbots-ia.pdf" rel="noopener">recomienda limitar los datos personales</a> que compartes con estos asistentes. Revisa también la política de privacidad de la herramienta que uses y si permite que tus conversaciones se utilicen para entrenar sus modelos.</p>
 <h2>Paso 2: pide que clasifique los gastos</h2>
 <p>Con los datos limpios, pídele al asistente que agrupe los movimientos en categorías. Cuanto más claro seas, mejor resultado obtendrás:</p>
 <p class="prompt">"Te paso mis movimientos bancarios de los últimos seis meses (fecha, concepto, importe). Clasifícalos en: vivienda, suministros, alimentación, transporte, restaurantes y ocio, suscripciones, seguros, salud, compras y otros. Dame una tabla con el total mensual medio de cada categoría y una lista de los movimientos que no sepas clasificar."</p>
@@ -586,13 +719,20 @@ ARTICLES = [
 "dek": "Los falsos «recuperadores de fondos» buscan precisamente a quien ya ha perdido dinero. Te contamos cómo reconocerlos y qué hacer de verdad.",
 "iso": "2026-12-10",
 "seed": 191,
+"act": "2026-12-26",
+"fuentes": [
+  ('CNMV: guía de estafas y fraudes', 'https://www.cnmv.es/docportal/publicaciones/guias/guia_estafas_y_fraudes.pdf'),
+  ('INCIBE: qué es un recovery room', 'https://www.incibe.es/ciudadania/blog/recovery-room-cuando-la-ayuda-para-recuperar-tu-dinero-es-otra-trampa'),
+  ('OCU: aviso sobre la falsa recuperación de inversiones (2026)', 'https://www.ocu.org/organizacion/prensa/notas-de-prensa/2026/rroom200426'),
+  ('OCU: consejos ante un recovery room', 'https://www.ocu.org/tecnologia/ciberseguridad/consejos/estafa-recovery-room'),
+],
 "body": """
 <p>Perder dinero en una inversión fraudulenta es un golpe doble: duele la cartera y duele el orgullo. Pasan unas semanas y, de repente, alguien te escribe. Dice ser abogado, o trabajar para una agencia especializada, o incluso para un organismo público. Sabe lo que te pasó, sabe cuánto perdiste y tiene una buena noticia: puede recuperarlo. Solo hay que pagar antes unas tasas.</p>
 <p>Ese mensaje casi nunca es una tabla de salvación. Es el comienzo de una segunda estafa, conocida como <em>recovery room</em> («sala de recuperación»). La CNMV, el INCIBE y la OCU llevan tiempo avisando de ella, porque se dirige justo a las personas más vulnerables en ese momento: las que ya han sido engañadas una vez.</p>
 <h2>Qué es exactamente un «recovery room»</h2>
 <p>Es un fraude en el que alguien se ofrece a recuperar el dinero que perdiste con un chiringuito financiero, una falsa plataforma de criptomonedas o un supuesto bróker. Para «poner en marcha» el proceso, te pide pagar por adelantado: honorarios, impuestos, gastos administrativos, una fianza o una comisión para «desbloquear» los fondos.</p>
-<p>Según el INCIBE y la OCU, ese proceso de recuperación no existe. Cuando pagas, los estafadores desaparecen o, peor, inventan un nuevo obstáculo que exige otro pago.</p>
-<p>La CNMV explica en su guía sobre estafas que estas «empresas de recuperación» pueden ser el mismo chiringuito que te engañó la primera vez o terceros que han comprado listas de personas afectadas. Por eso saben tantos detalles: tus datos ya circulan entre delincuentes.</p>
+<p>Según la OCU, <a href="https://www.ocu.org/tecnologia/ciberseguridad/consejos/estafa-recovery-room" rel="noopener">no existe ningún proceso real de recuperación</a>. Cuando pagas, los estafadores desaparecen o, peor, inventan un nuevo obstáculo que exige otro pago.</p>
+<p>La CNMV explica en su <a href="https://www.cnmv.es/docportal/publicaciones/guias/guia_estafas_y_fraudes.pdf" rel="noopener">guía sobre estafas</a> que estas «empresas de recuperación» pueden ser el mismo chiringuito que te engañó la primera vez o terceros que han comprado listas de personas afectadas. Por eso saben tantos detalles: tus datos ya circulan entre delincuentes.</p>
 <h2>Cómo se presentan</h2>
 <p>La clave de este fraude es parecer serio. Estas son las caras que suelen adoptar:</p>
 <ul>
@@ -627,7 +767,7 @@ ARTICLES = [
 </ul>
 <p>Si ya has pagado a un falso recuperador, no te culpes: estos grupos son profesionales del engaño y saben aprovechar el momento emocional. Lo importante ahora es no hacer ningún pago más, aunque te prometan que es el último, porque como recuerda la CNMV, las nuevas aportaciones tampoco suelen recuperarse. Habla también con tu banco cuanto antes por si puede hacer algo con las transferencias recientes.</p>
 <h2>¿Existe alguna forma legítima de recuperar el dinero?</h2>
-<p>Sí, pero no empieza con una llamada inesperada. Las vías reales son la denuncia ante las autoridades y, si procede, la reclamación con un abogado que <em>tú</em> hayas buscado y cuya colegiación puedas comprobar en el colegio de abogados correspondiente. Como señala la OCU, ningún organismo público, despacho serio o entidad financiera contacta por iniciativa propia con las víctimas si estas no han iniciado antes una reclamación por los canales oficiales.</p>
+<p>Sí, pero no empieza con una llamada inesperada. Las vías reales son la denuncia ante las autoridades y, si procede, la reclamación con un abogado que <em>tú</em> hayas buscado y cuya colegiación puedas comprobar en el colegio de abogados correspondiente. Como <a href="https://www.ocu.org/organizacion/prensa/notas-de-prensa/2026/rroom200426" rel="noopener">señala la OCU</a>, ningún organismo público, despacho serio o entidad financiera contacta por iniciativa propia con las víctimas si estas no han iniciado antes una reclamación por los canales oficiales.</p>
 <p>Conviene ser realista: recuperar dinero enviado a estafadores, sobre todo si está en criptomonedas o en el extranjero, es difícil y no siempre posible. Desconfía de cualquiera que te lo garantice.</p>
 <div class="takeaway"><strong>En resumen:</strong> si alguien te ofrece sin que lo pidas recuperar el dinero que perdiste en una estafa y te pide pagar por adelantado, casi seguro es un <em>recovery room</em>. No pagues, no des datos, verifica por canales oficiales y denuncia. La CNMV no llama a los afectados para devolverles su dinero.</div>
 """},
@@ -638,13 +778,26 @@ ARTICLES = [
      "dek": "Si tienes una cantidad grande ahorrada, repartir la entrada parece lo prudente. La historia dice otra cosa, pero tu cabeza también cuenta.",
      "iso": "2026-12-14",
      "seed": 199,
-     "body": """<p>Imagina que recibes una herencia, una indemnización o simplemente que llevas años ahorrando y por fin tienes 20.000 euros quietos en la cuenta. Has decidido invertirlos a largo plazo, pero te asalta una duda muy humana: ¿y si lo meto todo hoy y mañana la bolsa cae un 15%? La alternativa que suele aparecer es repartirlo: invertir una parte cada mes durante un tiempo. Es una de las preguntas más repetidas entre quienes empiezan, y tiene una respuesta matemática bastante clara y otra psicológica igual de importante.</p>
+"act": "2026-12-26",
+"fuentes": [
+  ('Vanguard: invertir ahora o mantener temporalmente la liquidez (2023, en inglés)', 'https://corporate.vanguard.com/content/dam/corp/research/pdf/cost_averaging_invest_now_or_temporarily_hold_your_cash.pdf'),
+],
+"body": """<p>Imagina que recibes una herencia, una indemnización o simplemente que llevas años ahorrando y por fin tienes 20.000 euros quietos en la cuenta. Has decidido invertirlos a largo plazo, pero te asalta una duda muy humana: ¿y si lo meto todo hoy y mañana la bolsa cae un 15%? La alternativa que suele aparecer es repartirlo: invertir una parte cada mes durante un tiempo. Es una de las preguntas más repetidas entre quienes empiezan, y tiene una respuesta matemática bastante clara y otra psicológica igual de importante.</p>
 <h2>Dos formas de hacer lo mismo</h2>
 <p>La primera opción se conoce como <strong>inversión de golpe</strong> (en inglés, <em>lump sum</em>): pones todo el dinero en el mercado de una vez. La segunda se llama <strong>promediar el coste</strong> (<em>dollar cost averaging</em>, o simplemente aportaciones periódicas): divides la cantidad en trozos iguales y los inviertes a intervalos regulares, por ejemplo 2.000 euros al mes durante diez meses.</p>
 <p>La idea de promediar es atractiva. Si el mercado baja durante esos meses, tus siguientes compras se hacen a precios más bajos y compras más participaciones con el mismo dinero. Si sube, al menos una parte ya estaba dentro. Nunca aciertas el mejor momento, pero tampoco el peor.</p>
 <p>Ojo con una confusión habitual: no es lo mismo repartir un dinero que <em>ya tienes</em> que invertir cada mes una parte de tu nómina. Lo segundo no es una estrategia que elijas, es simplemente invertir el dinero a medida que lo ganas, y es la forma más natural de construir patrimonio. Este artículo trata del primer caso: tienes una cantidad grande disponible hoy y dudas sobre cómo entrar.</p>
 <h2>Lo que dicen los datos</h2>
-<p>La gestora Vanguard ha estudiado esta cuestión varias veces. En un análisis publicado en 2023 comparó ambas opciones con datos del índice de bolsa mundial MSCI World entre 1976 y 2022, mirando cuánto dinero había al cabo de un año. Invertir de golpe terminó con más dinero en torno al <strong>68% de los casos</strong>. Repitió la prueba con índices de Estados Unidos, Reino Unido, Europa, Canadá o Australia y el resultado fue parecido: aproximadamente dos de cada tres veces ganaba la inversión de golpe.</p>
+<p>La gestora Vanguard ha estudiado esta cuestión varias veces. En <a href="https://corporate.vanguard.com/content/dam/corp/research/pdf/cost_averaging_invest_now_or_temporarily_hold_your_cash.pdf" rel="noopener">un análisis publicado en 2023</a> comparó ambas opciones con datos del índice de bolsa mundial MSCI World entre 1976 y 2022, mirando cuánto dinero había al cabo de un año. El reparto que estudió consistía en dividir el dinero en tres partes e invertir una cada mes. Invertir de golpe terminó con más dinero en torno al <strong>68% de los casos</strong>. Repitió la prueba con índices de Estados Unidos, Reino Unido, Europa, Canadá o Australia y el resultado fue parecido: aproximadamente dos de cada tres veces ganaba la inversión de golpe.</p>
+<div class="tw"><table>
+<caption>Porcentaje de periodos de un año en los que invertir de golpe dejó más dinero que repartir. Los periodos cambian según el índice y todos acaban en 2022. Fuente: <a href="https://corporate.vanguard.com/content/dam/corp/research/pdf/cost_averaging_invest_now_or_temporarily_hold_your_cash.pdf" rel="noopener">Vanguard, figura 6</a>, cifras redondeadas.</caption>
+<thead><tr><th>Mercado</th><th>Reparto en 3 meses</th><th>Reparto en 6 meses</th></tr></thead>
+<tbody>
+<tr><td>Mundo (en euros)</td><td>66%</td><td>68%</td></tr>
+<tr><td>Europa</td><td>67%</td><td>65%</td></tr>
+<tr><td>Estados Unidos</td><td>66%</td><td>74%</td></tr>
+<tr><td>Mercados emergentes</td><td>62%</td><td>62%</td></tr>
+</tbody></table></div>
 <p>La explicación es sencilla. A largo plazo, la bolsa ha subido más veces de las que ha bajado. Si el dinero espera fuera del mercado, durante ese tiempo se pierde, de media, la rentabilidad que habría obtenido dentro. Cuanto más alargas el reparto, más tiempo pasa una parte de tu dinero sin trabajar, y ya sabes que el tiempo es el ingrediente principal del <a href="interes-compuesto-explicado.html">interés compuesto</a>.</p>
 <p>Ahora bien, fíjate en lo que esa cifra también dice: en <strong>una de cada tres ocasiones</strong>, más o menos, repartir salió mejor. Son los periodos en los que el mercado cayó justo después de invertir. Y nadie puede saber de antemano si estás en uno de esos momentos. Por eso el dato histórico es una probabilidad, no una garantía, y la rentabilidad pasada no asegura la futura.</p>
 <h2>Entonces, ¿por qué tanta gente reparte?</h2>
@@ -674,9 +827,14 @@ ARTICLES = [
 "dek": "Dos fondos que copian el mismo índice pueden darte resultados distintos. La diferencia está escrita en su ficha, si sabes dónde mirar.",
 "iso": "2026-12-15",
 "seed": 211,
+"act": "2026-12-26",
+"fuentes": [
+  ('CNMV: guía de los fondos de inversión', 'https://www.cnmv.es/DocPortal/Publicaciones/Guias/Los_fondos_de_inversion.pdf'),
+  ('CNMV: guía de fiscalidad de los fondos de inversión', 'https://www.cnmv.es/docportal/publicaciones/guias/guia_fiscalidad_fondos_de_inversion.pdf'),
+],
 "body": """
 <p>Has decidido que quieres invertir en un fondo indexado. Buscas uno que siga un índice mundial y te encuentras con una docena de opciones que, sobre el papel, hacen lo mismo. Todas prometen copiar el mercado, todas tienen nombres parecidos y todas enseñan gráficos que suben. ¿Cómo eliges?</p>
-<p>La respuesta está en dos documentos que cualquier fondo comercializado en España tiene que poner a tu disposición: el <strong>documento de datos fundamentales</strong>, un resumen breve y estandarizado, y la <strong>ficha mensual</strong> que publica la gestora. Parecen áridos, pero en cinco minutos puedes sacar de ellos casi todo lo que necesitas. Estos son los seis datos en los que merece la pena fijarse.</p>
+<p>La respuesta está en dos documentos que cualquier fondo comercializado en España tiene que poner a tu disposición: el <a href="https://www.cnmv.es/DocPortal/Publicaciones/Guias/Los_fondos_de_inversion.pdf" rel="noopener"><strong>documento de datos fundamentales</strong></a>, un resumen breve y estandarizado, y la <strong>ficha mensual</strong> que publica la gestora. Parecen áridos, pero en cinco minutos puedes sacar de ellos casi todo lo que necesitas. Estos son los seis datos en los que merece la pena fijarse.</p>
 
 <h2>1. Qué índice copia exactamente</h2>
 <p>Parece obvio, pero es el error más frecuente. "Mundial" no significa lo mismo en todos los fondos. Algunos índices recogen solo las grandes empresas de los países desarrollados; otros añaden los mercados emergentes; otros incluyen también empresas medianas y pequeñas. Un fondo "de Estados Unidos" puede seguir solo a las 500 mayores compañías o a todo el mercado.</p>
@@ -708,6 +866,19 @@ ARTICLES = [
 <p>La mayoría de fondos indexados usan <strong>réplica física</strong>: compran las acciones del índice, todas o una muestra representativa. Otros usan <strong>réplica sintética</strong>: obtienen la rentabilidad del índice mediante un contrato con un banco. Las dos fórmulas están reguladas y tienen límites de riesgo, pero conviene saber cuál usa tu fondo, porque la sintética añade la dependencia de esa contraparte.</p>
 <p>En la ficha también puedes ver si el fondo presta parte de sus acciones a otros inversores a cambio de una comisión, una práctica habitual para abaratar costes. No es necesariamente negativo, pero es bueno que lo sepas.</p>
 
+<h2>Ejemplo: dos fondos inventados, el mismo índice</h2>
+<div class="tw"><table>
+<caption>Fondos y cifras ficticios, solo para practicar la lectura.</caption>
+<thead><tr><th>Dato</th><th>Fondo A</th><th>Fondo B</th></tr></thead>
+<tbody>
+<tr><td>Índice</td><td>Mundial, países desarrollados</td><td>Mundial, países desarrollados</td></tr>
+<tr><td>Gastos corrientes</td><td>0,15%</td><td>0,35%</td></tr>
+<tr><td>Índice en 5 años (media anual)</td><td>8,00%</td><td>8,00%</td></tr>
+<tr><td>Fondo en 5 años (media anual)</td><td>7,60%</td><td>7,70%</td></tr>
+<tr><td>Diferencia de seguimiento</td><td>−0,40</td><td>−0,30</td></tr>
+</tbody></table></div>
+<p>Si solo miras los gastos, gana el A. Pero el A se ha quedado 0,40 puntos por detrás del índice cada año, bastante más de lo que explica su 0,15%. El B cobra más y, aun así, ha seguido mejor al índice. No significa que el B vaya a hacerlo mejor en el futuro. Significa que al A hay que hacerle una pregunta más antes de elegirlo por barato.</p>
+
 <h2>Un truco para no perderte: pídeselo a una IA, pero compruébalo</h2>
 <p>Si tienes varios documentos delante, puedes pegar el texto en un asistente de IA y pedirle que te prepare una tabla comparativa con estos seis datos.</p>
 <p class="prompt">Con estos dos documentos de datos fundamentales, hazme una tabla con: índice de referencia, gastos corrientes, tipo de réplica, acumulación o distribución, inversión mínima y patrimonio del fondo. Si un dato no aparece en el texto, escribe "no consta".</p>
@@ -723,6 +894,13 @@ ARTICLES = [
 "dek": "Cambiar de fondo sin pasar por Hacienda es una de las grandes ventajas del inversor en España. Pero hay que pedirlo bien.",
 "iso": "2026-12-17",
 "seed": 223,
+"act": "2026-12-26",
+"fuentes": [
+  ('CNMV: guía rápida de traspasos entre fondos', 'https://www.cnmv.es/docportal/publicaciones/fichas/gr15_traspasos_entre_fondos.pdf'),
+  ('CNMV: guía de fiscalidad de los fondos de inversión', 'https://www.cnmv.es/docportal/publicaciones/guias/guia_fiscalidad_fondos_de_inversion.pdf'),
+  ('Agencia Tributaria: escala de la base del ahorro', 'https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-ayuda-presentacion/irpf-2025/8-cumplimentacion-irpf/8_4-cuota-integra/8_4_4-gravamen-base-liquidable-ahorro.html'),
+  ('OCU: el traspaso de un fondo no es inmediato (2020)', 'https://www.ocu.org/inversiones/invertir/fondos/analisis/2020/05/traspaso-fondos-no-es-inmediato'),
+],
 "body": """
 <p>Llevas años en un fondo caro de tu banco y descubres otro que copia el mismo índice por bastante menos. Tu primer impulso es vender uno y comprar el otro. Espera: si haces eso y tienes ganancias, Hacienda se lleva su parte por el camino. En España existe una forma de hacer ese mismo cambio sin tributar en ese momento. Se llama <strong>traspaso</strong>, y pedirlo suele ser más sencillo de lo que parece.</p>
 <p>Este artículo es divulgativo y general: no es asesoramiento fiscal ni una recomendación de ningún producto.</p>
@@ -730,6 +908,16 @@ ARTICLES = [
 <h2>Qué es un traspaso y qué ganas con él</h2>
 <p>Un traspaso es un reembolso de un fondo seguido de la suscripción de otro, con una condición: <strong>el dinero nunca pasa por tus manos</strong>. Va directamente de una entidad a otra. A cambio, la ganancia no tributa todavía y tampoco te practican retención. Las participaciones nuevas heredan el valor y la fecha de compra de las antiguas.</p>
 <p>Un ejemplo. Invertiste 10.000 euros y ahora tienes 14.000. Si reembolsas, afloran 4.000 euros de ganancia, que al 19% (el primer tramo del ahorro, hasta 6.000 euros) son 760 euros de impuestos. Si traspasas, los 14.000 euros enteros pasan al fondo nuevo. Eso sí, para Hacienda tu precio de compra sigue siendo 10.000 euros: el impuesto <strong>se aplaza, no desaparece</strong>, y lo pagarás cuando reembolses de verdad. Mientras tanto, esos 760 euros siguen invertidos.</p>
+<p>¿Cuánto vale ese aplazamiento? Depende del tiempo. Aquí comparamos traspasar los 14.000 euros con reembolsar, pagar los 760 e invertir los 13.240 restantes en el mismo fondo nuevo:</p>
+<div class="tw"><table>
+<caption>Cálculo propio: dinero que te queda tras pagar el impuesto final, con un 5% anual constante y los tramos del ahorro vigentes en 2026.</caption>
+<thead><tr><th>Si vendes todo después de…</th><th>Con traspaso</th><th>Con reembolso</th><th>Diferencia</th></tr></thead>
+<tbody>
+<tr><td>10 años</td><td>20.236 €</td><td>19.938 €</td><td>298 €</td></tr>
+<tr><td>15 años</td><td>25.213 €</td><td>24.645 €</td><td>568 €</td></tr>
+<tr><td>20 años</td><td>31.565 €</td><td>30.653 €</td><td>913 €</td></tr>
+</tbody></table></div>
+<p>La ventaja es real, pero no enorme en un solo cambio. Crece con el importe, con los años y con cada cambio que hagas.</p>
 
 <h2>Antes de pedirlo: cuatro comprobaciones</h2>
 <ul>
@@ -750,12 +938,12 @@ ARTICLES = [
 <li><strong>4. Espera.</strong> La entidad de destino avisa a la de origen, que comprueba tus datos y envía el dinero junto con la información fiscal.</li>
 <li><strong>5. Revisa el resultado.</strong> Confirma que el importe, el valor de compra original y la fecha de adquisición han llegado bien, y guarda los justificantes.</li>
 </ul>
-<p>Si todo se hace dentro de la misma gestora o comercializadora, la CNMV habla de un máximo de <strong>5 días hábiles</strong>. Entre entidades distintas puede requerir <strong>hasta 8 días hábiles</strong>, y algo más si intervienen otras instituciones.</p>
+<p>Si todo se hace dentro de la misma gestora o comercializadora, la CNMV <a href="https://www.cnmv.es/docportal/publicaciones/fichas/gr15_traspasos_entre_fondos.pdf" rel="noopener">habla de un máximo</a> de <strong>5 días hábiles</strong>. Entre entidades distintas puede requerir <strong>hasta 8 días hábiles</strong>, y algo más si intervienen otras instituciones.</p>
 
 <h2>Seis errores que conviene evitar</h2>
 <ul>
 <li><strong>Reembolsar primero y suscribir después.</strong> Es el error más caro. En cuanto el dinero llega a tu cuenta, ya no es un traspaso: la ganancia tributa, aunque lo reinviertas al día siguiente.</li>
-<li><strong>Creer que es instantáneo.</strong> Desde que das la orden hasta que se vende el fondo antiguo pueden pasar varios días, y en ese tiempo el precio cambia. La OCU contó el caso de un socio que ordenó un traspaso en plena caída de marzo de 2020: tardó seis días hábiles y no pudo esquivar las pérdidas de esas jornadas. No es una herramienta para entrar y salir deprisa del mercado.</li>
+<li><strong>Creer que es instantáneo.</strong> Desde que das la orden hasta que se vende el fondo antiguo pueden pasar varios días, y en ese tiempo el precio cambia. La OCU <a href="https://www.ocu.org/inversiones/invertir/fondos/analisis/2020/05/traspaso-fondos-no-es-inmediato" rel="noopener">contó el caso de un socio</a> que ordenó un traspaso en plena caída de marzo de 2020: tardó seis días hábiles y no pudo esquivar las pérdidas de esas jornadas. No es una herramienta para entrar y salir deprisa del mercado.</li>
 <li><strong>Dar mal los datos del fondo de origen.</strong> Un fondo puede tener varias clases con nombres casi idénticos. Un ISIN equivocado puede retrasar la operación. Copia el código del extracto, no lo escribas de memoria.</li>
 <li><strong>Olvidar las aportaciones automáticas.</strong> Si tenías programada una compra mensual en el fondo antiguo, revisa si sigue activa. De lo contrario, podrías seguir alimentando el fondo que querías dejar.</li>
 <li><strong>Traspasar para «compensar pérdidas».</strong> Igual que no afloran las ganancias, tampoco afloran las pérdidas. Si lo que buscas es compensarlas en la renta, un traspaso no sirve.</li>
@@ -779,13 +967,19 @@ ARTICLES = [
 "dek": "Tu cartera cambia de riesgo aunque tú no toques nada. Devolverla a su sitio puede llevarte un rato al año.",
 "iso": "2026-12-21",
 "seed": 227,
+"act": "2026-12-26",
+"fuentes": [
+  ('Vanguard: cómo rebalancear una cartera (en inglés)', 'https://investor.vanguard.com/investor-resources-education/portfolio-management/rebalancing-your-portfolio'),
+  ('CNMV: guía rápida de traspasos entre fondos', 'https://www.cnmv.es/docportal/publicaciones/fichas/gr15_traspasos_entre_fondos.pdf'),
+  ('CNMV: guía de fiscalidad de los fondos de inversión', 'https://www.cnmv.es/docportal/publicaciones/guias/guia_fiscalidad_fondos_de_inversion.pdf'),
+],
 "body": """
 <p>Imagina que decidiste invertir con un reparto de 70% en bolsa y 30% en renta fija, porque con eso dormías tranquilo. Pasan unos años buenos, no tocas nada y un día miras: tienes más de un 75% en bolsa. No has tomado ninguna decisión, pero <strong>tu cartera ya no es la que elegiste</strong>. Es más arriesgada, y lo descubrirás en la próxima caída. Para corregirlo existe el rebalanceo.</p>
 <p>Este artículo es divulgativo: los porcentajes son ejemplos para entender el cálculo, no una recomendación de cartera ni asesoramiento fiscal.</p>
 
 <h2>Qué es rebalancear (y qué no es)</h2>
 <p>Rebalancear es devolver tu cartera a los porcentajes que te habías marcado: mover un poco de lo que más ha crecido hacia lo que se ha quedado atrás.</p>
-<p>Conviene tener claro para qué sirve. La gestora Vanguard lo resume así en su web para inversores: el objetivo es controlar el riesgo, no maximizar la rentabilidad. De hecho, si la bolsa sube durante muchos años seguidos, quien rebalancea puede acabar ganando menos que quien no lo hace. A cambio, no llega a la siguiente caída con más riesgo del que quería asumir.</p>
+<p>Conviene tener claro para qué sirve. La gestora Vanguard <a href="https://investor.vanguard.com/investor-resources-education/portfolio-management/rebalancing-your-portfolio" rel="noopener">lo resume así en su web para inversores</a>: el objetivo es controlar el riesgo, no maximizar la rentabilidad. De hecho, si la bolsa sube durante muchos años seguidos, quien rebalancea puede acabar ganando menos que quien no lo hace. A cambio, no llega a la siguiente caída con más riesgo del que quería asumir.</p>
 <p>Tampoco es adivinar el mercado. No mueves dinero porque creas que la bolsa va a bajar, sino porque tu reparto se ha desviado del plan.</p>
 
 <h2>Un ejemplo con números</h2>
@@ -797,6 +991,14 @@ ARTICLES = [
 </ul>
 <p>El cálculo tiene dos pasos. Multiplica el total por tu porcentaje objetivo: el 70% de 24.200 son 16.940 euros. Después, réstalo de lo que tienes: 18.200 menos 16.940 son <strong>1.260 euros</strong> que deberían pasar de bolsa a renta fija.</p>
 <p>Si la bolsa hubiera <em>caído</em> un 30%, te quedarían 9.800 euros en acciones, un 62% del total, y tocaría hacer lo contrario: llevar 1.260 euros de la renta fija a la bolsa. Esa es la parte difícil, porque hay que comprar justo cuando apetece menos.</p>
+<div class="tw"><table>
+<caption>Cálculo propio para una cartera de 20.000 € con objetivo 70/30.</caption>
+<thead><tr><th></th><th>Bolsa</th><th>Renta fija</th><th>Qué mover</th></tr></thead>
+<tbody>
+<tr><td>Al empezar</td><td>14.000 € (70%)</td><td>6.000 € (30%)</td><td>Nada</td></tr>
+<tr><td>La bolsa sube un 30%</td><td>18.200 € (75,2%)</td><td>6.000 € (24,8%)</td><td>1.260 € de bolsa a renta fija</td></tr>
+<tr><td>La bolsa cae un 30%</td><td>9.800 € (62%)</td><td>6.000 € (38%)</td><td>1.260 € de renta fija a bolsa</td></tr>
+</tbody></table></div>
 
 <h2>Cuándo hacerlo: tres reglas sencillas</h2>
 <ul>
@@ -835,6 +1037,14 @@ ARTICLES = [
 "dek": "Mientras no vendes, no pagas. Cuando vendes, qué participaciones salen primero puede cambiar bastante la factura.",
 "iso": "2026-12-24",
 "seed": 233,
+"act": "2026-12-26",
+"fuentes": [
+  ('CNMV: guía de fiscalidad de los fondos de inversión', 'https://www.cnmv.es/docportal/publicaciones/guias/guia_fiscalidad_fondos_de_inversion.pdf'),
+  ('Agencia Tributaria: escala de la base del ahorro', 'https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-ayuda-presentacion/irpf-2025/8-cumplimentacion-irpf/8_4-cuota-integra/8_4_4-gravamen-base-liquidable-ahorro.html'),
+  ('Agencia Tributaria: pérdidas que no se computan por recompra', 'https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c11-ganancias-perdidas-patrimoniales/ganancias-perdidas-patrimoniales-que-no-bi/perdidas-patrimoniales-que-no-se-tales.html'),
+  ('CNMV: guía rápida de traspasos entre fondos', 'https://www.cnmv.es/docportal/publicaciones/fichas/gr15_traspasos_entre_fondos.pdf'),
+  ('BOE: Ley 35/2006 del IRPF', 'https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764'),
+],
 "body": """
 <p>Llevas años aportando a tu fondo indexado y un día necesitas parte del dinero: una entrada para un piso, una reforma, un colchón. Pides el reembolso, miras el extracto y descubres que la entidad te ha <strong>retenido una parte</strong> para Hacienda. ¿Cuánto es? ¿Sobre qué se calcula? ¿Y por qué tu vecino, que vendió lo mismo, pagó menos? La respuesta casi siempre está en una regla con nombre en inglés: FIFO.</p>
 <p>Este artículo es divulgativo y se refiere al IRPF de territorio común. Navarra y el País Vasco tienen sus propias normas. Para tu caso concreto, consulta la Agencia Tributaria o un asesor fiscal.</p>
@@ -844,7 +1054,7 @@ ARTICLES = [
 <p>Hay una excepción importante: el traspaso. Si mueves el dinero de un fondo a otro sin que pase por tu cuenta, no tributas en ese momento. Lo explicamos con detalle en <a href="traspasar-fondos-indexados-paso-a-paso.html">cómo traspasar un fondo indexado paso a paso</a>. Ojo: los ETF no tienen esta ventaja, como vimos en <a href="fondos-indexados-y-etf-diferencias.html">las diferencias entre fondos indexados y ETF</a>.</p>
 
 <h2>Cómo se calcula lo que pagas</h2>
-<p>Lo que tributa no es todo lo que retiras, sino la <strong>ganancia</strong>: lo que recibes al vender menos lo que te costaron esas participaciones. Si pagaste comisión de suscripción al comprar o de reembolso al vender, se tienen en cuenta en el cálculo. Esa ganancia va a la llamada base del ahorro, que en 2026 tributa por tramos:</p>
+<p>Lo que tributa no es todo lo que retiras, sino la <strong>ganancia</strong>: lo que recibes al vender menos lo que te costaron esas participaciones. Si pagaste comisión de suscripción al comprar o de reembolso al vender, se tienen en cuenta en el cálculo. Esa ganancia va a la llamada base del ahorro, que en 2026 <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-ayuda-presentacion/irpf-2025/8-cumplimentacion-irpf/8_4-cuota-integra/8_4_4-gravamen-base-liquidable-ahorro.html" rel="noopener">tributa por tramos</a>:</p>
 <ul>
 <li>Hasta 6.000 euros: <strong>19%</strong>.</li>
 <li>De 6.000 a 50.000 euros: <strong>21%</strong>.</li>
@@ -868,16 +1078,25 @@ ARTICLES = [
 <p>El FIFO también se aplica a los traspasos parciales: si traspasas una parte del fondo, salen primero las participaciones antiguas. Eso permite un truco conocido. Antes de reembolsar, traspasas las 100 participaciones antiguas a otro fondo indexado parecido, sin tributar. En el fondo original quedan solo las recientes, y al reembolsarlas declaras 200 euros de ganancia en lugar de 800.</p>
 <p>Ten claro lo que es y lo que no es:</p>
 <ul>
-<li><strong>Es un aplazamiento, no una exención.</strong> Las participaciones traspasadas conservan su fecha y su coste original. Los 600 euros de diferencia tributarán cuando las vendas.</li>
+<li><strong>Es un aplazamiento, no una exención.</strong> Las participaciones traspasadas conservan su fecha y su coste original. Los 600 euros de diferencia tributarán cuando las vendas. Lo ves en la tabla de abajo.</li>
 <li><strong>Exige un fondo de destino que te encaje.</strong> Comprueba comisiones, mínimo de inversión y que siga una estrategia que quieras tener.</li>
 <li><strong>Lleva tiempo.</strong> Según la CNMV, un traspaso puede tardar hasta 8 días hábiles entre entidades distintas. Planifícalo con margen si necesitas el dinero en una fecha concreta.</li>
 </ul>
+<div class="tw"><table>
+<caption>Cálculo propio con el ejemplo anterior, si el precio sigue en 18 € y toda la ganancia tributa al 19%.</caption>
+<thead><tr><th>Impuesto</th><th>Sin traspaso previo</th><th>Con traspaso previo</th></tr></thead>
+<tbody>
+<tr><td>Ahora, al retirar 1.800 €</td><td>152 €</td><td>38 €</td></tr>
+<tr><td>Después, al vender las otras 100</td><td>38 €</td><td>152 €</td></tr>
+<tr><td>Total</td><td>190 €</td><td>190 €</td></tr>
+</tbody></table></div>
 <p>¿Merece la pena aplazar? El dinero que no pagas hoy sigue invertido y puede seguir creciendo. Puedes ver el efecto de ese tiempo extra aquí:</p>
 <!--calc-link:interes-compuesto-->
 
 <h2>Cuando vendes con pérdidas</h2>
 <p>Las pérdidas también cuentan. Primero se restan de las ganancias del mismo año, por ejemplo de otro fondo que vendiste con beneficio. Si aún sobran, puedes compensarlas con intereses y dividendos hasta el 25% de esos rendimientos, y lo que quede se arrastra a los <strong>cuatro años siguientes</strong>.</p>
-<p>Una trampa frecuente: si vendes con pérdidas y en los <strong>dos meses anteriores o posteriores</strong> compras participaciones del mismo fondo, Hacienda no te deja aplicar esa pérdida todavía. Queda aplazada hasta que vendas definitivamente esas participaciones. Y si tienes una aportación automática programada, puede activar esta regla sin que te des cuenta.</p>
+<p>Una trampa frecuente: si vendes con pérdidas y en los <strong>dos meses anteriores o posteriores</strong> compras participaciones del mismo fondo, Hacienda no te deja aplicar esa pérdida todavía, según <a href="https://www.cnmv.es/docportal/publicaciones/guias/guia_fiscalidad_fondos_de_inversion.pdf" rel="noopener">la guía fiscal de la CNMV</a>. Queda aplazada hasta que vendas definitivamente esas participaciones. Y si tienes una aportación automática programada, puede activar esta regla sin que te des cuenta.</p>
+<p>Un matiz: la ley fija <a href="https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c11-ganancias-perdidas-patrimoniales/ganancias-perdidas-patrimoniales-que-no-bi/perdidas-patrimoniales-que-no-se-tales.html" rel="noopener">dos meses para valores admitidos a negociación y un año para los que no lo están</a>. La CNMV aplica a los fondos el plazo de dos meses, pero la norma no los menciona por su nombre. Si el importe es relevante, consulta tu caso antes de recomprar.</p>
 <p>Si quieres ordenar tus números antes de decidir, un asistente de IA puede ayudarte con el cálculo, siempre comprobando el resultado:</p>
 <p class="prompt">Tengo participaciones de un fondo compradas en estas fechas y precios: [lista]. Si reembolso [número] participaciones a [precio], calcula la ganancia aplicando el criterio FIFO y la retención del 19%. Explícame cada paso.</p>
 <p>Recuerda que <a href="por-que-los-chatbots-se-inventan-datos.html">los chatbots pueden equivocarse</a>: usa el cálculo como borrador y contrástalo con la información fiscal que te da tu entidad.</p>
